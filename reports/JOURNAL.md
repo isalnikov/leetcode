@@ -56,3 +56,4 @@
 | 62 | unique-paths | Accepted | local-deepseek-v4.1-flash (1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 63 | unique-paths-ii | Accepted | local-deepseek-v4.1-flash (obstacle 1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 64 | minimum-path-sum | Accepted | local-deepseek-v4.1-flash (1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 65 | valid-number | Accepted | qwen4-multilingual (flag DFA O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
