@@ -31,3 +31,4 @@
 | 37 | sudoku-solver | Accepted | qwen4-multilingual (backtracking, local arrays) | нет | (см. commit) | Run 1/1, Submit Accepted |
 | 38 | count-and-say | Accepted | local-deepseek-v4.1-flash (iterative RLE) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 39 | combination-sum | Accepted | qwen4-multilingual (backtracking, sort+break) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 40 | combination-sum-ii | Accepted | local-deepseek-v4.1-flash (sort+dup-skip backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
