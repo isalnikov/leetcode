@@ -64,6 +64,16 @@
 | 71 | simplify-path | deepseek | 20.0 | 92922 | 6.3 | 45449 |
 | 72 | edit-distance | deepseek | 9.1 | 46423 | 7.9 | 45300 |
 | 73 | set-matrix-zeroes | deepseek | 27.3 | 142714 | 6.2 | 45668 |
+| 74 | search-a-2d-matrix | deepseek | 8.0 | 45952 | 4.0 | 45139 |
+| 75 | sort-colors | deepseek | 6.9 | 46124 | 4.2 | 45230 |
+| 76 | minimum-window-substring | deepseek | 6.6 | 46085 | 17.4 | 136299 |
+| 77 | combinations | deepseek | 7.0 | 46162 | 5.2 | 45305 |
+| 78 | subsets | deepseek | 7.2 | 45974 | 5.9 | 45068 |
+| 79 | word-search | deepseek | 8.8 | 46346 | 8.1 | 45399 |
+| 80 | remove-duplicates-sorted-array-ii | deepseek | 9.3 | 46328 | 3.9 | 45008 |
+| 81 | search-in-rotated-sorted-array-ii | deepseek | 10.9 | 46708 | 6.9 | 45226 |
+| 82 | remove-duplicates-sorted-list-ii | deepseek | 8.1 | 46257 | 5.0 | 45059 |
+| 83 | remove-duplicates-sorted-list | deepseek | 4.6 | 45880 | 2.9 | 45092 |
 
-Суммарно токенов: qwen4 = 3775231, local-deepseek = 3625820, всего = 7401051.
+Суммарно токенов: qwen4 = 4318056, local-deepseek = 4087636, всего = 8405692.
 Note: time = (time_updated - time_created) сессии субагента; tokens = input+output+reasoning.

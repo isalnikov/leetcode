@@ -64,5 +64,15 @@ Method / Метод: orchestrator (browser, одна вкладка) → 2 solve
 | 71 | simplify-path | deepseek | Accepted |
 | 72 | edit-distance | deepseek | Accepted |
 | 73 | set-matrix-zeroes | deepseek | Accepted |
+| 74 | search-a-2d-matrix | deepseek | Accepted |
+| 75 | sort-colors | deepseek | Accepted |
+| 76 | minimum-window-substring | deepseek | Accepted |
+| 77 | combinations | deepseek | Accepted |
+| 78 | subsets | deepseek | Accepted |
+| 79 | word-search | deepseek | Accepted |
+| 80 | remove-duplicates-sorted-array-ii | deepseek | Accepted |
+| 81 | search-in-rotated-sorted-array-ii | deepseek | Accepted |
+| 82 | remove-duplicates-sorted-list-ii | deepseek | Accepted |
+| 83 | remove-duplicates-sorted-list | deepseek | Accepted |
 
-**Accepted: 60.** Метрики (модель/время/токены) по каждой задаче — в `reports/METRICS.md`.
+**Accepted: 70.** Метрики по каждой задаче — в `reports/METRICS.md`.
