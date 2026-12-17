@@ -29,3 +29,4 @@
 | 34 | find-first-and-last-position | Accepted | local-deepseek-v4.1-flash (lower/upper bound O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 36 | valid-sudoku | Accepted | local-deepseek-v4.1-flash (seen[9][9]) | нет | (см. commit) | Арбитр поймал баг qwen4 (единые seen без сброса); Run 2/2, Submit Accepted |
 | 37 | sudoku-solver | Accepted | qwen4-multilingual (backtracking, local arrays) | нет | (см. commit) | Run 1/1, Submit Accepted |
+| 38 | count-and-say | Accepted | local-deepseek-v4.1-flash (iterative RLE) | нет | (см. commit) | Run 2/2, Submit Accepted |
