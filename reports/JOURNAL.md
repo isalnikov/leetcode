@@ -25,3 +25,4 @@
 | 30 | substring-concatenation-all-words | Accepted | local-deepseek-v4.1-flash (sliding window O(n*L)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 31 | next-permutation | Accepted | local-deepseek-v4.1-flash (pivot/swap/reverse O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 32 | longest-valid-parentheses | Accepted | local-deepseek-v4.1-flash (stack O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 33 | search-in-rotated-sorted-array | Accepted | local-deepseek-v4.1-flash (modified binary search O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
