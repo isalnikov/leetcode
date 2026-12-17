@@ -16,3 +16,4 @@
 | 17 | letter-combinations-phone | Accepted | local-deepseek-v4.1-flash (backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 18 | 4sum | Accepted | local-deepseek-v4.1-flash (sort + O(n^3), long) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 19 | remove-nth-node-from-end | Accepted | local-deepseek-v4.1-flash (two-pointer + dummy) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 22 | generate-parentheses | Accepted | local-deepseek-v4.1-flash (backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
