@@ -68,3 +68,4 @@
 | 74 | search-a-2d-matrix | Accepted | local-deepseek-v4.1-flash (flattened binary search O(log(m*n))) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 75 | sort-colors | Accepted | local-deepseek-v4.1-flash (Dutch flag O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 76 | minimum-window-substring | Accepted | local-deepseek-v4.1-flash (sliding window O(|s|+|t|)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 77 | combinations | Accepted | local-deepseek-v4.1-flash (backtracking+pruning) | нет | (см. commit) | Run 2/2, Submit Accepted |
