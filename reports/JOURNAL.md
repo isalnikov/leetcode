@@ -10,3 +10,4 @@
 | 7 | reverse-integer | Accepted | local-deepseek-v4.1-flash (overflow pre-check) | нет | (см. commit) | Run 3/3, Submit Accepted; без long |
 | 8 | string-to-integer-atoi | Accepted | local-deepseek-v4.1-flash (no-long precheck) | нет | (см. commit) | Run 5/5, Submit Accepted |
 | 10 | regular-expression-matching | Accepted | local-deepseek-v4.1-flash (DP O(mn)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 11 | container-with-most-water | Accepted | qwen4-multilingual (two-pointer O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
