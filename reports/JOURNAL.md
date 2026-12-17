@@ -52,3 +52,4 @@
 | 58 | length-of-last-word | Accepted | local-deepseek-v4.1-flash (scan from end O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 59 | spiral-matrix-ii | Accepted | local-deepseek-v4.1-flash (four boundaries) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 60 | permutation-sequence | Accepted | local-deepseek-v4.1-flash (factoradic O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 61 | rotate-list | Accepted | local-deepseek-v4.1-flash (circular list O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
