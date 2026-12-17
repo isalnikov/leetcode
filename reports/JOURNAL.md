@@ -6,3 +6,4 @@
 | # | Slug | Итог | Модель-победитель | Подсмотрено | Коммит | Заметки |
 |---|------|------|-------------------|-------------|--------|---------|
 | 5 | longest-palindromic-substring | Accepted | local-deepseek-v4.1-flash (Manacher O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted 0ms |
+| 6 | zigzag-conversion | Accepted | local-deepseek-v4.1-flash (cycle O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
