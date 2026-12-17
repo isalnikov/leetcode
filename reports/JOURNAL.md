@@ -48,3 +48,4 @@
 | 54 | spiral-matrix | Accepted | local-deepseek-v4.1-flash (four boundaries) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 55 | jump-game | Accepted | local-deepseek-v4.1-flash (greedy reach O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 56 | merge-intervals | Accepted | local-deepseek-v4.1-flash (sort+merge O(n log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 57 | insert-interval | Accepted | local-deepseek-v4.1-flash (three-phase O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
