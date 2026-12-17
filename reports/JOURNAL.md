@@ -74,3 +74,4 @@
 | 80 | remove-duplicates-sorted-array-ii | Accepted | local-deepseek-v4.1-flash (write-index O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 81 | search-in-rotated-sorted-array-ii | Accepted | local-deepseek-v4.1-flash (binary search w/ duplicates) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 82 | remove-duplicates-sorted-list-ii | Accepted | local-deepseek-v4.1-flash (dummy + skip-run O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 83 | remove-duplicates-sorted-list | Accepted | local-deepseek-v4.1-flash (single-pass skip O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
