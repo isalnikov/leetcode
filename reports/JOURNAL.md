@@ -41,3 +41,4 @@
 | 47 | permutations-ii | Accepted | local-deepseek-v4.1-flash (sort+dup-skip backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 48 | rotate-image | Accepted | local-deepseek-v4.1-flash (transpose+reverse O(n^2)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 49 | group-anagrams | Accepted | local-deepseek-v4.1-flash (sorted-key HashMap) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 50 | powx-n | Accepted | local-deepseek-v4.1-flash (binary exponentiation O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
