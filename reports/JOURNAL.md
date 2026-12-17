@@ -19,3 +19,4 @@
 | 22 | generate-parentheses | Accepted | local-deepseek-v4.1-flash (backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 23 | merge-k-sorted-lists | Accepted | local-deepseek-v4.1-flash (PriorityQueue O(N log k)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 24 | swap-nodes-in-pairs | Accepted | local-deepseek-v4.1-flash (dummy + rewiring) | нет | (см. commit) | Run 4/4, Submit Accepted |
+| 25 | reverse-nodes-in-k-group | Accepted | local-deepseek-v4.1-flash (dummy + in-place O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
