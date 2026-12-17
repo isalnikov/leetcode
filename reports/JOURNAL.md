@@ -22,3 +22,4 @@
 | 25 | reverse-nodes-in-k-group | Accepted | local-deepseek-v4.1-flash (dummy + in-place O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 28 | find-index-first-occurrence | Accepted | local-deepseek-v4.1-flash (KMP O(n+m)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 29 | divide-two-integers | Accepted | qwen4-multilingual (bit shift O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 30 | substring-concatenation-all-words | Accepted | local-deepseek-v4.1-flash (sliding window O(n*L)) | нет | (см. commit) | Run 3/3, Submit Accepted |
