@@ -36,3 +36,4 @@
 | 42 | trapping-rain-water | Accepted | local-deepseek-v4.1-flash (two-pointer O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 43 | multiply-strings | Accepted | local-deepseek-v4.1-flash (schoolbook O(m*n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 44 | wildcard-matching | Accepted | local-deepseek-v4.1-flash (greedy star-backtrack O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 45 | jump-game-ii | Accepted | local-deepseek-v4.1-flash (greedy levels O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
