@@ -12,3 +12,4 @@
 | 10 | regular-expression-matching | Accepted | local-deepseek-v4.1-flash (DP O(mn)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 11 | container-with-most-water | Accepted | qwen4-multilingual (two-pointer O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 15 | 3sum | Accepted | local-deepseek-v4.1-flash (sort+two pointers O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 16 | 3sum-closest | Accepted | local-deepseek-v4.1-flash (sort+two pointers) | нет | (см. commit) | Run 2/2, Submit Accepted |
