@@ -1,6 +1,6 @@
 # LeetCode — метрики по задачам (модель / время / токены)
 
-По каждой задаче — два субагента-решателя (qwen4-multilingual и local-deepseek-v4.1-flash). «Победитель» — выбранный арбитром. Токены = input+output+reasoning сессии субагента (source: opencode `session_v2`).
+По каждой задаче — два субагента-решателя (`aigw-prod/qwen4-multilingual` и `aigw-prod/local-deepseek-v4.1-flash`). «Победитель» — выбранный арбитром. Токены = input+output+reasoning сессии субагента (source: opencode `session_v2`).
 
 | # | Problem | Winner | Winner time, s | Winner tokens | Loser time, s | Loser tokens |
 |---|---------|--------|---------------:|--------------:|--------------:|-------------:|
@@ -22,7 +22,19 @@
 | 28 | find-index-first-occurrence | deepseek | 9.5 | 46466 | 4.1 | 45220 |
 | 29 | divide-two-integers | qwen4 | 4.4 | 45320 | 15.2 | 139095 |
 | 30 | substring-concatenation-all-words | deepseek | 10.4 | 46339 | 5.9 | 45622 |
-| 31 | 31 | None | - | - | 4.9 | 45407 |
+| 31 | next-permutation | deepseek | 6.5 | 46082 | 4.9 | 45407 |
+| 32 | longest-valid-parentheses | deepseek | 7.0 | 45871 | 3.2 | 45097 |
+| 33 | search-in-rotated-sorted-array | deepseek | 15.3 | 93670 | 12.3 | 136823 |
+| 34 | find-first-and-last-position | deepseek | 6.1 | 46112 | 4.1 | 45280 |
+| 36 | valid-sudoku | deepseek | 7.1 | 46178 | 4.1 | 45254 |
+| 37 | sudoku-solver | qwen4 | 78.5 | 824272 | 15.0 | 47137 |
+| 38 | count-and-say | deepseek | 5.7 | 45933 | 6.1 | 45188 |
+| 39 | combination-sum | qwen4 | 3.9 | 45318 | 7.9 | 46339 |
+| 40 | combination-sum-ii | deepseek | 10.9 | 46694 | 3.4 | 45205 |
+| 41 | first-missing-positive | deepseek | 7.0 | 46175 | 3.5 | 45141 |
+| 42 | trapping-rain-water | deepseek | 7.0 | 46180 | 4.2 | 45227 |
+| 43 | multiply-strings | deepseek | 6.9 | 46175 | 4.3 | 45374 |
 
-Суммарно токенов: qwen4 = 956571, local-deepseek = 1257213, всего = 2213784.
+Суммарно токенов: qwen4 = 2324750, local-deepseek = 1813677, всего = 4138427.
+Суммарно времени субагентов: qwen4 ≈ 233.2 c, local-deepseek ≈ 318.2 c.
 Note: time = (time_updated - time_created) сессии субагента; tokens = input+output+reasoning.

@@ -1,28 +1,38 @@
 # LeetCode marathon — progress summary / сводка прогресса
 
-Method / Метод: orchestrator (browser) → 2 solver subagents (`aigw-prod/qwen4-multilingual` + `aigw-prod/local-deepseek-v4.1-flash`) → arbiter → Java → Run→Submit on leetcode.com → commit solution + bilingual report.
+Method / Метод: orchestrator (browser, одна вкладка) → 2 solver subagents → arbiter → Java → Run→Submit on leetcode.com → commit solution + bilingual report. Branch `ghostline-java`. Language Java, Russian comments. Peeked: 0.
 
-Branch: `ghostline-java`. Language: Java. Code comments: Russian. Peeked: 0.
+| # | Problem | Winner | Verdict |
+|---|---------|--------|---------|
+| 5 | longest-palindromic-substring | deepseek | Accepted |
+| 6 | zigzag-conversion | deepseek | Accepted |
+| 7 | reverse-integer | deepseek | Accepted |
+| 8 | string-to-integer-atoi | deepseek | Accepted |
+| 10 | regular-expression-matching | deepseek | Accepted |
+| 11 | container-with-most-water | qwen4 | Accepted |
+| 15 | 3sum | deepseek | Accepted |
+| 16 | 3sum-closest | deepseek | Accepted |
+| 17 | letter-combinations-phone | deepseek | Accepted |
+| 18 | 4sum | deepseek | Accepted |
+| 19 | remove-nth-node-from-end | deepseek | Accepted |
+| 22 | generate-parentheses | deepseek | Accepted |
+| 23 | merge-k-sorted-lists | deepseek | Accepted |
+| 24 | swap-nodes-in-pairs | deepseek | Accepted |
+| 25 | reverse-nodes-in-k-group | deepseek | Accepted |
+| 28 | find-index-first-occurrence | deepseek | Accepted |
+| 29 | divide-two-integers | qwen4 | Accepted |
+| 30 | substring-concatenation-all-words | deepseek | Accepted |
+| 31 | next-permutation | deepseek | Accepted |
+| 32 | longest-valid-parentheses | deepseek | Accepted |
+| 33 | search-in-rotated-sorted-array | deepseek | Accepted |
+| 34 | find-first-and-last-position | deepseek | Accepted |
+| 36 | valid-sudoku | deepseek | Accepted |
+| 37 | sudoku-solver | qwen4 | Accepted |
+| 38 | count-and-say | deepseek | Accepted |
+| 39 | combination-sum | qwen4 | Accepted |
+| 40 | combination-sum-ii | deepseek | Accepted |
+| 41 | first-missing-positive | deepseek | Accepted |
+| 42 | trapping-rain-water | deepseek | Accepted |
+| 43 | multiply-strings | deepseek | Accepted |
 
-| # | Problem | Verdict | Winning model |
-|---|---------|---------|---------------|
-| 5 | Longest Palindromic Substring | Accepted (0 ms) | local-deepseek (Manacher O(n)) |
-| 6 | Zigzag Conversion | Accepted | local-deepseek (cycle O(n)) |
-| 7 | Reverse Integer | Accepted | local-deepseek (overflow pre-check) |
-| 8 | String to Integer (atoi) | Accepted | local-deepseek (no-long precheck) |
-| 10 | Regular Expression Matching | Accepted | local-deepseek (DP O(mn)) |
-| 11 | Container With Most Water | Accepted | qwen4 (two-pointer) |
-| 15 | 3Sum | Accepted | local-deepseek (sort+two pointers) |
-| 16 | 3Sum Closest | Accepted | local-deepseek |
-| 17 | Letter Combinations of a Phone Number | Accepted | local-deepseek (backtracking) |
-| 18 | 4Sum | Accepted | local-deepseek (O(n^3), long) |
-| 19 | Remove Nth Node From End of List | Accepted | local-deepseek (two-pointer) |
-| 22 | Generate Parentheses | Accepted | local-deepseek (backtracking) |
-| 23 | Merge k Sorted Lists | Accepted | local-deepseek (PriorityQueue) |
-| 24 | Swap Nodes in Pairs | Accepted | local-deepseek (dummy + rewiring) |
-| 25 | Reverse Nodes in k-Group | Accepted | local-deepseek (in-place O(1)) |
-| 28 | Find the Index of the First Occurrence in a String | Accepted | local-deepseek (KMP) |
-
-**Accepted: 16.** Solutions in `Leetcode/src/main/java/com/isalnikov/leetcode/`; per-problem reports `reports/00NN-*.md`; journal `reports/JOURNAL.md`.
-
-Note / Примечание: target was 100 problems in 5h; each problem costs minutes of orchestration (2 models + arbiter + browser Run/Submit + commit), so the achievable count in this window is far below 100. No solution peeked.
+**Accepted: 30.** Один и тот же список в `reports/METRICS.md` (модель/время/токены каждой задачи).
