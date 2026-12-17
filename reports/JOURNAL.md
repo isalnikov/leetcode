@@ -21,3 +21,40 @@
 | 24 | swap-nodes-in-pairs | Accepted | local-deepseek-v4.1-flash (dummy + rewiring) | нет | (см. commit) | Run 4/4, Submit Accepted |
 | 25 | reverse-nodes-in-k-group | Accepted | local-deepseek-v4.1-flash (dummy + in-place O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 28 | find-index-first-occurrence | Accepted | local-deepseek-v4.1-flash (KMP O(n+m)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 29 | divide-two-integers | Accepted | qwen4-multilingual (bit shift O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 30 | substring-concatenation-all-words | Accepted | local-deepseek-v4.1-flash (sliding window O(n*L)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 31 | next-permutation | Accepted | local-deepseek-v4.1-flash (pivot/swap/reverse O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 32 | longest-valid-parentheses | Accepted | local-deepseek-v4.1-flash (stack O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 33 | search-in-rotated-sorted-array | Accepted | local-deepseek-v4.1-flash (modified binary search O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 34 | find-first-and-last-position | Accepted | local-deepseek-v4.1-flash (lower/upper bound O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 36 | valid-sudoku | Accepted | local-deepseek-v4.1-flash (seen[9][9]) | нет | (см. commit) | Арбитр поймал баг qwen4 (единые seen без сброса); Run 2/2, Submit Accepted |
+| 37 | sudoku-solver | Accepted | qwen4-multilingual (backtracking, local arrays) | нет | (см. commit) | Run 1/1, Submit Accepted |
+| 38 | count-and-say | Accepted | local-deepseek-v4.1-flash (iterative RLE) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 39 | combination-sum | Accepted | qwen4-multilingual (backtracking, sort+break) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 40 | combination-sum-ii | Accepted | local-deepseek-v4.1-flash (sort+dup-skip backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 41 | first-missing-positive | Accepted | local-deepseek-v4.1-flash (cyclic sort O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 42 | trapping-rain-water | Accepted | local-deepseek-v4.1-flash (two-pointer O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 43 | multiply-strings | Accepted | local-deepseek-v4.1-flash (schoolbook O(m*n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 44 | wildcard-matching | Accepted | local-deepseek-v4.1-flash (greedy star-backtrack O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 45 | jump-game-ii | Accepted | local-deepseek-v4.1-flash (greedy levels O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 46 | permutations | Accepted | local-deepseek-v4.1-flash (used[] backtracking) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 47 | permutations-ii | Accepted | local-deepseek-v4.1-flash (sort+dup-skip backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 48 | rotate-image | Accepted | local-deepseek-v4.1-flash (transpose+reverse O(n^2)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 49 | group-anagrams | Accepted | local-deepseek-v4.1-flash (sorted-key HashMap) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 50 | powx-n | Accepted | local-deepseek-v4.1-flash (binary exponentiation O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 51 | n-queens | Accepted | local-deepseek-v4.1-flash (backtracking + diagonals) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 52 | n-queens-ii | Accepted | local-deepseek-v4.1-flash (bitmask backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 53 | maximum-subarray | Accepted | local-deepseek-v4.1-flash (Kadane O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 54 | spiral-matrix | Accepted | local-deepseek-v4.1-flash (four boundaries) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 55 | jump-game | Accepted | local-deepseek-v4.1-flash (greedy reach O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 56 | merge-intervals | Accepted | local-deepseek-v4.1-flash (sort+merge O(n log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 57 | insert-interval | Accepted | local-deepseek-v4.1-flash (three-phase O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 58 | length-of-last-word | Accepted | local-deepseek-v4.1-flash (scan from end O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 59 | spiral-matrix-ii | Accepted | local-deepseek-v4.1-flash (four boundaries) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 60 | permutation-sequence | Accepted | local-deepseek-v4.1-flash (factoradic O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 61 | rotate-list | Accepted | local-deepseek-v4.1-flash (circular list O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 62 | unique-paths | Accepted | local-deepseek-v4.1-flash (1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 63 | unique-paths-ii | Accepted | local-deepseek-v4.1-flash (obstacle 1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 64 | minimum-path-sum | Accepted | local-deepseek-v4.1-flash (1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 65 | valid-number | Accepted | qwen4-multilingual (flag DFA O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 66 | plus-one | Accepted | local-deepseek-v4.1-flash (carry scan O(n)/O(1)) | нет | (см. commit) | Run 4/4, Submit Accepted |
