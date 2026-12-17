@@ -65,3 +65,4 @@
 | 71 | simplify-path | Accepted | local-deepseek-v4.1-flash (stack) | нет | (см. commit) | Run 5/5, Submit Accepted |
 | 72 | edit-distance | Accepted | local-deepseek-v4.1-flash (Levenshtein 1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 73 | set-matrix-zeroes | Accepted | local-deepseek-v4.1-flash (first row/col markers O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 74 | search-a-2d-matrix | Accepted | local-deepseek-v4.1-flash (flattened binary search O(log(m*n))) | нет | (см. commit) | Run 2/2, Submit Accepted |
