@@ -44,3 +44,4 @@
 | 50 | powx-n | Accepted | local-deepseek-v4.1-flash (binary exponentiation O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 51 | n-queens | Accepted | local-deepseek-v4.1-flash (backtracking + diagonals) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 52 | n-queens-ii | Accepted | local-deepseek-v4.1-flash (bitmask backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 53 | maximum-subarray | Accepted | local-deepseek-v4.1-flash (Kadane O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
