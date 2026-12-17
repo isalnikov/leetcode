@@ -21,3 +21,4 @@
 | 24 | swap-nodes-in-pairs | Accepted | local-deepseek-v4.1-flash (dummy + rewiring) | нет | (см. commit) | Run 4/4, Submit Accepted |
 | 25 | reverse-nodes-in-k-group | Accepted | local-deepseek-v4.1-flash (dummy + in-place O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 28 | find-index-first-occurrence | Accepted | local-deepseek-v4.1-flash (KMP O(n+m)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 29 | divide-two-integers | Accepted | qwen4-multilingual (bit shift O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
