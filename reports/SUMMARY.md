@@ -54,5 +54,15 @@ Method / Метод: orchestrator (browser, одна вкладка) → 2 solve
 | 61 | rotate-list | deepseek | Accepted |
 | 62 | unique-paths | deepseek | Accepted |
 | 63 | unique-paths-ii | deepseek | Accepted |
+| 64 | minimum-path-sum | deepseek | Accepted |
+| 65 | valid-number | qwen4 | Accepted |
+| 66 | plus-one | deepseek | Accepted |
+| 67 | add-binary | deepseek | Accepted |
+| 68 | text-justification | deepseek | Accepted |
+| 69 | sqrtx | deepseek | Accepted |
+| 70 | climbing-stairs | deepseek | Accepted |
+| 71 | simplify-path | deepseek | Accepted |
+| 72 | edit-distance | deepseek | Accepted |
+| 73 | set-matrix-zeroes | deepseek | Accepted |
 
-**Accepted: 50.** Список с моделью/временем/токенами — в `reports/METRICS.md`.
+**Accepted: 60.** Метрики (модель/время/токены) по каждой задаче — в `reports/METRICS.md`.

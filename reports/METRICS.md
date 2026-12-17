@@ -54,6 +54,16 @@
 | 61 | rotate-list | deepseek | 6.7 | 46177 | 3.6 | 45187 |
 | 62 | unique-paths | deepseek | 4.3 | 45871 | 5.0 | 45138 |
 | 63 | unique-paths-ii | deepseek | 15.5 | 93529 | 6.3 | 45217 |
+| 64 | minimum-path-sum | deepseek | 5.1 | 45976 | 3.6 | 45273 |
+| 65 | valid-number | qwen4 | 11.3 | 46939 | 7.9 | 46414 |
+| 66 | plus-one | deepseek | 14.9 | 92865 | 3.0 | 45161 |
+| 67 | add-binary | deepseek | 4.9 | 45895 | 3.6 | 45143 |
+| 68 | text-justification | deepseek | 22.5 | 94075 | 10.8 | 91575 |
+| 69 | sqrtx | deepseek | 8.7 | 46167 | 4.3 | 45180 |
+| 70 | climbing-stairs | deepseek | 8.0 | 45840 | 7.3 | 45029 |
+| 71 | simplify-path | deepseek | 20.0 | 92922 | 6.3 | 45449 |
+| 72 | edit-distance | deepseek | 9.1 | 46423 | 7.9 | 45300 |
+| 73 | set-matrix-zeroes | deepseek | 27.3 | 142714 | 6.2 | 45668 |
 
-Суммарно токенов: qwen4 = 3274514, local-deepseek = 2926529, всего = 6201043.
+Суммарно токенов: qwen4 = 3775231, local-deepseek = 3625820, всего = 7401051.
 Note: time = (time_updated - time_created) сессии субагента; tokens = input+output+reasoning.
