@@ -76,3 +76,4 @@
 | 82 | remove-duplicates-sorted-list-ii | Accepted | local-deepseek-v4.1-flash (dummy + skip-run O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 83 | remove-duplicates-sorted-list | Accepted | local-deepseek-v4.1-flash (single-pass skip O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 84 | largest-rectangle-in-histogram | Accepted | local-deepseek-v4.1-flash (monotonic stack O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 85 | maximal-rectangle | Accepted | local-deepseek-v4.1-flash (row-histogram + stack O(r*c)) | нет | (см. commit) | Run 3/3, Submit Accepted |
