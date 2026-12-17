@@ -1,6 +1,6 @@
 # LeetCode marathon — progress summary / сводка прогресса
 
-Method / Метод: orchestrator (browser, одна вкладка) → 2 solver subagents → arbiter → Java → Run→Submit on leetcode.com → commit solution + bilingual report. Branch `ghostline-java`. Language Java, Russian comments. Peeked: 0.
+Method / Метод: orchestrator (browser, одна вкладка) → 2 solver subagents (qwen4-multilingual + local-deepseek-v4.1-flash) → arbiter → Java → Run→Submit on leetcode.com → commit solution + bilingual report. Branch `ghostline-java`. Language Java, Russian comments. Peeked: 0.
 
 | # | Problem | Winner | Verdict |
 |---|---------|--------|---------|
@@ -34,5 +34,25 @@ Method / Метод: orchestrator (browser, одна вкладка) → 2 solve
 | 41 | first-missing-positive | deepseek | Accepted |
 | 42 | trapping-rain-water | deepseek | Accepted |
 | 43 | multiply-strings | deepseek | Accepted |
+| 44 | wildcard-matching | deepseek | Accepted |
+| 45 | jump-game-ii | deepseek | Accepted |
+| 46 | permutations | deepseek | Accepted |
+| 47 | permutations-ii | deepseek | Accepted |
+| 48 | rotate-image | deepseek | Accepted |
+| 49 | group-anagrams | deepseek | Accepted |
+| 50 | powx-n | deepseek | Accepted |
+| 51 | n-queens | deepseek | Accepted |
+| 52 | n-queens-ii | deepseek | Accepted |
+| 53 | maximum-subarray | deepseek | Accepted |
+| 54 | spiral-matrix | deepseek | Accepted |
+| 55 | jump-game | deepseek | Accepted |
+| 56 | merge-intervals | deepseek | Accepted |
+| 57 | insert-interval | deepseek | Accepted |
+| 58 | length-of-last-word | deepseek | Accepted |
+| 59 | spiral-matrix-ii | deepseek | Accepted |
+| 60 | permutation-sequence | deepseek | Accepted |
+| 61 | rotate-list | deepseek | Accepted |
+| 62 | unique-paths | deepseek | Accepted |
+| 63 | unique-paths-ii | deepseek | Accepted |
 
-**Accepted: 30.** Один и тот же список в `reports/METRICS.md` (модель/время/токены каждой задачи).
+**Accepted: 50.** Список с моделью/временем/токенами — в `reports/METRICS.md`.

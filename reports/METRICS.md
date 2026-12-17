@@ -34,7 +34,26 @@
 | 41 | first-missing-positive | deepseek | 7.0 | 46175 | 3.5 | 45141 |
 | 42 | trapping-rain-water | deepseek | 7.0 | 46180 | 4.2 | 45227 |
 | 43 | multiply-strings | deepseek | 6.9 | 46175 | 4.3 | 45374 |
+| 44 | wildcard-matching | deepseek | 9.2 | 46519 | 4.2 | 45344 |
+| 45 | jump-game-ii | deepseek | 8.4 | 46393 | 3.3 | 45151 |
+| 46 | permutations | deepseek | 5.8 | 46062 | 3.4 | 45209 |
+| 47 | permutations-ii | deepseek | 5.5 | 46004 | 5.3 | 45389 |
+| 48 | rotate-image | deepseek | 5.1 | 45942 | 3.5 | 45223 |
+| 49 | group-anagrams | deepseek | 4.8 | 45940 | 14.4 | 90718 |
+| 50 | powx-n | deepseek | 7.0 | 46075 | 6.3 | 45123 |
+| 51 | n-queens | deepseek | 14.9 | 93193 | 4.8 | 45454 |
+| 52 | n-queens-ii | deepseek | 7.9 | 46293 | 4.1 | 45303 |
+| 53 | maximum-subarray | deepseek | 5.3 | 45905 | 2.7 | 45042 |
+| 54 | spiral-matrix | deepseek | 25.9 | 142449 | 6.9 | 45311 |
+| 55 | jump-game | deepseek | 3.5 | 45767 | 2.9 | 45015 |
+| 56 | merge-intervals | deepseek | 8.0 | 46351 | 3.9 | 45215 |
+| 57 | insert-interval | deepseek | 8.4 | 46443 | 4.1 | 45388 |
+| 58 | length-of-last-word | deepseek | 3.8 | 45769 | 2.3 | 44970 |
+| 59 | spiral-matrix-ii | deepseek | 5.3 | 45946 | 3.1 | 45122 |
+| 60 | permutation-sequence | deepseek | 6.9 | 46224 | 3.9 | 45245 |
+| 61 | rotate-list | deepseek | 6.7 | 46177 | 3.6 | 45187 |
+| 62 | unique-paths | deepseek | 4.3 | 45871 | 5.0 | 45138 |
+| 63 | unique-paths-ii | deepseek | 15.5 | 93529 | 6.3 | 45217 |
 
-Суммарно токенов: qwen4 = 2324750, local-deepseek = 1813677, всего = 4138427.
-Суммарно времени субагентов: qwen4 ≈ 233.2 c, local-deepseek ≈ 318.2 c.
+Суммарно токенов: qwen4 = 3274514, local-deepseek = 2926529, всего = 6201043.
 Note: time = (time_updated - time_created) сессии субагента; tokens = input+output+reasoning.
