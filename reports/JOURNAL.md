@@ -54,3 +54,4 @@
 | 60 | permutation-sequence | Accepted | local-deepseek-v4.1-flash (factoradic O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 61 | rotate-list | Accepted | local-deepseek-v4.1-flash (circular list O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 62 | unique-paths | Accepted | local-deepseek-v4.1-flash (1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 63 | unique-paths-ii | Accepted | local-deepseek-v4.1-flash (obstacle 1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
