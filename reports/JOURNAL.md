@@ -27,3 +27,4 @@
 | 32 | longest-valid-parentheses | Accepted | local-deepseek-v4.1-flash (stack O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 33 | search-in-rotated-sorted-array | Accepted | local-deepseek-v4.1-flash (modified binary search O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 34 | find-first-and-last-position | Accepted | local-deepseek-v4.1-flash (lower/upper bound O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 36 | valid-sudoku | Accepted | local-deepseek-v4.1-flash (seen[9][9]) | нет | (см. commit) | Арбитр поймал баг qwen4 (единые seen без сброса); Run 2/2, Submit Accepted |
