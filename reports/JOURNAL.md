@@ -59,3 +59,4 @@
 | 65 | valid-number | Accepted | qwen4-multilingual (flag DFA O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 66 | plus-one | Accepted | local-deepseek-v4.1-flash (carry scan O(n)/O(1)) | нет | (см. commit) | Run 4/4, Submit Accepted |
 | 67 | add-binary | Accepted | local-deepseek-v4.1-flash (two-pointer carry O(n+m)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 68 | text-justification | Accepted | local-deepseek-v4.1-flash (greedy packing) | нет | (см. commit) | Run 3/3, Submit Accepted |
