@@ -14,3 +14,4 @@
 | 15 | 3sum | Accepted | local-deepseek-v4.1-flash (sort+two pointers O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 16 | 3sum-closest | Accepted | local-deepseek-v4.1-flash (sort+two pointers) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 17 | letter-combinations-phone | Accepted | local-deepseek-v4.1-flash (backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 18 | 4sum | Accepted | local-deepseek-v4.1-flash (sort + O(n^3), long) | нет | (см. commit) | Run 2/2, Submit Accepted |
