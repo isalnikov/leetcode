@@ -1,0 +1,23 @@
+# LeetCode — журнал решения задач (ветка ghostline-java)
+
+Метод: оркестратор (браузер) → 2 субагента-решателя (qwen4-multilingual + local-deepseek-v4.1-flash) → арбитр-судья → сабмит на leetcode.com (Java) → коммит решения + разбор.
+Язык: Java. Комментарии в коде — русские. Отчёты — EN+RU.
+
+| # | Slug | Итог | Модель-победитель | Подсмотрено | Коммит | Заметки |
+|---|------|------|-------------------|-------------|--------|---------|
+| 5 | longest-palindromic-substring | Accepted | local-deepseek-v4.1-flash (Manacher O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted 0ms |
+| 6 | zigzag-conversion | Accepted | local-deepseek-v4.1-flash (cycle O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 7 | reverse-integer | Accepted | local-deepseek-v4.1-flash (overflow pre-check) | нет | (см. commit) | Run 3/3, Submit Accepted; без long |
+| 8 | string-to-integer-atoi | Accepted | local-deepseek-v4.1-flash (no-long precheck) | нет | (см. commit) | Run 5/5, Submit Accepted |
+| 10 | regular-expression-matching | Accepted | local-deepseek-v4.1-flash (DP O(mn)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 11 | container-with-most-water | Accepted | qwen4-multilingual (two-pointer O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 15 | 3sum | Accepted | local-deepseek-v4.1-flash (sort+two pointers O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 16 | 3sum-closest | Accepted | local-deepseek-v4.1-flash (sort+two pointers) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 17 | letter-combinations-phone | Accepted | local-deepseek-v4.1-flash (backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 18 | 4sum | Accepted | local-deepseek-v4.1-flash (sort + O(n^3), long) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 19 | remove-nth-node-from-end | Accepted | local-deepseek-v4.1-flash (two-pointer + dummy) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 22 | generate-parentheses | Accepted | local-deepseek-v4.1-flash (backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 23 | merge-k-sorted-lists | Accepted | local-deepseek-v4.1-flash (PriorityQueue O(N log k)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 24 | swap-nodes-in-pairs | Accepted | local-deepseek-v4.1-flash (dummy + rewiring) | нет | (см. commit) | Run 4/4, Submit Accepted |
+| 25 | reverse-nodes-in-k-group | Accepted | local-deepseek-v4.1-flash (dummy + in-place O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 28 | find-index-first-occurrence | Accepted | local-deepseek-v4.1-flash (KMP O(n+m)) | нет | (см. commit) | Run 2/2, Submit Accepted |
