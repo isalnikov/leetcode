@@ -7,3 +7,4 @@
 |---|------|------|-------------------|-------------|--------|---------|
 | 5 | longest-palindromic-substring | Accepted | local-deepseek-v4.1-flash (Manacher O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted 0ms |
 | 6 | zigzag-conversion | Accepted | local-deepseek-v4.1-flash (cycle O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 7 | reverse-integer | Accepted | local-deepseek-v4.1-flash (overflow pre-check) | нет | (см. commit) | Run 3/3, Submit Accepted; без long |
