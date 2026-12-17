@@ -38,3 +38,4 @@
 | 44 | wildcard-matching | Accepted | local-deepseek-v4.1-flash (greedy star-backtrack O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 45 | jump-game-ii | Accepted | local-deepseek-v4.1-flash (greedy levels O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 46 | permutations | Accepted | local-deepseek-v4.1-flash (used[] backtracking) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 47 | permutations-ii | Accepted | local-deepseek-v4.1-flash (sort+dup-skip backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
