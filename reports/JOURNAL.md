@@ -46,3 +46,4 @@
 | 52 | n-queens-ii | Accepted | local-deepseek-v4.1-flash (bitmask backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 53 | maximum-subarray | Accepted | local-deepseek-v4.1-flash (Kadane O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 54 | spiral-matrix | Accepted | local-deepseek-v4.1-flash (four boundaries) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 55 | jump-game | Accepted | local-deepseek-v4.1-flash (greedy reach O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
