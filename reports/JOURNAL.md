@@ -32,3 +32,4 @@
 | 38 | count-and-say | Accepted | local-deepseek-v4.1-flash (iterative RLE) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 39 | combination-sum | Accepted | qwen4-multilingual (backtracking, sort+break) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 40 | combination-sum-ii | Accepted | local-deepseek-v4.1-flash (sort+dup-skip backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 41 | first-missing-positive | Accepted | local-deepseek-v4.1-flash (cyclic sort O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
