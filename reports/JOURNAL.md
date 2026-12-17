@@ -58,3 +58,4 @@
 | 64 | minimum-path-sum | Accepted | local-deepseek-v4.1-flash (1D DP O(m*n)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 65 | valid-number | Accepted | qwen4-multilingual (flag DFA O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 66 | plus-one | Accepted | local-deepseek-v4.1-flash (carry scan O(n)/O(1)) | нет | (см. commit) | Run 4/4, Submit Accepted |
+| 67 | add-binary | Accepted | local-deepseek-v4.1-flash (two-pointer carry O(n+m)) | нет | (см. commit) | Run 2/2, Submit Accepted |
