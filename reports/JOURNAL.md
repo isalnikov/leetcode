@@ -151,3 +151,4 @@
 | 155 | min-stack | Accepted | local-deepseek-v4.1-flash (two stacks O(1)) | нет | (см. commit) | Run 1/1, Submit Accepted |
 | 198 | house-robber | Accepted | local-deepseek-v4.1-flash (rolling DP O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 160 | intersection-of-two-linked-lists | Accepted | local-deepseek-v4.1-flash (two pointers O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 162 | find-peak-element | Accepted | local-deepseek-v4.1-flash (binary search O(log n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
