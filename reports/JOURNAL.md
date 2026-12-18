@@ -106,3 +106,4 @@
 | 112 | path-sum-ii | Accepted | local-deepseek-v4.1-flash (DFS + backtracking) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 113 | path-sum-iii | Accepted | local-deepseek-v4.1-flash (prefix-sum + HashMap O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 118 | pascals-triangle | Accepted | local-deepseek-v4.1-flash (row-building O(n^2)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 119 | pascals-triangle-ii | Accepted | local-deepseek-v4.1-flash (1D in-place O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
