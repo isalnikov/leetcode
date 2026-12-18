@@ -92,3 +92,4 @@
 | 98 | validate-binary-search-tree | Accepted | local-deepseek-v4.1-flash (bounds recursion O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 99 | recover-binary-search-tree | Accepted | local-deepseek-v4.1-flash (inorder find-two O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 100 | same-tree | Accepted | local-deepseek-v4.1-flash (recursion) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 101 | symmetric-tree | Accepted | local-deepseek-v4.1-flash (mirror recursion O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
