@@ -225,3 +225,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC126 | word-ladder-ii | Accepted | local-deepseek-v4.1-flash (BFS parent-graph + backtrack; арбитр отсёк баг направления у A) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | LC147 | insertion-sort-list | Accepted | local-deepseek-v4.1-flash (insertion sort + dummy O(n²)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | LC174 | dungeon-game | Accepted | local-deepseek-v4.1-flash (bottom-right DP + long; арбитр отсёк баг угла у A) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| LC179 | largest-number | Accepted | local-deepseek-v4.1-flash (comparator b+a vs a+b) | нет | (см. commit) | Run 2/2, Submit Accepted |
