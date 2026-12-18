@@ -154,3 +154,4 @@
 | 162 | find-peak-element | Accepted | local-deepseek-v4.1-flash (binary search O(log n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 164 | maximum-gap | Accepted | local-deepseek-v4.1-flash (buckets/pigeonhole O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 165 | compare-version-numbers | Accepted | local-deepseek-v4.1-flash (two-pointer O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 166 | fraction-to-recurring-decimal | Accepted | local-deepseek-v4.1-flash (remainder map) | нет | (см. commit) | Compile Error→исправлено; Run 3/3, Submit Accepted |
