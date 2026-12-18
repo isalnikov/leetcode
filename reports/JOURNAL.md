@@ -158,3 +158,4 @@
 | 167 | two-sum-ii-input-array-is-sorted | Accepted | local-deepseek-v4.1-flash (two pointers O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 168 | excel-sheet-column-title | Accepted | local-deepseek-v4.1-flash (bijective base-26 O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 169 | majority-element | Accepted | local-deepseek-v4.1-flash (Boyer-Moore O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 171 | excel-sheet-column-number | Accepted | local-deepseek-v4.1-flash (base-26 O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
