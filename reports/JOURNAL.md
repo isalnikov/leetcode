@@ -125,3 +125,4 @@
 | 135 | candy | Accepted | local-deepseek-v4.1-flash (two-pass greedy O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 136 | single-number | Accepted | local-deepseek-v4.1-flash (XOR O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 137 | single-number-ii | Accepted | local-deepseek-v4.1-flash (bit-count mod 3 O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 138 | copy-list-with-random-pointer | Accepted | local-deepseek-v4.1-flash (HashMap two-pass O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
