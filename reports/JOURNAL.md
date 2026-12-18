@@ -114,3 +114,4 @@
 | 124 | best-time-to-buy-and-sell-stock-iv | Accepted | local-deepseek-v4.1-flash (greedy/k-DP O(n*k)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 125 | palindrome-number | Accepted | local-deepseek-v4.1-flash (reverse-half O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 126 | word-ladder-ii | Accepted | local-deepseek-v4.1-flash (BFS level-graph + DFS) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 127 | word-ladder | Accepted | local-deepseek-v4.1-flash (BFS O(N*L*26)) | нет | (см. commit) | Run 2/2, Submit Accepted |
