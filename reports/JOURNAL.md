@@ -90,3 +90,4 @@
 | 96 | unique-binary-search-trees | Accepted | local-deepseek-v4.1-flash (Catalan DP O(n^2)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 97 | interleaving-string | Accepted | local-deepseek-v4.1-flash (1D DP O(n*m)/O(m)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 98 | validate-binary-search-tree | Accepted | local-deepseek-v4.1-flash (bounds recursion O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 99 | recover-binary-search-tree | Accepted | local-deepseek-v4.1-flash (inorder find-two O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
