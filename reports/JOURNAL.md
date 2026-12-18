@@ -186,3 +186,4 @@
 | 217 | contains-duplicate | Accepted | local-deepseek-v4.1-flash (HashSet O(n)/O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 218 | the-skyline-problem | Accepted | local-deepseek-v4.1-flash (sweep-line + max-heap O(n log n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 219 | contains-duplicate-ii | Accepted | local-deepseek-v4.1-flash (sliding window HashSet O(n)/O(k)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 220 | contains-duplicate-iii | Accepted | local-deepseek-v4.1-flash (TreeSet window O(n log k)) | нет | (см. commit) | Run 2/2, Submit Accepted |
