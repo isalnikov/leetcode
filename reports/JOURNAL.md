@@ -194,3 +194,4 @@
 | 225 | implement-stack-using-queues | Accepted | local-deepseek-v4.1-flash (rotate queue) | нет | (см. commit) | Run 1/1, Submit Accepted |
 | 226 | invert-binary-tree | Accepted | local-deepseek-v4.1-flash (recursive swap O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 227 | basic-calculator-ii | Accepted | local-deepseek-v4.1-flash (stack + deferred op O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 228 | summary-ranges | Accepted | local-deepseek-v4.1-flash (track start O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
