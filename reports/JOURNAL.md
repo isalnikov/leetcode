@@ -198,3 +198,4 @@
 | 229 | majority-element-ii | Accepted | local-deepseek-v4.1-flash (Boyer-Moore 2 candidates O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 230 | kth-smallest-element-in-a-bst | Accepted | local-deepseek-v4.1-flash (in-order stack O(h+k)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 231 | power-of-two | Accepted | local-deepseek-v4.1-flash (bit trick O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 232 | implement-queue-using-stacks | Accepted | local-deepseek-v4.1-flash (two stacks amort O(1)) | нет | (см. commit) | Run 1/1, Submit Accepted |
