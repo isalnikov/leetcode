@@ -229,3 +229,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC191 | number-of-1-bits | Accepted | local-deepseek-v4.1-flash (Kernighan O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | — | ДЫРЫ ЗАКРЫТЫ | LC 50,126,147,174,179,191 все Accepted | — | — | — | переход к вперёд с LC 257 |
 | LC257 | binary-tree-paths | Accepted | local-deepseek-v4.1-flash (DFS path O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| LC258 | add-digits | Accepted | local-deepseek-v4.1-flash (digital root O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| LC259 | 3sum-smaller | SKIPPED | premium | — | — | пропущен |
