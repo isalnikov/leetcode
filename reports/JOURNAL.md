@@ -221,3 +221,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 - «Дыры» (бесплатные, не решены — марафон пропустил из-за неверных слага): LC 50 Pow(x,n), 126 Word Ladder II, 147 Insertion Sort List, 174 Dungeon Game, 179 Largest Number, 191 Number of 1 Bits.
 - Решение пользователя: сначала закрыть дыры (50,126,147,174,179,191), затем вперёд с LC 257.
 - Примечание: #250/#254/#255 в журнале — фактические слаги same-tree(LC100)/interval-list-intersections(LC986)/verify-preorder-serialization(LC331); LC250/254/255 на самом деле платные. Исправляю учёт: дальнейшая работа — по точным слагам из GraphQL.
+| LC50 | powx-n | Accepted | local-deepseek-v4.1-flash (binary exp O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
