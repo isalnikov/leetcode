@@ -175,3 +175,4 @@
 | 206 | reverse-linked-list | Accepted | local-deepseek-v4.1-flash (iterative reversal O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 207 | course-schedule | Accepted | local-deepseek-v4.1-flash (Kahn topological sort O(V+E)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 208 | implement-trie-prefix-tree | Accepted | local-deepseek-v4.1-flash (trie children[26] O(L)) | нет | (см. commit) | Run 1/1, Submit Accepted |
+| 209 | minimum-size-subarray-sum | Accepted | local-deepseek-v4.1-flash (sliding window O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
