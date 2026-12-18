@@ -119,3 +119,4 @@
 | 129 | sum-root-to-leaf-numbers | Accepted | local-deepseek-v4.1-flash (DFS accumulator O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 130 | surrounded-regions | Accepted | local-deepseek-v4.1-flash (border DFS, iterative) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 131 | palindrome-partitioning | Accepted | local-deepseek-v4.1-flash (DP table + backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 132 | palindrome-partitioning-ii | Accepted | local-deepseek-v4.1-flash (DP + palindrome table O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
