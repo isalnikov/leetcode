@@ -85,3 +85,4 @@
 | 91 | decode-ways | Accepted | local-deepseek-v4.1-flash (rolling DP O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 92 | reverse-linked-list-ii | Accepted | local-deepseek-v4.1-flash (dummy + head-insertion O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 93 | restore-ip-addresses | Accepted | local-deepseek-v4.1-flash (segment backtracking) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 94 | binary-tree-inorder-traversal | Accepted | local-deepseek-v4.1-flash (iterative stack O(n)) | нет | (см. commit) | Run 4/4, Submit Accepted |
