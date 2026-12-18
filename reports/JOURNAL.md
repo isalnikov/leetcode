@@ -179,3 +179,4 @@
 | 210 | course-schedule-ii | Accepted | local-deepseek-v4.1-flash (Kahn topological sort O(V+E)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 211 | design-add-and-search-words-data-structure | Accepted | local-deepseek-v4.1-flash (trie + backtracking) | нет | (см. commit) | Run 1/1, Submit Accepted |
 | 212 | word-search-ii | Accepted | local-deepseek-v4.1-flash (trie + DFS pruning) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 213 | house-robber-ii | Accepted | local-deepseek-v4.1-flash (circle → 2 linear O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
