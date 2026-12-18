@@ -111,3 +111,4 @@
 | 121 | best-time-to-buy-and-sell-stock | Accepted | local-deepseek-v4.1-flash (min-so-far O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 122 | best-time-to-buy-and-sell-stock-ii | Accepted | local-deepseek-v4.1-flash (greedy positive diffs O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 123 | best-time-to-buy-and-sell-stock-iii | Accepted | local-deepseek-v4.1-flash (4-state DP O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 124 | best-time-to-buy-and-sell-stock-iv | Accepted | local-deepseek-v4.1-flash (greedy/k-DP O(n*k)) | нет | (см. commit) | Run 2/2, Submit Accepted |
