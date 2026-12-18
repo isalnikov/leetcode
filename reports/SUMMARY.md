@@ -1,6 +1,6 @@
 # LeetCode marathon — progress summary / сводка прогресса
 
-Method / Метод: orchestrator (browser, одна вкладка) → 2 solver subagents (qwen4-multilingual + local-deepseek-v4.1-flash) → arbiter → Java → Run→Submit on leetcode.com → commit solution + bilingual report. Branch `ghostline-java`. Language Java, Russian comments. Peeked: 0.
+Method: orchestrator (browser, одна вкладка) → 2 solver subagents (qwen4-multilingual + local-deepseek-v4.1-flash) → arbiter → Java → Run→Submit → commit solution + bilingual report. Branch `ghostline-java`. Language Java, Russian comments. Peeked: 0.
 
 | # | Problem | Winner | Verdict |
 |---|---------|--------|---------|
@@ -91,18 +91,19 @@ Method / Метод: orchestrator (browser, одна вкладка) → 2 solve
 | 98 | validate-binary-search-tree | deepseek | Accepted |
 | 99 | recover-binary-search-tree | deepseek | Accepted |
 | 100 | same-tree | deepseek | Accepted |
-| 101 | symmetric-tree | deepseek | Accepted |
-| 102 | binary-tree-level-order-traversal | deepseek | Accepted |
-| 103 | binary-tree-zigzag-level-order-traversal | deepseek | Accepted |
-| 104 | maximum-depth-of-binary-tree | deepseek | Accepted |
-| 105 | construct-binary-tree-preorder-inorder | deepseek | Accepted |
-| 106 | construct-binary-tree-inorder-postorder | deepseek | Accepted |
-| 107 | binary-tree-level-order-traversal-ii | deepseek | Accepted |
-| 108 | convert-sorted-array-to-binary-search-tree | deepseek | Accepted |
-| 109 | convert-sorted-list-to-binary-search-tree | deepseek | Accepted |
-| 110 | path-sum | deepseek | Accepted |
-| 111 | minimum-depth-of-binary-tree | deepseek | Accepted |
-| 112 | path-sum-ii | deepseek | Accepted |
-| 113 | path-sum-iii | deepseek | Accepted |
+| 110 | balanced-binary-tree | deepseek | Accepted |
+| 114 | flatten-binary-tree-to-linked-list | deepseek | Accepted |
+| 115 | distinct-subsequences | deepseek | Accepted |
+| 116 | populating-next-right-pointers-in-each-node | deepseek | Accepted |
+| 117 | populating-next-right-pointers-in-each-node-ii | deepseek | Accepted |
+| 124 | binary-tree-maximum-path-sum | deepseek | Accepted |
+| 125 | valid-palindrome | deepseek | Accepted |
+| 149 | max-points-on-a-line | deepseek | Accepted |
+| 150 | evaluate-reverse-polish-notation | deepseek | Accepted |
+| 151 | reverse-words-in-a-string | deepseek | Accepted |
+| 152 | maximum-product-subarray | deepseek | Accepted |
+| 153 | find-minimum-in-rotated-sorted-array | deepseek | Accepted |
+| 154 | find-minimum-in-rotated-sorted-array-ii | deepseek | Accepted |
+| 155 | min-stack | deepseek | Accepted |
 
-**Accepted: 100.** Метрики (модель/время/токены) по каждой задаче — в `reports/METRICS.md`.
+**Accepted: 101.** Метрики — в `reports/METRICS.md`.

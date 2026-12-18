@@ -91,19 +91,19 @@
 | 98 | validate-binary-search-tree | deepseek | 6.3 | 46099 | 3.7 | 45181 |
 | 99 | recover-binary-search-tree | deepseek | 11.1 | 46719 | 4.8 | 45317 |
 | 100 | same-tree | deepseek | 5.7 | 46010 | 4.1 | 45182 |
-| 101 | symmetric-tree | deepseek | 8.0 | 46346 | 3.1 | 45119 |
-| 102 | binary-tree-level-order-traversal | deepseek | 4.5 | 45887 | 3.0 | 45112 |
-| 103 | binary-tree-zigzag-level-order-traversal | deepseek | 5.2 | 45949 | 5.0 | 90150 |
-| 104 | maximum-depth-of-binary-tree | deepseek | 5.2 | 45716 | 4.5 | 44993 |
-| 105 | construct-binary-tree-preorder-inorder | deepseek | 7.4 | 46247 | 5.4 | 45383 |
-| 106 | construct-binary-tree-inorder-postorder | deepseek | 6.4 | 46161 | 5.2 | 45272 |
-| 107 | binary-tree-level-order-traversal-ii | deepseek | 5.3 | 45995 | 3.9 | 45173 |
-| 108 | convert-sorted-array-to-binary-search-tree | deepseek | 19.0 | 93731 | 4.1 | 45149 |
-| 109 | convert-sorted-list-to-binary-search-tree | deepseek | 6.2 | 46075 | 4.8 | 45286 |
-| 110 | path-sum | deepseek | 5.4 | 46012 | 3.4 | 45134 |
-| 111 | minimum-depth-of-binary-tree | deepseek | 6.5 | 46078 | 5.2 | 45138 |
-| 112 | path-sum-ii | deepseek | 8.9 | 46440 | 5.3 | 45310 |
-| 113 | path-sum-iii | deepseek | 6.2 | 46079 | 4.9 | 45381 |
+| 110 | balanced-binary-tree | deepseek | 8.5 | 46458 | 6.9 | 45249 |
+| 114 | flatten-binary-tree-to-linked-list | deepseek | 12.2 | 46609 | 5.6 | 45222 |
+| 115 | distinct-subsequences | deepseek | 30.0 | 93243 | 4.9 | 45152 |
+| 116 | populating-next-right-pointers-in-each-node | deepseek | 6.2 | 46000 | 4.5 | 45141 |
+| 117 | populating-next-right-pointers-in-each-node-ii | deepseek | 15.1 | 46580 | 8.4 | 45268 |
+| 124 | binary-tree-maximum-path-sum | deepseek | 21.4 | 138796 | 9.3 | 45392 |
+| 125 | valid-palindrome | deepseek | 6.1 | 45992 | 7.1 | 45122 |
+| 149 | max-points-on-a-line | deepseek | 29.5 | 140785 | 9.9 | 45498 |
+| 150 | evaluate-reverse-polish-notation | deepseek | 8.0 | 46179 | 6.8 | 45168 |
+| 151 | reverse-words-in-a-string | deepseek | 7.4 | 46043 | 5.6 | 45104 |
+| 152 | maximum-product-subarray | deepseek | 8.1 | 45923 | 7.8 | 45114 |
+| 153 | find-minimum-in-rotated-sorted-array | deepseek | 5.4 | 45946 | 6.8 | 45118 |
+| 154 | find-minimum-in-rotated-sorted-array-ii | deepseek | 8.7 | 46317 | 9.7 | 45261 |
+| 155 | min-stack | deepseek | 8.6 | 45958 | 7.9 | 45153 |
 
-Суммарно токенов субагентов: qwen4 = 5913008, local-deepseek = 5711273, всего = 11624281.
-Time = (time_updated - time_created) сессии субагента; tokens = input+output+reasoning.
+Суммарно токенов субагентов: qwen4 = 5913370, local-deepseek = 5945386, всего = 11858756.
