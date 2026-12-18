@@ -128,3 +128,4 @@
 | 138 | copy-list-with-random-pointer | Accepted | local-deepseek-v4.1-flash (HashMap two-pass O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 139 | word-break | Accepted | local-deepseek-v4.1-flash (DP over prefixes O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 140 | word-break-ii | Accepted | local-deepseek-v4.1-flash (backtracking + memo) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 141 | linked-list-cycle | Accepted | local-deepseek-v4.1-flash (Floyd O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
