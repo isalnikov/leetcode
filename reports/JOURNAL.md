@@ -188,3 +188,4 @@
 | 219 | contains-duplicate-ii | Accepted | local-deepseek-v4.1-flash (sliding window HashSet O(n)/O(k)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 220 | contains-duplicate-iii | Accepted | local-deepseek-v4.1-flash (TreeSet window O(n log k)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 221 | maximal-square | Accepted | local-deepseek-v4.1-flash (DP O(m*n)/O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 222 | count-complete-tree-nodes | Accepted | local-deepseek-v4.1-flash (height-spine O(log² n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
