@@ -234,3 +234,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC260 | single-number-iii | Accepted | local-deepseek-v4.1-flash (XOR + lowest bit O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | LC261 | graph-valid-tree | SKIPPED | premium | — | — | пропущен |
 | LC262 | trips-and-users | SKIPPED | SQL/database (не Java-алгоритм) | — | — | пропущен |
+| LC263 | ugly-number | Accepted | local-deepseek-v4.1-flash (divide out 2,3,5 O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
