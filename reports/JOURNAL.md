@@ -139,3 +139,4 @@
 | 114 | flatten-binary-tree-to-linked-list | Accepted | local-deepseek-v4.1-flash (Morris-like O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 115 | distinct-subsequences | Accepted | local-deepseek-v4.1-flash (1D DP O(n*m)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 116 | populating-next-right-pointers-in-each-node | Accepted | local-deepseek-v4.1-flash (O(1) next-pointers) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 117 | populating-next-right-pointers-in-each-node-ii | Accepted | local-deepseek-v4.1-flash (BFS O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
