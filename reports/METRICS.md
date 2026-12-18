@@ -74,6 +74,16 @@
 | 81 | search-in-rotated-sorted-array-ii | deepseek | 10.9 | 46708 | 6.9 | 45226 |
 | 82 | remove-duplicates-sorted-list-ii | deepseek | 8.1 | 46257 | 5.0 | 45059 |
 | 83 | remove-duplicates-sorted-list | deepseek | 4.6 | 45880 | 2.9 | 45092 |
+| 84 | largest-rectangle-in-histogram | deepseek | 12.7 | 46646 | 5.6 | 45138 |
+| 85 | maximal-rectangle | deepseek | 22.1 | 141535 | 6.2 | 45490 |
+| 86 | partition-list | deepseek | 10.3 | 46579 | 3.8 | 45181 |
+| 87 | scramble-string | deepseek | 9.0 | 46473 | 10.1 | 46552 |
+| 88 | merge-sorted-array | deepseek | 5.9 | 46053 | 3.3 | 45136 |
+| 89 | gray-code | deepseek | 5.2 | 45855 | 6.2 | 45078 |
+| 90 | subsets-ii | deepseek | 5.9 | 46075 | 3.8 | 45241 |
+| 91 | decode-ways | deepseek | 7.2 | 46184 | 3.8 | 45256 |
+| 92 | reverse-linked-list-ii | deepseek | 7.4 | 46245 | 4.0 | 45268 |
+| 93 | restore-ip-addresses | deepseek | 17.0 | 93761 | 29.5 | 99503 |
 
-Суммарно токенов: qwen4 = 4318056, local-deepseek = 4087636, всего = 8405692.
+Суммарно токенов: qwen4 = 4825899, local-deepseek = 4693042, всего = 9518941.
 Note: time = (time_updated - time_created) сессии субагента; tokens = input+output+reasoning.

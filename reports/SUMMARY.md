@@ -74,5 +74,15 @@ Method / Метод: orchestrator (browser, одна вкладка) → 2 solve
 | 81 | search-in-rotated-sorted-array-ii | deepseek | Accepted |
 | 82 | remove-duplicates-sorted-list-ii | deepseek | Accepted |
 | 83 | remove-duplicates-sorted-list | deepseek | Accepted |
+| 84 | largest-rectangle-in-histogram | deepseek | Accepted |
+| 85 | maximal-rectangle | deepseek | Accepted |
+| 86 | partition-list | deepseek | Accepted |
+| 87 | scramble-string | deepseek | Accepted |
+| 88 | merge-sorted-array | deepseek | Accepted |
+| 89 | gray-code | deepseek | Accepted |
+| 90 | subsets-ii | deepseek | Accepted |
+| 91 | decode-ways | deepseek | Accepted |
+| 92 | reverse-linked-list-ii | deepseek | Accepted |
+| 93 | restore-ip-addresses | deepseek | Accepted |
 
-**Accepted: 70.** Метрики по каждой задаче — в `reports/METRICS.md`.
+**Accepted: 80.** Метрики по каждой задаче — в `reports/METRICS.md`.
