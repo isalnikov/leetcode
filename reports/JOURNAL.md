@@ -173,3 +173,4 @@
 | 204 | count-primes | Accepted | local-deepseek-v4.1-flash (sieve O(n log log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 205 | isomorphic-strings | Accepted | local-deepseek-v4.1-flash (bijection maps O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 206 | reverse-linked-list | Accepted | local-deepseek-v4.1-flash (iterative reversal O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 207 | course-schedule | Accepted | local-deepseek-v4.1-flash (Kahn topological sort O(V+E)) | нет | (см. commit) | Run 2/2, Submit Accepted |
