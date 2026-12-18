@@ -96,3 +96,4 @@
 | 102 | binary-tree-level-order-traversal | Accepted | local-deepseek-v4.1-flash (BFS by levels O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 103 | binary-tree-zigzag-level-order-traversal | Accepted | local-deepseek-v4.1-flash (BFS + alternating reverse) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 104 | maximum-depth-of-binary-tree | Accepted | local-deepseek-v4.1-flash (recursion O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 105 | construct-binary-tree-preorder-inorder | Accepted | local-deepseek-v4.1-flash (recursion + inIndex map O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
