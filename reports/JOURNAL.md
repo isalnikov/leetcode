@@ -109,3 +109,4 @@
 | 119 | pascals-triangle-ii | Accepted | local-deepseek-v4.1-flash (1D in-place O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 120 | triangle | Accepted | local-deepseek-v4.1-flash (bottom-up DP O(n^2)/O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 121 | best-time-to-buy-and-sell-stock | Accepted | local-deepseek-v4.1-flash (min-so-far O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 122 | best-time-to-buy-and-sell-stock-ii | Accepted | local-deepseek-v4.1-flash (greedy positive diffs O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
