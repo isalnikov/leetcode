@@ -134,3 +134,4 @@
 | 144 | binary-tree-preorder-traversal | Accepted | local-deepseek-v4.1-flash (iterative stack O(n)) | нет | (см. commit) | Run 4/4, Submit Accepted |
 | 145 | binary-tree-postorder-traversal | Accepted | local-deepseek-v4.1-flash (reverse-preorder iterative) | нет | (см. commit) | Run 4/4, Submit Accepted |
 | 146 | lru-cache | Accepted | local-deepseek-v4.1-flash (HashMap + DLL O(1)) | нет | (см. commit) | Run 1/1, Submit Accepted |
+| 147 | sort-list | Accepted | local-deepseek-v4.1-flash (merge sort O(n log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
