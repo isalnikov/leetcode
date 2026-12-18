@@ -170,3 +170,4 @@
 | 201 | bitwise-and-of-numbers-range | Accepted | local-deepseek-v4.1-flash (common prefix O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 202 | happy-number | Accepted | local-deepseek-v4.1-flash (Floyd O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 203 | remove-linked-list-elements | Accepted | local-deepseek-v4.1-flash (dummy node O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 204 | count-primes | Accepted | local-deepseek-v4.1-flash (sieve O(n log log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
