@@ -131,3 +131,4 @@
 | 141 | linked-list-cycle | Accepted | local-deepseek-v4.1-flash (Floyd O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 142 | linked-list-cycle-ii | Accepted | local-deepseek-v4.1-flash (Floyd + reset O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 143 | reorder-list | Accepted | local-deepseek-v4.1-flash (middle+reverse+merge O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 144 | binary-tree-preorder-traversal | Accepted | local-deepseek-v4.1-flash (iterative stack O(n)) | нет | (см. commit) | Run 4/4, Submit Accepted |
