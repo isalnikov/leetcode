@@ -105,3 +105,4 @@
 | 111 | minimum-depth-of-binary-tree | Accepted | local-deepseek-v4.1-flash (recursion + null-handling O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 112 | path-sum-ii | Accepted | local-deepseek-v4.1-flash (DFS + backtracking) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 113 | path-sum-iii | Accepted | local-deepseek-v4.1-flash (prefix-sum + HashMap O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 118 | pascals-triangle | Accepted | local-deepseek-v4.1-flash (row-building O(n^2)) | нет | (см. commit) | Run 2/2, Submit Accepted |
