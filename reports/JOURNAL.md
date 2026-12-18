@@ -191,3 +191,4 @@
 | 222 | count-complete-tree-nodes | Accepted | local-deepseek-v4.1-flash (height-spine O(log² n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 223 | rectangle-area | Accepted | local-deepseek-v4.1-flash (inclusion-exclusion O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 224 | basic-calculator | Accepted | local-deepseek-v4.1-flash (stack O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 225 | implement-stack-using-queues | Accepted | local-deepseek-v4.1-flash (rotate queue) | нет | (см. commit) | Run 1/1, Submit Accepted |
