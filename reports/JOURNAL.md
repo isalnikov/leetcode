@@ -99,3 +99,4 @@
 | 105 | construct-binary-tree-preorder-inorder | Accepted | local-deepseek-v4.1-flash (recursion + inIndex map O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 106 | construct-binary-tree-inorder-postorder | Accepted | local-deepseek-v4.1-flash (recursion + inIndex map O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 107 | binary-tree-level-order-traversal-ii | Accepted | local-deepseek-v4.1-flash (BFS + reverse) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 108 | convert-sorted-array-to-binary-search-tree | Accepted | local-deepseek-v4.1-flash (middle-as-root O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
