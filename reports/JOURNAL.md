@@ -121,3 +121,4 @@
 | 131 | palindrome-partitioning | Accepted | local-deepseek-v4.1-flash (DP table + backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 132 | palindrome-partitioning-ii | Accepted | local-deepseek-v4.1-flash (DP + palindrome table O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 133 | clone-graph | Accepted | qwen4-multilingual (DFS + local HashMap) | нет | (см. commit) | Арбитр выбрал qwen4 (локальная карта); Run 3/3, Submit Accepted |
+| 134 | gas-station | Accepted | local-deepseek-v4.1-flash (greedy single pass O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
