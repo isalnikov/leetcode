@@ -207,3 +207,4 @@
 | 238 | product-of-array-except-self | Accepted | local-deepseek-v4.1-flash (prefix/suffix O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 239 | sliding-window-maximum | Accepted | local-deepseek-v4.1-flash (monotonic deque O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 240 | search-a-2d-matrix-ii | Accepted | local-deepseek-v4.1-flash (staircase search O(m+n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 241 | different-ways-to-add-parentheses | Accepted | local-deepseek-v4.1-flash (D&C + memo O(C(n))) | нет | (см. commit) | Run 2/2, Submit Accepted |
