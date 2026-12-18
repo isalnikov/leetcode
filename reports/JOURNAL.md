@@ -231,3 +231,6 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC257 | binary-tree-paths | Accepted | local-deepseek-v4.1-flash (DFS path O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | LC258 | add-digits | Accepted | local-deepseek-v4.1-flash (digital root O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | LC259 | 3sum-smaller | SKIPPED | premium | — | — | пропущен |
+| LC260 | single-number-iii | Accepted | local-deepseek-v4.1-flash (XOR + lowest bit O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| LC261 | graph-valid-tree | SKIPPED | premium | — | — | пропущен |
+| LC262 | trips-and-users | SKIPPED | SQL/database (не Java-алгоритм) | — | — | пропущен |
