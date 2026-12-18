@@ -140,3 +140,4 @@
 | 115 | distinct-subsequences | Accepted | local-deepseek-v4.1-flash (1D DP O(n*m)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 116 | populating-next-right-pointers-in-each-node | Accepted | local-deepseek-v4.1-flash (O(1) next-pointers) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 117 | populating-next-right-pointers-in-each-node-ii | Accepted | local-deepseek-v4.1-flash (BFS O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 124 | binary-tree-maximum-path-sum | Accepted | local-deepseek-v4.1-flash (DFS path-sum O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
