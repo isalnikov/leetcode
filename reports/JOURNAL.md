@@ -86,3 +86,4 @@
 | 92 | reverse-linked-list-ii | Accepted | local-deepseek-v4.1-flash (dummy + head-insertion O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 93 | restore-ip-addresses | Accepted | local-deepseek-v4.1-flash (segment backtracking) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 94 | binary-tree-inorder-traversal | Accepted | local-deepseek-v4.1-flash (iterative stack O(n)) | нет | (см. commit) | Run 4/4, Submit Accepted |
+| 95 | unique-binary-search-trees-ii | Accepted | local-deepseek-v4.1-flash (recursive root enumeration) | нет | (см. commit) | Run 2/2, Submit Accepted |
