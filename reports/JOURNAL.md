@@ -117,3 +117,4 @@
 | 127 | word-ladder | Accepted | local-deepseek-v4.1-flash (BFS O(N*L*26)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 128 | longest-consecutive-sequence | Accepted | local-deepseek-v4.1-flash (HashSet + start walk O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 129 | sum-root-to-leaf-numbers | Accepted | local-deepseek-v4.1-flash (DFS accumulator O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 130 | surrounded-regions | Accepted | local-deepseek-v4.1-flash (border DFS, iterative) | нет | (см. commit) | Run 2/2, Submit Accepted |
