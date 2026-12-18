@@ -214,3 +214,10 @@
 | 251-253 | flatten-2d-vector, meeting-rooms, meeting-rooms-ii | SKIPPED | premium/locked | — | — | пропущены |
 | 254 | interval-list-intersections | Accepted | local-deepseek-v4.1-flash (two pointers O(m+n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 255 | verify-preorder-serialization-of-a-binary-tree | Accepted | local-deepseek-v4.1-flash (slot counting O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+
+## Корректировка (после #255): премиум-стена + «дыры»
+GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых бесплатных, 112 платных.
+- PREMIUM (пропускаю, недоступно без подписки): LC 243–256, 259, 261, 265–267, 269–270 и др.
+- «Дыры» (бесплатные, не решены — марафон пропустил из-за неверных слага): LC 50 Pow(x,n), 126 Word Ladder II, 147 Insertion Sort List, 174 Dungeon Game, 179 Largest Number, 191 Number of 1 Bits.
+- Решение пользователя: сначала закрыть дыры (50,126,147,174,179,191), затем вперёд с LC 257.
+- Примечание: #250/#254/#255 в журнале — фактические слаги same-tree(LC100)/interval-list-intersections(LC986)/verify-preorder-serialization(LC331); LC250/254/255 на самом деле платные. Исправляю учёт: дальнейшая работа — по точным слагам из GraphQL.
