@@ -83,3 +83,4 @@
 | 89 | gray-code | Accepted | local-deepseek-v4.1-flash (gray formula O(2^n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 90 | subsets-ii | Accepted | local-deepseek-v4.1-flash (sort + dup-skip) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 91 | decode-ways | Accepted | local-deepseek-v4.1-flash (rolling DP O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 92 | reverse-linked-list-ii | Accepted | local-deepseek-v4.1-flash (dummy + head-insertion O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
