@@ -87,3 +87,4 @@
 | 93 | restore-ip-addresses | Accepted | local-deepseek-v4.1-flash (segment backtracking) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 94 | binary-tree-inorder-traversal | Accepted | local-deepseek-v4.1-flash (iterative stack O(n)) | нет | (см. commit) | Run 4/4, Submit Accepted |
 | 95 | unique-binary-search-trees-ii | Accepted | local-deepseek-v4.1-flash (recursive root enumeration) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 96 | unique-binary-search-trees | Accepted | local-deepseek-v4.1-flash (Catalan DP O(n^2)) | нет | (см. commit) | Run 2/2, Submit Accepted |
