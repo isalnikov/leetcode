@@ -166,3 +166,4 @@
 | 189 | rotate-array | Accepted | local-deepseek-v4.1-flash (triple reversal O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 190 | reverse-bits | Accepted | local-deepseek-v4.1-flash (32-bit shift O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 199 | binary-tree-right-side-view | Accepted | local-deepseek-v4.1-flash (BFS last-of-level O(n)) | нет | (см. commit) | Run 4/4, Submit Accepted |
+| 200 | number-of-islands | Accepted | local-deepseek-v4.1-flash (iterative flood fill O(m*n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
