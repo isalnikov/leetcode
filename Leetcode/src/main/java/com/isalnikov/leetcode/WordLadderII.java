@@ -1,7 +1,7 @@
 /**
  * LeetCode 126 — Word Ladder II (Hard).
  * https://leetcode.com/problems/word-ladder-ii/
- * Accepted (Java). Выбрано арбитром GhostLine (оба кандидата корректны).
+ * Accepted (Java). Арбитр: local-deepseek (корректный DFS от endWord; у другого баг направления).
  */
 package com.isalnikov.leetcode;
 
@@ -17,67 +17,62 @@ import java.util.Set;
 public class WordLadderII {
 
     /**
-     * Задача: все кратчайшие цепочки преобразований beginWord → endWord.
+     * Задача: все кратчайшие цепочки замены одной буквы beginWord→endWord.
      *
-     * Инсайт: BFS уровня за уровнем строит граф кратчайших путей (dist + neighbors),
-     * затем DFS-бэктрекинг собирает все пути по этому графу.
+     * Инсайт: BFS по уровням строит граф родителей (слово → предки); стоп на уровне endWord;
+     * затем DFS от endWord к beginWord собирает все пути.
      *
-     * BFS O(N·L·26); DFS — по размеру вывода.
+     * Время O(N·L²), память O(N·L).
      */
     public List<List<String>> findLadders(String beginWord, String endWord, List<String> wordList) {
         List<List<String>> res = new ArrayList<>();
-        Set<String> wordSet = new HashSet<>(wordList);
-        if (!wordSet.contains(endWord)) return res;
-        Map<String, Integer> dist = new HashMap<>();
-        Map<String, List<String>> neighbors = new HashMap<>();
-        bfs(beginWord, endWord, wordSet, dist, neighbors);
-        if (!dist.containsKey(endWord)) return res;
-        List<String> path = new ArrayList<>();
-        path.add(beginWord);
-        dfs(beginWord, endWord, neighbors, path, res);
+        Set<String> dict = new HashSet<>(wordList);
+        if (!dict.contains(endWord)) return res;
+        Map<String, List<String>> parents = new HashMap<>();
+        Set<String> visited = new HashSet<>();
+        Set<String> currentLevel = new HashSet<>();
+        currentLevel.add(beginWord);
+        visited.add(beginWord);
+        boolean found = false;
+        while (!currentLevel.isEmpty() && !found) {
+            Set<String> nextLevel = new HashSet<>();
+            for (String word : currentLevel) {
+                char[] chars = word.toCharArray();
+                for (int i = 0; i < chars.length; i++) {
+                    char old = chars[i];
+                    for (char c = 'a'; c <= 'z'; c++) {
+                        if (c == old) continue;
+                        chars[i] = c;
+                        String next = new String(chars);
+                        if (dict.contains(next) && !visited.contains(next)) {
+                            if (next.equals(endWord)) found = true;
+                            nextLevel.add(next);
+                            parents.computeIfAbsent(next, k -> new ArrayList<>()).add(word);
+                        }
+                    }
+                    chars[i] = old;
+                }
+            }
+            visited.addAll(nextLevel);
+            currentLevel = nextLevel;
+        }
+        if (!found) return res;
+        Deque<String> path = new ArrayDeque<>();
+        dfs(endWord, beginWord, parents, path, res);
         return res;
     }
 
-    private void bfs(String begin, String end, Set<String> wordSet,
-                     Map<String, Integer> dist, Map<String, List<String>> neighbors) {
-        dist.put(begin, 0);
-        Deque<String> queue = new ArrayDeque<>();
-        queue.add(begin);
-        boolean found = false;
-        while (!queue.isEmpty() && !found) {
-            int levelSize = queue.size();
-            for (int i = 0; i < levelSize; i++) {
-                String word = queue.poll();
-                int d = dist.get(word);
-                char[] chars = word.toCharArray();
-                for (int j = 0; j < chars.length; j++) {
-                    char old = chars[j];
-                    for (char c = 'a'; c <= 'z'; c++) {
-                        if (c == old) continue;
-                        chars[j] = c;
-                        String next = new String(chars);
-                        if (wordSet.contains(next)) {
-                            if (!dist.containsKey(next)) {
-                                dist.put(next, d + 1);
-                                neighbors.computeIfAbsent(word, k -> new ArrayList<>()).add(next);
-                                if (next.equals(end)) found = true;
-                                queue.add(next);
-                            } else if (dist.get(next) == d + 1) {
-                                neighbors.computeIfAbsent(word, k -> new ArrayList<>()).add(next);
-                            }
-                        }
-                    }
-                    chars[j] = old;
-                }
+    private void dfs(String word, String beginWord, Map<String, List<String>> parents,
+                     Deque<String> path, List<List<String>> res) {
+        path.addFirst(word);
+        if (word.equals(beginWord)) {
+            res.add(new ArrayList<>(path));
+        } else {
+            List<String> ps = parents.get(word);
+            if (ps != null) {
+                for (String p : ps) dfs(p, beginWord, parents, path, res);
             }
         }
-    }
-
-    private void dfs(String word, String end, Map<String, List<String>> neighbors,
-                     List<String> path, List<List<String>> res) {
-        if (word.equals(end)) { res.add(new ArrayList<>(path)); return; }
-        List<String> nexts = neighbors.get(word);
-        if (nexts == null) return;
-        for (String next : nexts) { path.add(next); dfs(next, end, neighbors, path, res); path.remove(path.size() - 1); }
+        path.removeFirst();
     }
 }
