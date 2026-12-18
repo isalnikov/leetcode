@@ -163,3 +163,4 @@
 | 173 | binary-search-tree-iterator | Accepted | local-deepseek-v4.1-flash (stack left-spine O(1) amort) | нет | (см. commit) | Run 1/1, Submit Accepted |
 | 187 | repeated-dna-sequences | Accepted | local-deepseek-v4.1-flash (sliding window + 2 sets O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 188 | best-time-to-buy-and-sell-stock-iv | Accepted | local-deepseek-v4.1-flash (greedy + k-DP O(n*k)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 189 | rotate-array | Accepted | local-deepseek-v4.1-flash (triple reversal O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
