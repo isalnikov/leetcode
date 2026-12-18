@@ -123,3 +123,4 @@
 | 133 | clone-graph | Accepted | qwen4-multilingual (DFS + local HashMap) | нет | (см. commit) | Арбитр выбрал qwen4 (локальная карта); Run 3/3, Submit Accepted |
 | 134 | gas-station | Accepted | local-deepseek-v4.1-flash (greedy single pass O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 135 | candy | Accepted | local-deepseek-v4.1-flash (two-pass greedy O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 136 | single-number | Accepted | local-deepseek-v4.1-flash (XOR O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
