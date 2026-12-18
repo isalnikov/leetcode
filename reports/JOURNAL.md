@@ -237,3 +237,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC263 | ugly-number | Accepted | local-deepseek-v4.1-flash (divide out 2,3,5 O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | LC264 | ugly-number-ii | Accepted | local-deepseek-v4.1-flash (three-pointer DP O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | LC265-267 | paint-house-ii, palindrome-permutation(-ii) | SKIPPED | premium | — | — | пропущены |
+| LC268 | missing-number | Accepted | local-deepseek-v4.1-flash (sum formula O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
