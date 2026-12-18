@@ -177,3 +177,4 @@
 | 208 | implement-trie-prefix-tree | Accepted | local-deepseek-v4.1-flash (trie children[26] O(L)) | нет | (см. commit) | Run 1/1, Submit Accepted |
 | 209 | minimum-size-subarray-sum | Accepted | local-deepseek-v4.1-flash (sliding window O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 210 | course-schedule-ii | Accepted | local-deepseek-v4.1-flash (Kahn topological sort O(V+E)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 211 | design-add-and-search-words-data-structure | Accepted | local-deepseek-v4.1-flash (trie + backtracking) | нет | (см. commit) | Run 1/1, Submit Accepted |
