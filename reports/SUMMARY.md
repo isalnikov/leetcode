@@ -91,5 +91,18 @@ Method / Метод: orchestrator (browser, одна вкладка) → 2 solve
 | 98 | validate-binary-search-tree | deepseek | Accepted |
 | 99 | recover-binary-search-tree | deepseek | Accepted |
 | 100 | same-tree | deepseek | Accepted |
+| 101 | symmetric-tree | deepseek | Accepted |
+| 102 | binary-tree-level-order-traversal | deepseek | Accepted |
+| 103 | binary-tree-zigzag-level-order-traversal | deepseek | Accepted |
+| 104 | maximum-depth-of-binary-tree | deepseek | Accepted |
+| 105 | construct-binary-tree-preorder-inorder | deepseek | Accepted |
+| 106 | construct-binary-tree-inorder-postorder | deepseek | Accepted |
+| 107 | binary-tree-level-order-traversal-ii | deepseek | Accepted |
+| 108 | convert-sorted-array-to-binary-search-tree | deepseek | Accepted |
+| 109 | convert-sorted-list-to-binary-search-tree | deepseek | Accepted |
+| 110 | path-sum | deepseek | Accepted |
+| 111 | minimum-depth-of-binary-tree | deepseek | Accepted |
+| 112 | path-sum-ii | deepseek | Accepted |
+| 113 | path-sum-iii | deepseek | Accepted |
 
-**Accepted: 87.** Метрики (модель/время/токены) по каждой задаче — в `reports/METRICS.md`.
+**Accepted: 100.** Метрики (модель/время/токены) по каждой задаче — в `reports/METRICS.md`.
