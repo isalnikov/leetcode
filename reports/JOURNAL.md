@@ -142,3 +142,4 @@
 | 117 | populating-next-right-pointers-in-each-node-ii | Accepted | local-deepseek-v4.1-flash (BFS O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 124 | binary-tree-maximum-path-sum | Accepted | local-deepseek-v4.1-flash (DFS path-sum O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 125 | valid-palindrome | Accepted | local-deepseek-v4.1-flash (two pointers O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 149 | max-points-on-a-line | Accepted | local-deepseek-v4.1-flash (slope hashmap O(n^2)) | нет | (см. commit) | Run 2/2, Submit Accepted |
