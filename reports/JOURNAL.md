@@ -144,3 +144,4 @@
 | 125 | valid-palindrome | Accepted | local-deepseek-v4.1-flash (two pointers O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 149 | max-points-on-a-line | Accepted | local-deepseek-v4.1-flash (slope hashmap O(n^2)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 150 | evaluate-reverse-polish-notation | Accepted | local-deepseek-v4.1-flash (stack O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 151 | reverse-words-in-a-string | Accepted | local-deepseek-v4.1-flash (split/reverse/join) | нет | (см. commit) | Accepted |
