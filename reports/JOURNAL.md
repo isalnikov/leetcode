@@ -209,3 +209,5 @@
 | 240 | search-a-2d-matrix-ii | Accepted | local-deepseek-v4.1-flash (staircase search O(m+n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 241 | different-ways-to-add-parentheses | Accepted | local-deepseek-v4.1-flash (D&C + memo O(C(n))) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 242 | valid-anagram | Accepted | local-deepseek-v4.1-flash (count array O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 243-249 | shortest-word-distance-*, strobogrammatic-*, encode-and-decode-strings | SKIPPED | premium/locked (Monaco не рендерится, «must subscribe to premium») | — | — | пропущены |
+| 250 | same-tree | Accepted | local-deepseek-v4.1-flash (recursive O(n)/O(h)) | нет | (см. commit) | Run 3/3, Submit Accepted |
