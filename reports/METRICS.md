@@ -84,6 +84,13 @@
 | 91 | decode-ways | deepseek | 7.2 | 46184 | 3.8 | 45256 |
 | 92 | reverse-linked-list-ii | deepseek | 7.4 | 46245 | 4.0 | 45268 |
 | 93 | restore-ip-addresses | deepseek | 17.0 | 93761 | 29.5 | 99503 |
+| 94 | binary-tree-inorder-traversal | deepseek | 5.1 | 45968 | 2.9 | 45108 |
+| 95 | unique-binary-search-trees-ii | deepseek | 10.1 | 46470 | 8.9 | 90601 |
+| 96 | unique-binary-search-trees | deepseek | 6.4 | 46078 | 3.3 | 45074 |
+| 97 | interleaving-string | deepseek | 19.3 | 94171 | 14.6 | 138046 |
+| 98 | validate-binary-search-tree | deepseek | 6.3 | 46099 | 3.7 | 45181 |
+| 99 | recover-binary-search-tree | deepseek | 11.1 | 46719 | 4.8 | 45317 |
+| 100 | same-tree | deepseek | 5.7 | 46010 | 4.1 | 45182 |
 
-Суммарно токенов: qwen4 = 4825899, local-deepseek = 4693042, всего = 9518941.
-Note: time = (time_updated - time_created) сессии субагента; tokens = input+output+reasoning.
+Суммарно токенов субагентов: qwen4 = 5280408, local-deepseek = 5064557, всего = 10344965.
+Time = (time_updated - time_created) сессии субагента; tokens = input+output+reasoning.

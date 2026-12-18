@@ -84,5 +84,12 @@ Method / Метод: orchestrator (browser, одна вкладка) → 2 solve
 | 91 | decode-ways | deepseek | Accepted |
 | 92 | reverse-linked-list-ii | deepseek | Accepted |
 | 93 | restore-ip-addresses | deepseek | Accepted |
+| 94 | binary-tree-inorder-traversal | deepseek | Accepted |
+| 95 | unique-binary-search-trees-ii | deepseek | Accepted |
+| 96 | unique-binary-search-trees | deepseek | Accepted |
+| 97 | interleaving-string | deepseek | Accepted |
+| 98 | validate-binary-search-tree | deepseek | Accepted |
+| 99 | recover-binary-search-tree | deepseek | Accepted |
+| 100 | same-tree | deepseek | Accepted |
 
-**Accepted: 80.** Метрики по каждой задаче — в `reports/METRICS.md`.
+**Accepted: 87.** Метрики (модель/время/токены) по каждой задаче — в `reports/METRICS.md`.
