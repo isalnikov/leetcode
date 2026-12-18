@@ -203,3 +203,4 @@
 | 234 | palindrome-linked-list | Accepted | local-deepseek-v4.1-flash (mid + reverse 2nd half O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 235 | lowest-common-ancestor-of-a-binary-search-tree | Accepted | local-deepseek-v4.1-flash (BST descent O(h)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 236 | lowest-common-ancestor-of-a-binary-tree | Accepted | local-deepseek-v4.1-flash (post-order recursion O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 237 | delete-node-in-a-linked-list | Accepted | local-deepseek-v4.1-flash (copy next value O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
