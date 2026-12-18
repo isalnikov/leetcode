@@ -160,3 +160,4 @@
 | 169 | majority-element | Accepted | local-deepseek-v4.1-flash (Boyer-Moore O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 171 | excel-sheet-column-number | Accepted | local-deepseek-v4.1-flash (base-26 O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 172 | factorial-trailing-zeroes | Accepted | local-deepseek-v4.1-flash (count fives O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 173 | binary-search-tree-iterator | Accepted | local-deepseek-v4.1-flash (stack left-spine O(1) amort) | нет | (см. commit) | Run 1/1, Submit Accepted |
