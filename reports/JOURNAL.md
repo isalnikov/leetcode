@@ -201,3 +201,4 @@
 | 232 | implement-queue-using-stacks | Accepted | local-deepseek-v4.1-flash (two stacks amort O(1)) | нет | (см. commit) | Run 1/1, Submit Accepted |
 | 233 | number-of-digit-one | Accepted | local-deepseek-v4.1-flash (per-digit math O(log n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 234 | palindrome-linked-list | Accepted | local-deepseek-v4.1-flash (mid + reverse 2nd half O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 235 | lowest-common-ancestor-of-a-binary-search-tree | Accepted | local-deepseek-v4.1-flash (BST descent O(h)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
