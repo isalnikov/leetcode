@@ -130,3 +130,4 @@
 | 140 | word-break-ii | Accepted | local-deepseek-v4.1-flash (backtracking + memo) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 141 | linked-list-cycle | Accepted | local-deepseek-v4.1-flash (Floyd O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 142 | linked-list-cycle-ii | Accepted | local-deepseek-v4.1-flash (Floyd + reset O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 143 | reorder-list | Accepted | local-deepseek-v4.1-flash (middle+reverse+merge O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
