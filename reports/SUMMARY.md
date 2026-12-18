@@ -1,109 +1,149 @@
-# LeetCode marathon — progress summary / сводка прогресса
+# LeetCode marathon — сводка / summary
 
-Method: orchestrator (browser, одна вкладка) → 2 solver subagents (qwen4-multilingual + local-deepseek-v4.1-flash) → arbiter → Java → Run→Submit → commit solution + bilingual report. Branch `ghostline-java`. Language Java, Russian comments. Peeked: 0.
+Одна вкладка браузера → 2 решателя → арбитр → Java → Run→Submit → коммит. Ветка `ghostline-java`. Java, русские комментарии. Подсмотры: 0.
 
-| # | Problem | Winner | Verdict |
-|---|---------|--------|---------|
-| 5 | longest-palindromic-substring | deepseek | Accepted |
-| 6 | zigzag-conversion | deepseek | Accepted |
-| 7 | reverse-integer | deepseek | Accepted |
-| 8 | string-to-integer-atoi | deepseek | Accepted |
-| 10 | regular-expression-matching | deepseek | Accepted |
-| 11 | container-with-most-water | qwen4 | Accepted |
-| 15 | 3sum | deepseek | Accepted |
-| 16 | 3sum-closest | deepseek | Accepted |
-| 17 | letter-combinations-phone | deepseek | Accepted |
-| 18 | 4sum | deepseek | Accepted |
-| 19 | remove-nth-node-from-end | deepseek | Accepted |
-| 22 | generate-parentheses | deepseek | Accepted |
-| 23 | merge-k-sorted-lists | deepseek | Accepted |
-| 24 | swap-nodes-in-pairs | deepseek | Accepted |
-| 25 | reverse-nodes-in-k-group | deepseek | Accepted |
-| 28 | find-index-first-occurrence | deepseek | Accepted |
-| 29 | divide-two-integers | qwen4 | Accepted |
-| 30 | substring-concatenation-all-words | deepseek | Accepted |
-| 31 | next-permutation | deepseek | Accepted |
-| 32 | longest-valid-parentheses | deepseek | Accepted |
-| 33 | search-in-rotated-sorted-array | deepseek | Accepted |
-| 34 | find-first-and-last-position | deepseek | Accepted |
-| 36 | valid-sudoku | deepseek | Accepted |
-| 37 | sudoku-solver | qwen4 | Accepted |
-| 38 | count-and-say | deepseek | Accepted |
-| 39 | combination-sum | qwen4 | Accepted |
-| 40 | combination-sum-ii | deepseek | Accepted |
-| 41 | first-missing-positive | deepseek | Accepted |
-| 42 | trapping-rain-water | deepseek | Accepted |
-| 43 | multiply-strings | deepseek | Accepted |
-| 44 | wildcard-matching | deepseek | Accepted |
-| 45 | jump-game-ii | deepseek | Accepted |
-| 46 | permutations | deepseek | Accepted |
-| 47 | permutations-ii | deepseek | Accepted |
-| 48 | rotate-image | deepseek | Accepted |
-| 49 | group-anagrams | deepseek | Accepted |
-| 50 | powx-n | deepseek | Accepted |
-| 51 | n-queens | deepseek | Accepted |
-| 52 | n-queens-ii | deepseek | Accepted |
-| 53 | maximum-subarray | deepseek | Accepted |
-| 54 | spiral-matrix | deepseek | Accepted |
-| 55 | jump-game | deepseek | Accepted |
-| 56 | merge-intervals | deepseek | Accepted |
-| 57 | insert-interval | deepseek | Accepted |
-| 58 | length-of-last-word | deepseek | Accepted |
-| 59 | spiral-matrix-ii | deepseek | Accepted |
-| 60 | permutation-sequence | deepseek | Accepted |
-| 61 | rotate-list | deepseek | Accepted |
-| 62 | unique-paths | deepseek | Accepted |
-| 63 | unique-paths-ii | deepseek | Accepted |
-| 64 | minimum-path-sum | deepseek | Accepted |
-| 65 | valid-number | qwen4 | Accepted |
-| 66 | plus-one | deepseek | Accepted |
-| 67 | add-binary | deepseek | Accepted |
-| 68 | text-justification | deepseek | Accepted |
-| 69 | sqrtx | deepseek | Accepted |
-| 70 | climbing-stairs | deepseek | Accepted |
-| 71 | simplify-path | deepseek | Accepted |
-| 72 | edit-distance | deepseek | Accepted |
-| 73 | set-matrix-zeroes | deepseek | Accepted |
-| 74 | search-a-2d-matrix | deepseek | Accepted |
-| 75 | sort-colors | deepseek | Accepted |
-| 76 | minimum-window-substring | deepseek | Accepted |
-| 77 | combinations | deepseek | Accepted |
-| 78 | subsets | deepseek | Accepted |
-| 79 | word-search | deepseek | Accepted |
-| 80 | remove-duplicates-sorted-array-ii | deepseek | Accepted |
-| 81 | search-in-rotated-sorted-array-ii | deepseek | Accepted |
-| 82 | remove-duplicates-sorted-list-ii | deepseek | Accepted |
-| 83 | remove-duplicates-sorted-list | deepseek | Accepted |
-| 84 | largest-rectangle-in-histogram | deepseek | Accepted |
-| 85 | maximal-rectangle | deepseek | Accepted |
-| 86 | partition-list | deepseek | Accepted |
-| 87 | scramble-string | deepseek | Accepted |
-| 88 | merge-sorted-array | deepseek | Accepted |
-| 89 | gray-code | deepseek | Accepted |
-| 90 | subsets-ii | deepseek | Accepted |
-| 91 | decode-ways | deepseek | Accepted |
-| 92 | reverse-linked-list-ii | deepseek | Accepted |
-| 93 | restore-ip-addresses | deepseek | Accepted |
-| 94 | binary-tree-inorder-traversal | deepseek | Accepted |
-| 95 | unique-binary-search-trees-ii | deepseek | Accepted |
-| 96 | unique-binary-search-trees | deepseek | Accepted |
-| 97 | interleaving-string | deepseek | Accepted |
-| 98 | validate-binary-search-tree | deepseek | Accepted |
-| 99 | recover-binary-search-tree | deepseek | Accepted |
-| 100 | same-tree | deepseek | Accepted |
-| 110 | balanced-binary-tree | deepseek | Accepted |
-| 114 | flatten-binary-tree-to-linked-list | deepseek | Accepted |
-| 115 | distinct-subsequences | deepseek | Accepted |
-| 116 | populating-next-right-pointers-in-each-node | deepseek | Accepted |
-| 117 | populating-next-right-pointers-in-each-node-ii | deepseek | Accepted |
-| 124 | binary-tree-maximum-path-sum | deepseek | Accepted |
-| 125 | valid-palindrome | deepseek | Accepted |
-| 149 | max-points-on-a-line | deepseek | Accepted |
-| 150 | evaluate-reverse-polish-notation | deepseek | Accepted |
-| 151 | reverse-words-in-a-string | deepseek | Accepted |
-| 152 | maximum-product-subarray | deepseek | Accepted |
-| 153 | find-minimum-in-rotated-sorted-array | deepseek | Accepted |
-| 154 | find-minimum-in-rotated-sorted-array-ii | deepseek | Accepted |
-| 155 | min-stack | deepseek | Accepted |
+| # | Winner | Verdict |
+|---|--------|---------|
+| 5 | deepseek | Accepted |
+| 6 | deepseek | Accepted |
+| 7 | deepseek | Accepted |
+| 8 | deepseek | Accepted |
+| 10 | deepseek | Accepted |
+| 11 | qwen4 | Accepted |
+| 15 | deepseek | Accepted |
+| 16 | deepseek | Accepted |
+| 17 | deepseek | Accepted |
+| 18 | deepseek | Accepted |
+| 19 | deepseek | Accepted |
+| 22 | deepseek | Accepted |
+| 23 | deepseek | Accepted |
+| 24 | deepseek | Accepted |
+| 25 | deepseek | Accepted |
+| 28 | deepseek | Accepted |
+| 29 | qwen4 | Accepted |
+| 30 | deepseek | Accepted |
+| 31 | deepseek | Accepted |
+| 32 | deepseek | Accepted |
+| 33 | deepseek | Accepted |
+| 34 | deepseek | Accepted |
+| 36 | deepseek | Accepted |
+| 37 | qwen4 | Accepted |
+| 38 | deepseek | Accepted |
+| 39 | qwen4 | Accepted |
+| 40 | deepseek | Accepted |
+| 41 | deepseek | Accepted |
+| 42 | deepseek | Accepted |
+| 43 | deepseek | Accepted |
+| 44 | deepseek | Accepted |
+| 45 | deepseek | Accepted |
+| 46 | deepseek | Accepted |
+| 47 | deepseek | Accepted |
+| 48 | deepseek | Accepted |
+| 49 | deepseek | Accepted |
+| 50 | deepseek | Accepted |
+| 51 | deepseek | Accepted |
+| 52 | deepseek | Accepted |
+| 53 | deepseek | Accepted |
+| 54 | deepseek | Accepted |
+| 55 | deepseek | Accepted |
+| 56 | deepseek | Accepted |
+| 57 | deepseek | Accepted |
+| 58 | deepseek | Accepted |
+| 59 | deepseek | Accepted |
+| 60 | deepseek | Accepted |
+| 61 | deepseek | Accepted |
+| 62 | deepseek | Accepted |
+| 63 | deepseek | Accepted |
+| 64 | deepseek | Accepted |
+| 65 | qwen4 | Accepted |
+| 66 | deepseek | Accepted |
+| 67 | deepseek | Accepted |
+| 68 | deepseek | Accepted |
+| 69 | deepseek | Accepted |
+| 70 | deepseek | Accepted |
+| 71 | deepseek | Accepted |
+| 72 | deepseek | Accepted |
+| 73 | deepseek | Accepted |
+| 74 | deepseek | Accepted |
+| 75 | deepseek | Accepted |
+| 76 | deepseek | Accepted |
+| 77 | deepseek | Accepted |
+| 78 | deepseek | Accepted |
+| 79 | deepseek | Accepted |
+| 80 | deepseek | Accepted |
+| 81 | deepseek | Accepted |
+| 82 | deepseek | Accepted |
+| 83 | deepseek | Accepted |
+| 84 | deepseek | Accepted |
+| 85 | deepseek | Accepted |
+| 86 | deepseek | Accepted |
+| 87 | deepseek | Accepted |
+| 88 | deepseek | Accepted |
+| 89 | deepseek | Accepted |
+| 90 | deepseek | Accepted |
+| 91 | deepseek | Accepted |
+| 92 | deepseek | Accepted |
+| 93 | deepseek | Accepted |
+| 94 | deepseek | Accepted |
+| 95 | deepseek | Accepted |
+| 96 | deepseek | Accepted |
+| 97 | deepseek | Accepted |
+| 98 | deepseek | Accepted |
+| 99 | deepseek | Accepted |
+| 100 | deepseek | Accepted |
+| 101 | deepseek | Accepted |
+| 102 | deepseek | Accepted |
+| 103 | deepseek | Accepted |
+| 104 | deepseek | Accepted |
+| 105 | deepseek | Accepted |
+| 106 | deepseek | Accepted |
+| 107 | deepseek | Accepted |
+| 108 | deepseek | Accepted |
+| 109 | deepseek | Accepted |
+| 110 | deepseek | Accepted |
+| 111 | deepseek | Accepted |
+| 112 | deepseek | Accepted |
+| 113 | deepseek | Accepted |
+| 118 | deepseek | Accepted |
+| 119 | deepseek | Accepted |
+| 120 | deepseek | Accepted |
+| 121 | deepseek | Accepted |
+| 122 | deepseek | Accepted |
+| 123 | deepseek | Accepted |
+| 124 | deepseek | Accepted |
+| 125 | deepseek | Accepted |
+| 126 | deepseek | Accepted |
+| 127 | deepseek | Accepted |
+| 128 | deepseek | Accepted |
+| 129 | deepseek | Accepted |
+| 130 | deepseek | Accepted |
+| 131 | deepseek | Accepted |
+| 132 | deepseek | Accepted |
+| 133 | qwen4 | Accepted |
+| 134 | deepseek | Accepted |
+| 135 | deepseek | Accepted |
+| 136 | deepseek | Accepted |
+| 137 | deepseek | Accepted |
+| 138 | deepseek | Accepted |
+| 139 | deepseek | Accepted |
+| 140 | deepseek | Accepted |
+| 141 | deepseek | Accepted |
+| 142 | deepseek | Accepted |
+| 143 | deepseek | Accepted |
+| 144 | deepseek | Accepted |
+| 145 | deepseek | Accepted |
+| 146 | deepseek | Accepted |
+| 147 | deepseek | Accepted |
+| 114 | deepseek | Accepted |
+| 115 | deepseek | Accepted |
+| 116 | deepseek | Accepted |
+| 117 | deepseek | Accepted |
+| 149 | deepseek | Accepted |
+| 150 | deepseek | Accepted |
+| 151 | deepseek | Accepted |
+| 152 | deepseek | Accepted |
+| 153 | deepseek | Accepted |
+| 154 | deepseek | Accepted |
+| 155 | deepseek | Accepted |
 
-**Accepted: 101.** Метрики — в `reports/METRICS.md`.
+**Accepted: 141.**

@@ -1,109 +1,149 @@
 # LeetCode — метрики по задачам (модель / время / токены)
 
-По каждой задаче — два субагента-решателя (`aigw-prod/qwen4-multilingual` и `aigw-prod/local-deepseek-v4.1-flash`). «Победитель» — выбранный арбитром. Токены = input+output+reasoning сессии субагента (source: opencode `session_v2`).
+Два субагента-решателя на задачу (`qwen4-multilingual`, `local-deepseek-v4.1-flash`); «Победитель» — арбитр. Токены = input+output+reasoning сессии субагента (opencode `session_v2`).
 
-| # | Problem | Winner | Winner time, s | Winner tokens | Loser time, s | Loser tokens |
-|---|---------|--------|---------------:|--------------:|--------------:|-------------:|
-| 5 | longest-palindromic-substring | deepseek | 18.0 | 93314 | 5.5 | 45351 |
-| 6 | zigzag-conversion | deepseek | 13.3 | 46853 | 3.4 | 45196 |
-| 7 | reverse-integer | deepseek | 9.0 | 46332 | 5.1 | 45301 |
-| 8 | string-to-integer-atoi | deepseek | 6.7 | 46180 | 3.6 | 45269 |
-| 10 | regular-expression-matching | deepseek | 19.2 | 93875 | 8.9 | 46148 |
-| 11 | container-with-most-water | qwen4 | 2.8 | 45083 | 4.2 | 45853 |
-| 15 | 3sum | deepseek | 8.2 | 46394 | 4.0 | 45318 |
-| 16 | 3sum-closest | deepseek | 20.2 | 92990 | 5.7 | 45223 |
-| 17 | letter-combinations-phone | deepseek | 7.7 | 46268 | 4.3 | 45218 |
-| 18 | 4sum | deepseek | 24.8 | 188745 | 7.5 | 46076 |
-| 19 | remove-nth-node-from-end | deepseek | 7.5 | 46325 | 3.0 | 45079 |
-| 22 | generate-parentheses | deepseek | 7.2 | 46031 | 3.7 | 45152 |
-| 23 | merge-k-sorted-lists | deepseek | 7.0 | 46109 | 4.4 | 45239 |
-| 24 | swap-nodes-in-pairs | deepseek | 7.9 | 46213 | 3.1 | 45111 |
-| 25 | reverse-nodes-in-k-group | deepseek | 19.8 | 47749 | 21.3 | 140238 |
-| 28 | find-index-first-occurrence | deepseek | 9.5 | 46466 | 4.1 | 45220 |
-| 29 | divide-two-integers | qwen4 | 4.4 | 45320 | 15.2 | 139095 |
-| 30 | substring-concatenation-all-words | deepseek | 10.4 | 46339 | 5.9 | 45622 |
-| 31 | next-permutation | deepseek | 6.5 | 46082 | 4.9 | 45407 |
-| 32 | longest-valid-parentheses | deepseek | 7.0 | 45871 | 3.2 | 45097 |
-| 33 | search-in-rotated-sorted-array | deepseek | 15.3 | 93670 | 12.3 | 136823 |
-| 34 | find-first-and-last-position | deepseek | 6.1 | 46112 | 4.1 | 45280 |
-| 36 | valid-sudoku | deepseek | 7.1 | 46178 | 4.1 | 45254 |
-| 37 | sudoku-solver | qwen4 | 78.5 | 824272 | 15.0 | 47137 |
-| 38 | count-and-say | deepseek | 5.7 | 45933 | 6.1 | 45188 |
-| 39 | combination-sum | qwen4 | 3.9 | 45318 | 7.9 | 46339 |
-| 40 | combination-sum-ii | deepseek | 10.9 | 46694 | 3.4 | 45205 |
-| 41 | first-missing-positive | deepseek | 7.0 | 46175 | 3.5 | 45141 |
-| 42 | trapping-rain-water | deepseek | 7.0 | 46180 | 4.2 | 45227 |
-| 43 | multiply-strings | deepseek | 6.9 | 46175 | 4.3 | 45374 |
-| 44 | wildcard-matching | deepseek | 9.2 | 46519 | 4.2 | 45344 |
-| 45 | jump-game-ii | deepseek | 8.4 | 46393 | 3.3 | 45151 |
-| 46 | permutations | deepseek | 5.8 | 46062 | 3.4 | 45209 |
-| 47 | permutations-ii | deepseek | 5.5 | 46004 | 5.3 | 45389 |
-| 48 | rotate-image | deepseek | 5.1 | 45942 | 3.5 | 45223 |
-| 49 | group-anagrams | deepseek | 4.8 | 45940 | 14.4 | 90718 |
-| 50 | powx-n | deepseek | 7.0 | 46075 | 6.3 | 45123 |
-| 51 | n-queens | deepseek | 14.9 | 93193 | 4.8 | 45454 |
-| 52 | n-queens-ii | deepseek | 7.9 | 46293 | 4.1 | 45303 |
-| 53 | maximum-subarray | deepseek | 5.3 | 45905 | 2.7 | 45042 |
-| 54 | spiral-matrix | deepseek | 25.9 | 142449 | 6.9 | 45311 |
-| 55 | jump-game | deepseek | 3.5 | 45767 | 2.9 | 45015 |
-| 56 | merge-intervals | deepseek | 8.0 | 46351 | 3.9 | 45215 |
-| 57 | insert-interval | deepseek | 8.4 | 46443 | 4.1 | 45388 |
-| 58 | length-of-last-word | deepseek | 3.8 | 45769 | 2.3 | 44970 |
-| 59 | spiral-matrix-ii | deepseek | 5.3 | 45946 | 3.1 | 45122 |
-| 60 | permutation-sequence | deepseek | 6.9 | 46224 | 3.9 | 45245 |
-| 61 | rotate-list | deepseek | 6.7 | 46177 | 3.6 | 45187 |
-| 62 | unique-paths | deepseek | 4.3 | 45871 | 5.0 | 45138 |
-| 63 | unique-paths-ii | deepseek | 15.5 | 93529 | 6.3 | 45217 |
-| 64 | minimum-path-sum | deepseek | 5.1 | 45976 | 3.6 | 45273 |
-| 65 | valid-number | qwen4 | 11.3 | 46939 | 7.9 | 46414 |
-| 66 | plus-one | deepseek | 14.9 | 92865 | 3.0 | 45161 |
-| 67 | add-binary | deepseek | 4.9 | 45895 | 3.6 | 45143 |
-| 68 | text-justification | deepseek | 22.5 | 94075 | 10.8 | 91575 |
-| 69 | sqrtx | deepseek | 8.7 | 46167 | 4.3 | 45180 |
-| 70 | climbing-stairs | deepseek | 8.0 | 45840 | 7.3 | 45029 |
-| 71 | simplify-path | deepseek | 20.0 | 92922 | 6.3 | 45449 |
-| 72 | edit-distance | deepseek | 9.1 | 46423 | 7.9 | 45300 |
-| 73 | set-matrix-zeroes | deepseek | 27.3 | 142714 | 6.2 | 45668 |
-| 74 | search-a-2d-matrix | deepseek | 8.0 | 45952 | 4.0 | 45139 |
-| 75 | sort-colors | deepseek | 6.9 | 46124 | 4.2 | 45230 |
-| 76 | minimum-window-substring | deepseek | 6.6 | 46085 | 17.4 | 136299 |
-| 77 | combinations | deepseek | 7.0 | 46162 | 5.2 | 45305 |
-| 78 | subsets | deepseek | 7.2 | 45974 | 5.9 | 45068 |
-| 79 | word-search | deepseek | 8.8 | 46346 | 8.1 | 45399 |
-| 80 | remove-duplicates-sorted-array-ii | deepseek | 9.3 | 46328 | 3.9 | 45008 |
-| 81 | search-in-rotated-sorted-array-ii | deepseek | 10.9 | 46708 | 6.9 | 45226 |
-| 82 | remove-duplicates-sorted-list-ii | deepseek | 8.1 | 46257 | 5.0 | 45059 |
-| 83 | remove-duplicates-sorted-list | deepseek | 4.6 | 45880 | 2.9 | 45092 |
-| 84 | largest-rectangle-in-histogram | deepseek | 12.7 | 46646 | 5.6 | 45138 |
-| 85 | maximal-rectangle | deepseek | 22.1 | 141535 | 6.2 | 45490 |
-| 86 | partition-list | deepseek | 10.3 | 46579 | 3.8 | 45181 |
-| 87 | scramble-string | deepseek | 9.0 | 46473 | 10.1 | 46552 |
-| 88 | merge-sorted-array | deepseek | 5.9 | 46053 | 3.3 | 45136 |
-| 89 | gray-code | deepseek | 5.2 | 45855 | 6.2 | 45078 |
-| 90 | subsets-ii | deepseek | 5.9 | 46075 | 3.8 | 45241 |
-| 91 | decode-ways | deepseek | 7.2 | 46184 | 3.8 | 45256 |
-| 92 | reverse-linked-list-ii | deepseek | 7.4 | 46245 | 4.0 | 45268 |
-| 93 | restore-ip-addresses | deepseek | 17.0 | 93761 | 29.5 | 99503 |
-| 94 | binary-tree-inorder-traversal | deepseek | 5.1 | 45968 | 2.9 | 45108 |
-| 95 | unique-binary-search-trees-ii | deepseek | 10.1 | 46470 | 8.9 | 90601 |
-| 96 | unique-binary-search-trees | deepseek | 6.4 | 46078 | 3.3 | 45074 |
-| 97 | interleaving-string | deepseek | 19.3 | 94171 | 14.6 | 138046 |
-| 98 | validate-binary-search-tree | deepseek | 6.3 | 46099 | 3.7 | 45181 |
-| 99 | recover-binary-search-tree | deepseek | 11.1 | 46719 | 4.8 | 45317 |
-| 100 | same-tree | deepseek | 5.7 | 46010 | 4.1 | 45182 |
-| 110 | balanced-binary-tree | deepseek | 8.5 | 46458 | 6.9 | 45249 |
-| 114 | flatten-binary-tree-to-linked-list | deepseek | 12.2 | 46609 | 5.6 | 45222 |
-| 115 | distinct-subsequences | deepseek | 30.0 | 93243 | 4.9 | 45152 |
-| 116 | populating-next-right-pointers-in-each-node | deepseek | 6.2 | 46000 | 4.5 | 45141 |
-| 117 | populating-next-right-pointers-in-each-node-ii | deepseek | 15.1 | 46580 | 8.4 | 45268 |
-| 124 | binary-tree-maximum-path-sum | deepseek | 21.4 | 138796 | 9.3 | 45392 |
-| 125 | valid-palindrome | deepseek | 6.1 | 45992 | 7.1 | 45122 |
-| 149 | max-points-on-a-line | deepseek | 29.5 | 140785 | 9.9 | 45498 |
-| 150 | evaluate-reverse-polish-notation | deepseek | 8.0 | 46179 | 6.8 | 45168 |
-| 151 | reverse-words-in-a-string | deepseek | 7.4 | 46043 | 5.6 | 45104 |
-| 152 | maximum-product-subarray | deepseek | 8.1 | 45923 | 7.8 | 45114 |
-| 153 | find-minimum-in-rotated-sorted-array | deepseek | 5.4 | 45946 | 6.8 | 45118 |
-| 154 | find-minimum-in-rotated-sorted-array-ii | deepseek | 8.7 | 46317 | 9.7 | 45261 |
-| 155 | min-stack | deepseek | 8.6 | 45958 | 7.9 | 45153 |
+| # | Winner | Winner time, s | Winner tokens | Loser time, s | Loser tokens |
+|---|--------|---------------:|--------------:|--------------:|-------------:|
+| 5 | deepseek | 18.0 | 93314 | 5.5 | 45351 |
+| 6 | deepseek | 13.3 | 46853 | 3.4 | 45196 |
+| 7 | deepseek | 9.0 | 46332 | 5.1 | 45301 |
+| 8 | deepseek | 6.7 | 46180 | 3.6 | 45269 |
+| 10 | deepseek | 19.2 | 93875 | 8.9 | 46148 |
+| 11 | qwen4 | 2.8 | 45083 | 4.2 | 45853 |
+| 15 | deepseek | 8.2 | 46394 | 4.0 | 45318 |
+| 16 | deepseek | 20.2 | 92990 | 5.7 | 45223 |
+| 17 | deepseek | 7.7 | 46268 | 4.3 | 45218 |
+| 18 | deepseek | 24.8 | 188745 | 7.5 | 46076 |
+| 19 | deepseek | 7.5 | 46325 | 3.0 | 45079 |
+| 22 | deepseek | 7.2 | 46031 | 3.7 | 45152 |
+| 23 | deepseek | 7.0 | 46109 | 4.4 | 45239 |
+| 24 | deepseek | 7.9 | 46213 | 3.1 | 45111 |
+| 25 | deepseek | 19.8 | 47749 | 21.3 | 140238 |
+| 28 | deepseek | 9.5 | 46466 | 4.1 | 45220 |
+| 29 | qwen4 | 4.4 | 45320 | 15.2 | 139095 |
+| 30 | deepseek | 10.4 | 46339 | 5.9 | 45622 |
+| 31 | deepseek | 6.5 | 46082 | 4.9 | 45407 |
+| 32 | deepseek | 7.0 | 45871 | 3.2 | 45097 |
+| 33 | deepseek | 15.3 | 93670 | 12.3 | 136823 |
+| 34 | deepseek | 6.1 | 46112 | 4.1 | 45280 |
+| 36 | deepseek | 7.1 | 46178 | 4.1 | 45254 |
+| 37 | qwen4 | 78.5 | 824272 | 15.0 | 47137 |
+| 38 | deepseek | 5.7 | 45933 | 6.1 | 45188 |
+| 39 | qwen4 | 3.9 | 45318 | 7.9 | 46339 |
+| 40 | deepseek | 10.9 | 46694 | 3.4 | 45205 |
+| 41 | deepseek | 7.0 | 46175 | 3.5 | 45141 |
+| 42 | deepseek | 7.0 | 46180 | 4.2 | 45227 |
+| 43 | deepseek | 6.9 | 46175 | 4.3 | 45374 |
+| 44 | deepseek | 9.2 | 46519 | 4.2 | 45344 |
+| 45 | deepseek | 8.4 | 46393 | 3.3 | 45151 |
+| 46 | deepseek | 5.8 | 46062 | 3.4 | 45209 |
+| 47 | deepseek | 5.5 | 46004 | 5.3 | 45389 |
+| 48 | deepseek | 5.1 | 45942 | 3.5 | 45223 |
+| 49 | deepseek | 4.8 | 45940 | 14.4 | 90718 |
+| 50 | deepseek | 7.0 | 46075 | 6.3 | 45123 |
+| 51 | deepseek | 14.9 | 93193 | 4.8 | 45454 |
+| 52 | deepseek | 7.9 | 46293 | 4.1 | 45303 |
+| 53 | deepseek | 5.3 | 45905 | 2.7 | 45042 |
+| 54 | deepseek | 25.9 | 142449 | 6.9 | 45311 |
+| 55 | deepseek | 3.5 | 45767 | 2.9 | 45015 |
+| 56 | deepseek | 8.0 | 46351 | 3.9 | 45215 |
+| 57 | deepseek | 8.4 | 46443 | 4.1 | 45388 |
+| 58 | deepseek | 3.8 | 45769 | 2.3 | 44970 |
+| 59 | deepseek | 5.3 | 45946 | 3.1 | 45122 |
+| 60 | deepseek | 6.9 | 46224 | 3.9 | 45245 |
+| 61 | deepseek | 6.7 | 46177 | 3.6 | 45187 |
+| 62 | deepseek | 4.3 | 45871 | 5.0 | 45138 |
+| 63 | deepseek | 15.5 | 93529 | 6.3 | 45217 |
+| 64 | deepseek | 5.1 | 45976 | 3.6 | 45273 |
+| 65 | qwen4 | 11.3 | 46939 | 7.9 | 46414 |
+| 66 | deepseek | 14.9 | 92865 | 3.0 | 45161 |
+| 67 | deepseek | 4.9 | 45895 | 3.6 | 45143 |
+| 68 | deepseek | 22.5 | 94075 | 10.8 | 91575 |
+| 69 | deepseek | 8.7 | 46167 | 4.3 | 45180 |
+| 70 | deepseek | 8.0 | 45840 | 7.3 | 45029 |
+| 71 | deepseek | 20.0 | 92922 | 6.3 | 45449 |
+| 72 | deepseek | 9.1 | 46423 | 7.9 | 45300 |
+| 73 | deepseek | 27.3 | 142714 | 6.2 | 45668 |
+| 74 | deepseek | 8.0 | 45952 | 4.0 | 45139 |
+| 75 | deepseek | 6.9 | 46124 | 4.2 | 45230 |
+| 76 | deepseek | 6.6 | 46085 | 17.4 | 136299 |
+| 77 | deepseek | 7.0 | 46162 | 5.2 | 45305 |
+| 78 | deepseek | 7.2 | 45974 | 5.9 | 45068 |
+| 79 | deepseek | 8.8 | 46346 | 8.1 | 45399 |
+| 80 | deepseek | 9.3 | 46328 | 3.9 | 45008 |
+| 81 | deepseek | 10.9 | 46708 | 6.9 | 45226 |
+| 82 | deepseek | 8.1 | 46257 | 5.0 | 45059 |
+| 83 | deepseek | 4.6 | 45880 | 2.9 | 45092 |
+| 84 | deepseek | 12.7 | 46646 | 5.6 | 45138 |
+| 85 | deepseek | 22.1 | 141535 | 6.2 | 45490 |
+| 86 | deepseek | 10.3 | 46579 | 3.8 | 45181 |
+| 87 | deepseek | 9.0 | 46473 | 10.1 | 46552 |
+| 88 | deepseek | 5.9 | 46053 | 3.3 | 45136 |
+| 89 | deepseek | 5.2 | 45855 | 6.2 | 45078 |
+| 90 | deepseek | 5.9 | 46075 | 3.8 | 45241 |
+| 91 | deepseek | 7.2 | 46184 | 3.8 | 45256 |
+| 92 | deepseek | 7.4 | 46245 | 4.0 | 45268 |
+| 93 | deepseek | 17.0 | 93761 | 29.5 | 99503 |
+| 94 | deepseek | 5.1 | 45968 | 2.9 | 45108 |
+| 95 | deepseek | 10.1 | 46470 | 8.9 | 90601 |
+| 96 | deepseek | 6.4 | 46078 | 3.3 | 45074 |
+| 97 | deepseek | 19.3 | 94171 | 14.6 | 138046 |
+| 98 | deepseek | 6.3 | 46099 | 3.7 | 45181 |
+| 99 | deepseek | 11.1 | 46719 | 4.8 | 45317 |
+| 100 | deepseek | 5.7 | 46010 | 4.1 | 45182 |
+| 101 | deepseek | 8.0 | 46346 | 3.1 | 45119 |
+| 102 | deepseek | 4.5 | 45887 | 3.0 | 45112 |
+| 103 | deepseek | 5.2 | 45949 | 5.0 | 90150 |
+| 104 | deepseek | 5.2 | 45716 | 4.5 | 44993 |
+| 105 | deepseek | 7.4 | 46247 | 5.4 | 45383 |
+| 106 | deepseek | 6.4 | 46161 | 5.2 | 45272 |
+| 107 | deepseek | 5.3 | 45995 | 3.9 | 45173 |
+| 108 | deepseek | 19.0 | 93731 | 4.1 | 45149 |
+| 109 | deepseek | 6.2 | 46075 | 4.8 | 45286 |
+| 110 | deepseek | 8.5 | 46458 | 6.9 | 45249 |
+| 111 | deepseek | 6.5 | 46078 | 5.2 | 45138 |
+| 112 | deepseek | 8.9 | 46440 | 5.3 | 45310 |
+| 113 | deepseek | 6.2 | 46079 | 4.9 | 45381 |
+| 118 | deepseek | 13.1 | 92500 | 4.8 | 45136 |
+| 119 | deepseek | 8.1 | 46276 | 5.1 | 45319 |
+| 120 | deepseek | 13.4 | 92348 | 4.8 | 45322 |
+| 121 | deepseek | 6.2 | 45967 | 3.5 | 44952 |
+| 122 | deepseek | 4.9 | 45856 | 5.6 | 45037 |
+| 123 | deepseek | 16.6 | 93269 | 4.0 | 45218 |
+| 124 | deepseek | 21.4 | 138796 | 9.3 | 45392 |
+| 125 | deepseek | 6.1 | 45992 | 7.1 | 45122 |
+| 126 | deepseek | 42.2 | 97345 | 15.0 | 47016 |
+| 127 | deepseek | 8.1 | 46284 | 31.3 | 323859 |
+| 128 | deepseek | 4.4 | 45830 | 3.6 | 45109 |
+| 129 | deepseek | 4.6 | 45849 | 5.5 | 45028 |
+| 130 | deepseek | 10.1 | 46547 | 5.8 | 45412 |
+| 131 | deepseek | 7.6 | 46214 | 9.0 | 45533 |
+| 132 | deepseek | 18.4 | 139598 | 16.3 | 46136 |
+| 133 | qwen4 | 6.8 | 45166 | 7.6 | 46097 |
+| 134 | deepseek | 6.2 | 45993 | 5.5 | 45251 |
+| 135 | deepseek | 12.9 | 46513 | 8.4 | 45237 |
+| 136 | deepseek | 5.1 | 45674 | 21.5 | 90356 |
+| 137 | deepseek | 12.6 | 45957 | 6.9 | 45039 |
+| 138 | deepseek | 11.1 | 45928 | 13.8 | 45350 |
+| 139 | deepseek | 5.6 | 45918 | 8.9 | 45134 |
+| 140 | deepseek | 15.1 | 46864 | 30.8 | 137107 |
+| 141 | deepseek | 14.7 | 45995 | 6.7 | 44966 |
+| 142 | deepseek | 16.9 | 91943 | 18.5 | 90814 |
+| 143 | deepseek | 16.8 | 46828 | 9.5 | 45366 |
+| 144 | deepseek | 5.5 | 46047 | 6.8 | 45233 |
+| 145 | deepseek | 4.4 | 45927 | 5.8 | 45160 |
+| 146 | deepseek | 11.1 | 46509 | 4.8 | 45388 |
+| 147 | deepseek | 10.9 | 46698 | 18.7 | 91644 |
+| 114 | deepseek | 12.2 | 46609 | 5.6 | 45222 |
+| 115 | deepseek | 30.0 | 93243 | 4.9 | 45152 |
+| 116 | deepseek | 6.2 | 46000 | 4.5 | 45141 |
+| 117 | deepseek | 15.1 | 46580 | 8.4 | 45268 |
+| 149 | deepseek | 29.5 | 140785 | 9.9 | 45498 |
+| 150 | deepseek | 8.0 | 46179 | 6.8 | 45168 |
+| 151 | deepseek | 7.4 | 46043 | 5.6 | 45104 |
+| 152 | deepseek | 8.1 | 45923 | 7.8 | 45114 |
+| 153 | deepseek | 5.4 | 45946 | 6.8 | 45118 |
+| 154 | deepseek | 8.7 | 46317 | 9.7 | 45261 |
+| 155 | deepseek | 8.6 | 45958 | 7.9 | 45153 |
 
-Суммарно токенов субагентов: qwen4 = 5913370, local-deepseek = 5945386, всего = 11858756.
+Суммарно токенов субагентов: qwen4 = 8277124, local-deepseek = 8168864, всего = 16445988.
