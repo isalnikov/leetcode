@@ -101,3 +101,4 @@
 | 107 | binary-tree-level-order-traversal-ii | Accepted | local-deepseek-v4.1-flash (BFS + reverse) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 108 | convert-sorted-array-to-binary-search-tree | Accepted | local-deepseek-v4.1-flash (middle-as-root O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 109 | convert-sorted-list-to-binary-search-tree | Accepted | local-deepseek-v4.1-flash (list→array + middle-as-root O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 110 | path-sum | Accepted | local-deepseek-v4.1-flash (recursion O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
