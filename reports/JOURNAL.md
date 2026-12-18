@@ -120,3 +120,4 @@
 | 130 | surrounded-regions | Accepted | local-deepseek-v4.1-flash (border DFS, iterative) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 131 | palindrome-partitioning | Accepted | local-deepseek-v4.1-flash (DP table + backtracking) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 132 | palindrome-partitioning-ii | Accepted | local-deepseek-v4.1-flash (DP + palindrome table O(n^2)) | нет | (см. commit) | Run 3/3, Submit Accepted |
+| 133 | clone-graph | Accepted | qwen4-multilingual (DFS + local HashMap) | нет | (см. commit) | Арбитр выбрал qwen4 (локальная карта); Run 3/3, Submit Accepted |
