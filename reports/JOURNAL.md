@@ -148,3 +148,4 @@
 | 152 | maximum-product-subarray | Accepted | local-deepseek-v4.1-flash (curMax/curMin O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 153 | find-minimum-in-rotated-sorted-array | Accepted | local-deepseek-v4.1-flash (binary search O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 154 | find-minimum-in-rotated-sorted-array-ii | Accepted | local-deepseek-v4.1-flash (binary search w/ duplicates) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 155 | min-stack | Accepted | local-deepseek-v4.1-flash (two stacks O(1)) | нет | (см. commit) | Run 1/1, Submit Accepted |
