@@ -145,5 +145,23 @@
 | 153 | deepseek | Accepted |
 | 154 | deepseek | Accepted |
 | 155 | deepseek | Accepted |
+| 198 | deepseek | Accepted |
+| 160 | deepseek | Accepted |
+| 162 | deepseek | Accepted |
+| 164 | deepseek | Accepted |
+| 165 | deepseek | Accepted |
+| 166 | deepseek | Accepted |
+| 167 | deepseek | Accepted |
+| 168 | deepseek | Accepted |
+| 169 | deepseek | Accepted |
+| 171 | deepseek | Accepted |
+| 172 | deepseek | Accepted |
+| 173 | deepseek | Accepted |
+| 187 | deepseek | Accepted |
+| 188 | deepseek | Accepted |
+| 189 | deepseek | Accepted |
+| 190 | deepseek | Accepted |
+| 199 | deepseek | Accepted |
+| 200 | deepseek | Accepted |
 
-**Accepted: 141.**
+**Accepted: 159.**
