@@ -182,3 +182,4 @@
 | 213 | house-robber-ii | Accepted | local-deepseek-v4.1-flash (circle → 2 linear O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted |
 | 214 | shortest-palindrome | Accepted | local-deepseek-v4.1-flash (KMP s#rev(s) O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
 | 215 | kth-largest-element-in-an-array | Accepted | local-deepseek-v4.1-flash (quickselect avg O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted |
+| 216 | combination-sum-iii | Accepted | local-deepseek-v4.1-flash (backtracking O(C(9,k))) | нет | (см. commit) | Run 3/3, Submit Accepted |
