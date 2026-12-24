@@ -286,3 +286,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC324 | wiggle-sort-ii | Accepted | local-deepseek-v4.1-flash (quickselect+DNF+zigzag O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224134024) |
 | LC325 | ... | SKIPPED | premium | — | — | пропущен |
 | LC326 | power-of-three | Accepted | local-deepseek-v4.1-flash (3^19 divisor O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224135673) |
+| LC327 | count-of-range-sum | Accepted | local-deepseek-v4.1-flash (prefix + merge-sort O(n log n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224137369) |
