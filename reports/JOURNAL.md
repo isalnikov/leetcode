@@ -283,3 +283,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC319 | bulb-switcher | Accepted | local-deepseek-v4.1-flash (math floor(sqrt n) O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224080655) |
 | LC321 | create-maximum-number | Accepted | local-deepseek-v4.1-flash (maxSub+merge+split O(k*(n1+n2))) | нет | (см. commit) | Run 3/3, Submit Accepted (2224083052) |
 | LC320 | ... | SKIPPED | premium | — | — | пропущен |
+| LC324 | wiggle-sort-ii | Accepted | local-deepseek-v4.1-flash (quickselect+DNF+zigzag O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224134024) |
+| LC325 | ... | SKIPPED | premium | — | — | пропущен |
