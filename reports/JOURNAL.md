@@ -328,3 +328,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC374 | guess-number-higher-or-lower | Accepted | local-deepseek-v4.1-flash (бинарный поиск O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224172870) |
 | LC375 | guess-number-higher-or-lower-ii | Accepted | local-deepseek-v4.1-flash (интервальная DP + мемоизация) | нет | (см. commit) | Run 3/3, Submit Accepted (2224174328) |
 | LC376 | wiggle-subsequence | Accepted | local-deepseek-v4.1-flash (жадные up/down O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224175640) |
+| LC377 | combination-sum-iv | Accepted | local-deepseek-v4.1-flash (упорядоченные композиции O(target·len)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224176762) |
