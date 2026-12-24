@@ -1,167 +1,245 @@
 # LeetCode marathon — сводка / summary
 
-Одна вкладка браузера → 2 решателя → арбитр → Java → Run→Submit → коммит. Ветка `ghostline-java`. Java, русские комментарии. Подсмотры: 0.
+Одна вкладка браузера → 2 решателя (qwen4-multilingual + local-deepseek-v4.1-flash) → арбитр → Java (русские комментарии) → Run→Submit → коммит в `ghostline-java`. Подсмотры: 0.
 
-| # | Winner | Verdict |
-|---|--------|---------|
-| 5 | deepseek | Accepted |
-| 6 | deepseek | Accepted |
-| 7 | deepseek | Accepted |
-| 8 | deepseek | Accepted |
-| 10 | deepseek | Accepted |
-| 11 | qwen4 | Accepted |
-| 15 | deepseek | Accepted |
-| 16 | deepseek | Accepted |
-| 17 | deepseek | Accepted |
-| 18 | deepseek | Accepted |
-| 19 | deepseek | Accepted |
-| 22 | deepseek | Accepted |
-| 23 | deepseek | Accepted |
-| 24 | deepseek | Accepted |
-| 25 | deepseek | Accepted |
-| 28 | deepseek | Accepted |
-| 29 | qwen4 | Accepted |
-| 30 | deepseek | Accepted |
-| 31 | deepseek | Accepted |
-| 32 | deepseek | Accepted |
-| 33 | deepseek | Accepted |
-| 34 | deepseek | Accepted |
-| 36 | deepseek | Accepted |
-| 37 | qwen4 | Accepted |
-| 38 | deepseek | Accepted |
-| 39 | qwen4 | Accepted |
-| 40 | deepseek | Accepted |
-| 41 | deepseek | Accepted |
-| 42 | deepseek | Accepted |
-| 43 | deepseek | Accepted |
-| 44 | deepseek | Accepted |
-| 45 | deepseek | Accepted |
-| 46 | deepseek | Accepted |
-| 47 | deepseek | Accepted |
-| 48 | deepseek | Accepted |
-| 49 | deepseek | Accepted |
-| 50 | deepseek | Accepted |
-| 51 | deepseek | Accepted |
-| 52 | deepseek | Accepted |
-| 53 | deepseek | Accepted |
-| 54 | deepseek | Accepted |
-| 55 | deepseek | Accepted |
-| 56 | deepseek | Accepted |
-| 57 | deepseek | Accepted |
-| 58 | deepseek | Accepted |
-| 59 | deepseek | Accepted |
-| 60 | deepseek | Accepted |
-| 61 | deepseek | Accepted |
-| 62 | deepseek | Accepted |
-| 63 | deepseek | Accepted |
-| 64 | deepseek | Accepted |
-| 65 | qwen4 | Accepted |
-| 66 | deepseek | Accepted |
-| 67 | deepseek | Accepted |
-| 68 | deepseek | Accepted |
-| 69 | deepseek | Accepted |
-| 70 | deepseek | Accepted |
-| 71 | deepseek | Accepted |
-| 72 | deepseek | Accepted |
-| 73 | deepseek | Accepted |
-| 74 | deepseek | Accepted |
-| 75 | deepseek | Accepted |
-| 76 | deepseek | Accepted |
-| 77 | deepseek | Accepted |
-| 78 | deepseek | Accepted |
-| 79 | deepseek | Accepted |
-| 80 | deepseek | Accepted |
-| 81 | deepseek | Accepted |
-| 82 | deepseek | Accepted |
-| 83 | deepseek | Accepted |
-| 84 | deepseek | Accepted |
-| 85 | deepseek | Accepted |
-| 86 | deepseek | Accepted |
-| 87 | deepseek | Accepted |
-| 88 | deepseek | Accepted |
-| 89 | deepseek | Accepted |
-| 90 | deepseek | Accepted |
-| 91 | deepseek | Accepted |
-| 92 | deepseek | Accepted |
-| 93 | deepseek | Accepted |
-| 94 | deepseek | Accepted |
-| 95 | deepseek | Accepted |
-| 96 | deepseek | Accepted |
-| 97 | deepseek | Accepted |
-| 98 | deepseek | Accepted |
-| 99 | deepseek | Accepted |
-| 100 | deepseek | Accepted |
-| 101 | deepseek | Accepted |
-| 102 | deepseek | Accepted |
-| 103 | deepseek | Accepted |
-| 104 | deepseek | Accepted |
-| 105 | deepseek | Accepted |
-| 106 | deepseek | Accepted |
-| 107 | deepseek | Accepted |
-| 108 | deepseek | Accepted |
-| 109 | deepseek | Accepted |
-| 110 | deepseek | Accepted |
-| 111 | deepseek | Accepted |
-| 112 | deepseek | Accepted |
-| 113 | deepseek | Accepted |
-| 118 | deepseek | Accepted |
-| 119 | deepseek | Accepted |
-| 120 | deepseek | Accepted |
-| 121 | deepseek | Accepted |
-| 122 | deepseek | Accepted |
-| 123 | deepseek | Accepted |
-| 124 | deepseek | Accepted |
-| 125 | deepseek | Accepted |
-| 126 | deepseek | Accepted |
-| 127 | deepseek | Accepted |
-| 128 | deepseek | Accepted |
-| 129 | deepseek | Accepted |
-| 130 | deepseek | Accepted |
-| 131 | deepseek | Accepted |
-| 132 | deepseek | Accepted |
-| 133 | qwen4 | Accepted |
-| 134 | deepseek | Accepted |
-| 135 | deepseek | Accepted |
-| 136 | deepseek | Accepted |
-| 137 | deepseek | Accepted |
-| 138 | deepseek | Accepted |
-| 139 | deepseek | Accepted |
-| 140 | deepseek | Accepted |
-| 141 | deepseek | Accepted |
-| 142 | deepseek | Accepted |
-| 143 | deepseek | Accepted |
-| 144 | deepseek | Accepted |
-| 145 | deepseek | Accepted |
-| 146 | deepseek | Accepted |
-| 147 | deepseek | Accepted |
-| 114 | deepseek | Accepted |
-| 115 | deepseek | Accepted |
-| 116 | deepseek | Accepted |
-| 117 | deepseek | Accepted |
-| 149 | deepseek | Accepted |
-| 150 | deepseek | Accepted |
-| 151 | deepseek | Accepted |
-| 152 | deepseek | Accepted |
-| 153 | deepseek | Accepted |
-| 154 | deepseek | Accepted |
-| 155 | deepseek | Accepted |
-| 198 | deepseek | Accepted |
-| 160 | deepseek | Accepted |
-| 162 | deepseek | Accepted |
-| 164 | deepseek | Accepted |
-| 165 | deepseek | Accepted |
-| 166 | deepseek | Accepted |
-| 167 | deepseek | Accepted |
-| 168 | deepseek | Accepted |
-| 169 | deepseek | Accepted |
-| 171 | deepseek | Accepted |
-| 172 | deepseek | Accepted |
-| 173 | deepseek | Accepted |
-| 187 | deepseek | Accepted |
-| 188 | deepseek | Accepted |
-| 189 | deepseek | Accepted |
-| 190 | deepseek | Accepted |
-| 199 | deepseek | Accepted |
-| 200 | deepseek | Accepted |
+**Accepted: 235.** Победители: local-deepseek-v4.1-flash ≈ 229, qwen4-multilingual ≈ 6 (арбитр также отсевал баги кандидатов).
 
-**Accepted: 159.**
+Пропущено (премиум/заблокированы или не-Java): 14 записей.
+
+## Accepted (LC#\ | slug | winner)
+
+- 5 | longest-palindromic-substring | deepseek
+- 6 | zigzag-conversion | deepseek
+- 7 | reverse-integer | deepseek
+- 8 | string-to-integer-atoi | deepseek
+- 10 | regular-expression-matching | deepseek
+- 11 | container-with-most-water | qwen4
+- 15 | 3sum | deepseek
+- 16 | 3sum-closest | deepseek
+- 17 | letter-combinations-phone | deepseek
+- 18 | 4sum | deepseek
+- 19 | remove-nth-node-from-end | deepseek
+- 22 | generate-parentheses | deepseek
+- 23 | merge-k-sorted-lists | deepseek
+- 24 | swap-nodes-in-pairs | deepseek
+- 25 | reverse-nodes-in-k-group | deepseek
+- 28 | find-index-first-occurrence | deepseek
+- 29 | divide-two-integers | qwen4
+- 30 | substring-concatenation-all-words | deepseek
+- 31 | next-permutation | deepseek
+- 32 | longest-valid-parentheses | deepseek
+- 33 | search-in-rotated-sorted-array | deepseek
+- 34 | find-first-and-last-position | deepseek
+- 36 | valid-sudoku | deepseek
+- 37 | sudoku-solver | qwen4
+- 38 | count-and-say | deepseek
+- 39 | combination-sum | qwen4
+- 40 | combination-sum-ii | deepseek
+- 41 | first-missing-positive | deepseek
+- 42 | trapping-rain-water | deepseek
+- 43 | multiply-strings | deepseek
+- 44 | wildcard-matching | deepseek
+- 45 | jump-game-ii | deepseek
+- 46 | permutations | deepseek
+- 47 | permutations-ii | deepseek
+- 48 | rotate-image | deepseek
+- 49 | group-anagrams | deepseek
+- 50 | powx-n | deepseek
+- 51 | n-queens | deepseek
+- 52 | n-queens-ii | deepseek
+- 53 | maximum-subarray | deepseek
+- 54 | spiral-matrix | deepseek
+- 55 | jump-game | deepseek
+- 56 | merge-intervals | deepseek
+- 57 | insert-interval | deepseek
+- 58 | length-of-last-word | deepseek
+- 59 | spiral-matrix-ii | deepseek
+- 60 | permutation-sequence | deepseek
+- 61 | rotate-list | deepseek
+- 62 | unique-paths | deepseek
+- 63 | unique-paths-ii | deepseek
+- 64 | minimum-path-sum | deepseek
+- 65 | valid-number | qwen4
+- 66 | plus-one | deepseek
+- 67 | add-binary | deepseek
+- 68 | text-justification | deepseek
+- 69 | sqrtx | deepseek
+- 70 | climbing-stairs | deepseek
+- 71 | simplify-path | deepseek
+- 72 | edit-distance | deepseek
+- 73 | set-matrix-zeroes | deepseek
+- 74 | search-a-2d-matrix | deepseek
+- 75 | sort-colors | deepseek
+- 76 | minimum-window-substring | deepseek
+- 77 | combinations | deepseek
+- 78 | subsets | deepseek
+- 79 | word-search | deepseek
+- 80 | remove-duplicates-sorted-array-ii | deepseek
+- 81 | search-in-rotated-sorted-array-ii | deepseek
+- 82 | remove-duplicates-sorted-list-ii | deepseek
+- 83 | remove-duplicates-sorted-list | deepseek
+- 84 | largest-rectangle-in-histogram | deepseek
+- 85 | maximal-rectangle | deepseek
+- 86 | partition-list | deepseek
+- 87 | scramble-string | deepseek
+- 88 | merge-sorted-array | deepseek
+- 89 | gray-code | deepseek
+- 90 | subsets-ii | deepseek
+- 91 | decode-ways | deepseek
+- 92 | reverse-linked-list-ii | deepseek
+- 93 | restore-ip-addresses | deepseek
+- 94 | binary-tree-inorder-traversal | deepseek
+- 95 | unique-binary-search-trees-ii | deepseek
+- 96 | unique-binary-search-trees | deepseek
+- 97 | interleaving-string | deepseek
+- 98 | validate-binary-search-tree | deepseek
+- 99 | recover-binary-search-tree | deepseek
+- 100 | same-tree | deepseek
+- 101 | symmetric-tree | deepseek
+- 102 | binary-tree-level-order-traversal | deepseek
+- 103 | binary-tree-zigzag-level-order-traversal | deepseek
+- 104 | maximum-depth-of-binary-tree | deepseek
+- 105 | construct-binary-tree-preorder-inorder | deepseek
+- 106 | construct-binary-tree-inorder-postorder | deepseek
+- 107 | binary-tree-level-order-traversal-ii | deepseek
+- 108 | convert-sorted-array-to-binary-search-tree | deepseek
+- 109 | convert-sorted-list-to-binary-search-tree | deepseek
+- 110 | path-sum | deepseek
+- 111 | minimum-depth-of-binary-tree | deepseek
+- 112 | path-sum-ii | deepseek
+- 113 | path-sum-iii | deepseek
+- 118 | pascals-triangle | deepseek
+- 119 | pascals-triangle-ii | deepseek
+- 120 | triangle | deepseek
+- 121 | best-time-to-buy-and-sell-stock | deepseek
+- 122 | best-time-to-buy-and-sell-stock-ii | deepseek
+- 123 | best-time-to-buy-and-sell-stock-iii | deepseek
+- 124 | best-time-to-buy-and-sell-stock-iv | deepseek
+- 125 | palindrome-number | deepseek
+- 126 | word-ladder-ii | deepseek
+- 127 | word-ladder | deepseek
+- 128 | longest-consecutive-sequence | deepseek
+- 129 | sum-root-to-leaf-numbers | deepseek
+- 130 | surrounded-regions | deepseek
+- 131 | palindrome-partitioning | deepseek
+- 132 | palindrome-partitioning-ii | deepseek
+- 133 | clone-graph | qwen4
+- 134 | gas-station | deepseek
+- 135 | candy | deepseek
+- 136 | single-number | deepseek
+- 137 | single-number-ii | deepseek
+- 138 | copy-list-with-random-pointer | deepseek
+- 139 | word-break | deepseek
+- 140 | word-break-ii | deepseek
+- 141 | linked-list-cycle | deepseek
+- 142 | linked-list-cycle-ii | deepseek
+- 143 | reorder-list | deepseek
+- 144 | binary-tree-preorder-traversal | deepseek
+- 145 | binary-tree-postorder-traversal | deepseek
+- 146 | lru-cache | deepseek
+- 147 | sort-list | deepseek
+- 110 | balanced-binary-tree | deepseek
+- 114 | flatten-binary-tree-to-linked-list | deepseek
+- 115 | distinct-subsequences | deepseek
+- 116 | populating-next-right-pointers-in-each-node | deepseek
+- 117 | populating-next-right-pointers-in-each-node-ii | deepseek
+- 124 | binary-tree-maximum-path-sum | deepseek
+- 125 | valid-palindrome | deepseek
+- 149 | max-points-on-a-line | deepseek
+- 150 | evaluate-reverse-polish-notation | deepseek
+- 151 | reverse-words-in-a-string | deepseek
+- 152 | maximum-product-subarray | deepseek
+- 153 | find-minimum-in-rotated-sorted-array | deepseek
+- 154 | find-minimum-in-rotated-sorted-array-ii | deepseek
+- 155 | min-stack | deepseek
+- 198 | house-robber | deepseek
+- 160 | intersection-of-two-linked-lists | deepseek
+- 162 | find-peak-element | deepseek
+- 164 | maximum-gap | deepseek
+- 165 | compare-version-numbers | deepseek
+- 166 | fraction-to-recurring-decimal | deepseek
+- 167 | two-sum-ii-input-array-is-sorted | deepseek
+- 168 | excel-sheet-column-title | deepseek
+- 169 | majority-element | deepseek
+- 171 | excel-sheet-column-number | deepseek
+- 172 | factorial-trailing-zeroes | deepseek
+- 173 | binary-search-tree-iterator | deepseek
+- 187 | repeated-dna-sequences | deepseek
+- 188 | best-time-to-buy-and-sell-stock-iv | deepseek
+- 189 | rotate-array | deepseek
+- 190 | reverse-bits | deepseek
+- 199 | binary-tree-right-side-view | deepseek
+- 200 | number-of-islands | deepseek
+- 201 | bitwise-and-of-numbers-range | deepseek
+- 202 | happy-number | deepseek
+- 203 | remove-linked-list-elements | deepseek
+- 204 | count-primes | deepseek
+- 205 | isomorphic-strings | deepseek
+- 206 | reverse-linked-list | deepseek
+- 207 | course-schedule | deepseek
+- 208 | implement-trie-prefix-tree | deepseek
+- 209 | minimum-size-subarray-sum | deepseek
+- 210 | course-schedule-ii | deepseek
+- 211 | design-add-and-search-words-data-structure | deepseek
+- 212 | word-search-ii | deepseek
+- 213 | house-robber-ii | deepseek
+- 214 | shortest-palindrome | deepseek
+- 215 | kth-largest-element-in-an-array | deepseek
+- 216 | combination-sum-iii | deepseek
+- 217 | contains-duplicate | deepseek
+- 218 | the-skyline-problem | deepseek
+- 219 | contains-duplicate-ii | deepseek
+- 220 | contains-duplicate-iii | deepseek
+- 221 | maximal-square | deepseek
+- 222 | count-complete-tree-nodes | deepseek
+- 223 | rectangle-area | deepseek
+- 224 | basic-calculator | deepseek
+- 225 | implement-stack-using-queues | deepseek
+- 226 | invert-binary-tree | deepseek
+- 227 | basic-calculator-ii | deepseek
+- 228 | summary-ranges | deepseek
+- 229 | majority-element-ii | deepseek
+- 230 | kth-smallest-element-in-a-bst | deepseek
+- 231 | power-of-two | deepseek
+- 232 | implement-queue-using-stacks | deepseek
+- 233 | number-of-digit-one | deepseek
+- 234 | palindrome-linked-list | deepseek
+- 235 | lowest-common-ancestor-of-a-binary-search-tree | deepseek
+- 236 | lowest-common-ancestor-of-a-binary-tree | deepseek
+- 237 | delete-node-in-a-linked-list | deepseek
+- 238 | product-of-array-except-self | deepseek
+- 239 | sliding-window-maximum | deepseek
+- 240 | search-a-2d-matrix-ii | deepseek
+- 241 | different-ways-to-add-parentheses | deepseek
+- 242 | valid-anagram | deepseek
+- 250 | same-tree | deepseek
+- 254 | interval-list-intersections | deepseek
+- 255 | verify-preorder-serialization-of-a-binary-tree | deepseek
+- LC50 | powx-n | deepseek
+- LC126 | word-ladder-ii | deepseek
+- LC147 | insertion-sort-list | deepseek
+- LC174 | dungeon-game | deepseek
+- LC179 | largest-number | deepseek
+- LC191 | number-of-1-bits | deepseek
+- LC257 | binary-tree-paths | deepseek
+- LC258 | add-digits | deepseek
+- LC260 | single-number-iii | deepseek
+- LC263 | ugly-number | deepseek
+- LC264 | ugly-number-ii | deepseek
+- LC268 | missing-number | deepseek
+- LC273 | integer-to-english-words | deepseek
+- LC274 | h-index | deepseek
+- LC275 | h-index-ii | deepseek
+- LC278 | first-bad-version | deepseek
+- LC279 | perfect-squares | deepseek
+- LC282 | expression-add-operators | deepseek
+- LC283 | move-zeroes | deepseek
+- LC284 | peeking-iterator | deepseek
+- LC287 | find-the-duplicate-number | deepseek
+- LC289 | game-of-life | deepseek
+- LC290 | word-pattern | deepseek
+- LC292 | nim-game | deepseek
+- LC295 | find-median-from-data-stream | deepseek
+- LC297 | serialize-and-deserialize-binary-tree | deepseek
+- LC299 | bulls-and-cows | deepseek
+- LC300 | longest-increasing-subsequence | deepseek
