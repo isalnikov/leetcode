@@ -313,3 +313,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC352 | data-stream-as-disjoint-intervals | Accepted | local-deepseek-v4.1-flash (TreeMap floor/higher O(log n)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224159729) |
 | LC353 | ... | SKIPPED | premium | — | — | пропущен |
 | LC354 | russian-doll-envelopes | Accepted | local-deepseek-v4.1-flash (sort + LIS O(n log n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224160721) |
+| LC355 | design-twitter | Accepted | local-deepseek-v4.1-flash (HashMap + max-heap) | нет | (см. commit) | Run 1/1, Submit Accepted (2224161841) |
+| LC356 | ... | SKIPPED | premium | — | — | пропущен |
