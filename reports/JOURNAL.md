@@ -276,3 +276,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC312 | burst-balloons | Accepted | local-deepseek-v4.1-flash (interval DP O(n³)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224071663) |
 | LC313 | super-ugly-number | Accepted | local-deepseek-v4.1-flash (k-pointer O(n*k)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224075474) |
 | LC314 | ... | SKIPPED | premium | — | — | пропущен |
+| LC315 | count-of-smaller-numbers-after-self | Accepted | local-deepseek-v4.1-flash (BIT + compression O(n log n)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224077011) |
