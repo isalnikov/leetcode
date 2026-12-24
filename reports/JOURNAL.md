@@ -256,3 +256,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC291 | ... | SKIPPED | premium | — | — | пропущен |
 | LC292 | nim-game | Accepted | local-deepseek-v4.1-flash (n % 4 != 0, O(1)) | нет | (см. commit) | Submit Accepted (2224042898) |
 | LC293-294 | ... | SKIPPED | premium | — | — | пропущены |
+| LC295 | find-median-from-data-stream | Accepted | local-deepseek-v4.1-flash (two heaps) | нет | (см. commit) | Run 1/1, Submit Accepted (2224043950) |
+| LC296 | ... | SKIPPED | premium | — | — | пропущен |
