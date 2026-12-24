@@ -317,3 +317,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC356 | ... | SKIPPED | premium | — | — | пропущен |
 | LC357 | count-numbers-with-unique-digits | Accepted | local-deepseek-v4.1-flash (комбинаторика O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224163009) |
 | LC358 | ... | SKIPPED | premium | — | — | пропущен |
+| LC363 | max-sum-of-rectangle-no-larger-than-k | Accepted | local-deepseek-v4.1-flash (префиксы + TreeSet O(m·n·min·log)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224164916) |
+| LC364 | ... | SKIPPED | premium | — | — | пропущен |
