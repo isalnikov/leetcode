@@ -262,3 +262,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC298 | ... | SKIPPED | premium | — | — | пропущен |
 | LC299 | bulls-and-cows | Accepted | local-deepseek-v4.1-flash (frequency O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224045949) |
 | LC300 | longest-increasing-subsequence | Accepted | local-deepseek-v4.1-flash (tails + binary search O(n log n)) | нет | (см. commit) | Submit Accepted (2224047087) — ЦЕЛЬ «до 300» ДОСТИГНУТА |
+| LC301 | remove-invalid-parentheses | Accepted | local-deepseek-v4.1-flash (BFS minimum) | нет | (см. commit) | Run 3/3, Submit Accepted (2224063283) |
+| LC302 | ... | SKIPPED | premium | — | — | пропущен |
