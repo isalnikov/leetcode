@@ -270,3 +270,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC306 | additive-number | Accepted | local-deepseek-v4.1-flash (pair enum + string add) | нет | (см. commit) | Run 2/2, Submit Accepted (2224067113) |
 | LC307 | range-sum-query-mutable | Accepted | local-deepseek-v4.1-flash (Fenwick BIT O(log n)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224068247) |
 | LC308 | ... | SKIPPED | premium | — | — | пропущен |
+| LC309 | best-time-to-buy-and-sell-stock-with-cooldown | Accepted | local-deepseek-v4.1-flash (3-state DP O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224069360) |
