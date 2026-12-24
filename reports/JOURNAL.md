@@ -332,3 +332,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC378 | kth-smallest-element-in-a-sorted-matrix | Accepted | arbiter-fix (оба кандидата: неверная лестница из ТЗ; исправлено на top-right) | нет | (см. commit) | 3×WA → фикс → Accepted (2224179498) |
 | LC380 | insert-delete-getrandom-o1 | Accepted | local-deepseek-v4.1-flash (ArrayList+HashMap swap-remove O(1)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224180983) |
 | LC379 | ... | SKIPPED | premium | — | — | пропущен |
+| LC381 | insert-delete-getrandom-o1-duplicates-allowed | Accepted | arbiter-fix (спека insert: всегда добавляет, true только если не было) | нет | (см. commit) | 3×WA → фикс спеки → Accepted (2224184476) |
