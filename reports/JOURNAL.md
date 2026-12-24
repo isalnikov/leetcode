@@ -326,3 +326,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC372 | super-pow | Accepted | local-deepseek-v4.1-flash (модулярная экспонента O(len b)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224170030) |
 | LC373 | find-k-pairs-with-smallest-sums | Accepted | local-deepseek-v4.1-flash (k-way merge O(k log k)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224171650) |
 | LC374 | guess-number-higher-or-lower | Accepted | local-deepseek-v4.1-flash (бинарный поиск O(log n)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224172870) |
+| LC375 | guess-number-higher-or-lower-ii | Accepted | local-deepseek-v4.1-flash (интервальная DP + мемоизация) | нет | (см. commit) | Run 3/3, Submit Accepted (2224174328) |
