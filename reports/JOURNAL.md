@@ -280,3 +280,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC316 | remove-duplicate-letters | Accepted | local-deepseek-v4.1-flash (monotonic stack O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224078156) |
 | LC317 | ... | SKIPPED | premium | — | — | пропущен |
 | LC318 | maximum-product-of-word-lengths | Accepted | local-deepseek-v4.1-flash (bitmask O(n²)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224079290) |
+| LC319 | bulb-switcher | Accepted | local-deepseek-v4.1-flash (math floor(sqrt n) O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224080655) |
