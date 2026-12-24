@@ -323,3 +323,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC367 | valid-perfect-square | Accepted | local-deepseek-v4.1-flash (бинарный поиск O(log n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224166962) |
 | LC368 | largest-divisible-subset | Accepted | local-deepseek-v4.1-flash (DP + backtracking O(n^2)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224167984) |
 | LC371 | sum-of-two-integers | Accepted | local-deepseek-v4.1-flash (XOR + carry O(32)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224168953) |
+| LC372 | super-pow | Accepted | local-deepseek-v4.1-flash (модулярная экспонента O(len b)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224170030) |
