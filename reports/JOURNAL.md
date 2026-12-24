@@ -294,3 +294,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC332 | reconstruct-itinerary | Accepted | local-deepseek-v4.1-flash (Hierholzer + min-heap O(E log E)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224144931) |
 | LC333 | ... | SKIPPED | premium | — | — | пропущен |
 | LC334 | increasing-triplet-subsequence | Accepted | local-deepseek-v4.1-flash (greedy first/second O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224146259) |
+| LC335 | self-crossing | Accepted | local-deepseek-v4.1-flash (канонические 3 случая O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224148223) |
+| LC336 | ... | SKIPPED | premium | — | — | пропущен |
