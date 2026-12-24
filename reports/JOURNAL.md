@@ -243,3 +243,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC275 | h-index-ii | Accepted | local-deepseek-v4.1-flash (binary search O(log n)) | нет | (см. commit) | Submit Accepted (2224032729) |
 | LC276-277 | word-pattern-ii, ... | SKIPPED | premium | — | — | пропущены |
 | LC278 | first-bad-version | Accepted | local-deepseek-v4.1-flash (binary search O(log n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224033750) |
+| LC279 | perfect-squares | Accepted | local-deepseek-v4.1-flash (DP O(n*sqrt n)) | нет | (см. commit) | Submit Accepted (2224034816) |
+| LC280-281 | ... | SKIPPED | premium | — | — | пропущены |
