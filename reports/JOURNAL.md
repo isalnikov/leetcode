@@ -335,3 +335,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC381 | insert-delete-getrandom-o1-duplicates-allowed | Accepted | arbiter-fix (спека insert: всегда добавляет, true только если не было) | нет | (см. commit) | 3×WA → фикс спеки → Accepted (2224184476) |
 | LC382 | linked-list-random-node | Accepted | local-deepseek-v4.1-flash (reservoir sampling O(n)/O(1)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224185603) |
 | LC383 | ransom-note | Accepted | local-deepseek-v4.1-flash (count array O(n+m)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224186558) |
+| LC384 | shuffle-an-array | Accepted | local-deepseek-v4.1-flash (Fisher-Yates + clone O(n)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224187617) |
