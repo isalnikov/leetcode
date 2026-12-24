@@ -330,3 +330,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC376 | wiggle-subsequence | Accepted | local-deepseek-v4.1-flash (жадные up/down O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224175640) |
 | LC377 | combination-sum-iv | Accepted | local-deepseek-v4.1-flash (упорядоченные композиции O(target·len)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224176762) |
 | LC378 | kth-smallest-element-in-a-sorted-matrix | Accepted | arbiter-fix (оба кандидата: неверная лестница из ТЗ; исправлено на top-right) | нет | (см. commit) | 3×WA → фикс → Accepted (2224179498) |
+| LC380 | insert-delete-getrandom-o1 | Accepted | local-deepseek-v4.1-flash (ArrayList+HashMap swap-remove O(1)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224180983) |
+| LC379 | ... | SKIPPED | premium | — | — | пропущен |
