@@ -306,3 +306,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC344 | reverse-string | Accepted | local-deepseek-v4.1-flash (два указателя O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224154376) |
 | LC345 | reverse-vowels-of-a-string | Accepted | local-deepseek-v4.1-flash (два указателя + switch O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224155493) |
 | LC346 | ... | SKIPPED | premium | — | — | пропущен |
+| LC347 | top-k-frequent-elements | Accepted | local-deepseek-v4.1-flash (bucket sort O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224156515) |
