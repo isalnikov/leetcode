@@ -273,3 +273,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC309 | best-time-to-buy-and-sell-stock-with-cooldown | Accepted | local-deepseek-v4.1-flash (3-state DP O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224069360) |
 | LC310 | minimum-height-trees | Accepted | local-deepseek-v4.1-flash (leaf-trimming O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224070405) |
 | LC311 | ... | SKIPPED | premium | — | — | пропущен |
+| LC312 | burst-balloons | Accepted | local-deepseek-v4.1-flash (interval DP O(n³)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224071663) |
