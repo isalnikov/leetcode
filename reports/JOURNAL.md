@@ -321,3 +321,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC364 | ... | SKIPPED | premium | — | — | пропущен |
 | LC365 | water-and-jug-problem | Accepted | local-deepseek-v4.1-flash (Безу + НОД O(log)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224165984) |
 | LC367 | valid-perfect-square | Accepted | local-deepseek-v4.1-flash (бинарный поиск O(log n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224166962) |
+| LC368 | largest-divisible-subset | Accepted | local-deepseek-v4.1-flash (DP + backtracking O(n^2)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224167984) |
