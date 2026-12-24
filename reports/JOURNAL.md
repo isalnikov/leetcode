@@ -289,3 +289,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC327 | count-of-range-sum | Accepted | local-deepseek-v4.1-flash (prefix + merge-sort O(n log n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224137369) |
 | LC328 | odd-even-linked-list | Accepted | local-deepseek-v4.1-flash (two pointers O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224138544) |
 | LC329 | longest-increasing-path-in-a-matrix | Accepted | local-deepseek-v4.1-flash (DFS + memo O(m*n)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224139700) |
+| LC330 | patching-array | Accepted | local-deepseek-v4.1-flash (greedy reach O(len+log n)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224142555) |
+| LC331 | ... | SKIPPED | premium | — | — | пропущен |
