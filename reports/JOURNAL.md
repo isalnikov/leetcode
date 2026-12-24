@@ -260,3 +260,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC296 | ... | SKIPPED | premium | — | — | пропущен |
 | LC297 | serialize-and-deserialize-binary-tree | Accepted | local-deepseek-v4.1-flash (preorder + # marker) | нет | (см. commit) | Run 2/2, Submit Accepted (2224044986) |
 | LC298 | ... | SKIPPED | premium | — | — | пропущен |
+| LC299 | bulls-and-cows | Accepted | local-deepseek-v4.1-flash (frequency O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224045949) |
