@@ -337,3 +337,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC383 | ransom-note | Accepted | local-deepseek-v4.1-flash (count array O(n+m)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224186558) |
 | LC384 | shuffle-an-array | Accepted | local-deepseek-v4.1-flash (Fisher-Yates + clone O(n)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224187617) |
 | LC385 | mini-parser | Accepted | local-deepseek-v4.1-flash (recursive descent O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224188658) |
+| LC386 | lexicographical-numbers | Accepted | local-deepseek-v4.1-flash (итеративный DFS-trie O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224189649) |
