@@ -340,3 +340,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC386 | lexicographical-numbers | Accepted | local-deepseek-v4.1-flash (итеративный DFS-trie O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224189649) |
 | LC387 | first-unique-character-in-a-string | Accepted | local-deepseek-v4.1-flash (два прохода O(n)/O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224190724) |
 | LC388 | longest-absolute-file-path | Accepted | local-deepseek-v4.1-flash (level-array префиксы O(n)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224191604) |
+| LC389 | find-the-difference | Accepted | local-deepseek-v4.1-flash (XOR-отмена O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224192123) |
