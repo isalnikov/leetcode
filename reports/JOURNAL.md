@@ -252,3 +252,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC287 | find-the-duplicate-number | Accepted | local-deepseek-v4.1-flash (Floyd; арбитр отсёк баг зацикливания у A) | нет | (см. commit) | Submit Accepted (2224039521) |
 | LC288 | ... | SKIPPED | premium | — | — | пропущен |
 | LC289 | game-of-life | Accepted | local-deepseek-v4.1-flash (bit encoding O(m*n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224040784) |
+| LC290 | word-pattern | Accepted | local-deepseek-v4.1-flash (two maps bijection O(n)) | нет | (см. commit) | Submit Accepted (2224041840) |
+| LC291 | ... | SKIPPED | premium | — | — | пропущен |
