@@ -274,3 +274,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC310 | minimum-height-trees | Accepted | local-deepseek-v4.1-flash (leaf-trimming O(n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224070405) |
 | LC311 | ... | SKIPPED | premium | — | — | пропущен |
 | LC312 | burst-balloons | Accepted | local-deepseek-v4.1-flash (interval DP O(n³)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224071663) |
+| LC313 | super-ugly-number | Accepted | local-deepseek-v4.1-flash (k-pointer O(n*k)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224075474) |
+| LC314 | ... | SKIPPED | premium | — | — | пропущен |
