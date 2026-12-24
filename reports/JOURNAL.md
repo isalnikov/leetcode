@@ -268,3 +268,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC304 | range-sum-query-2d-immutable | Accepted | local-deepseek-v4.1-flash (2D prefix O(1)/query) | нет | (см. commit) | Run 1/1, Submit Accepted (2224065365) |
 | LC305 | ... | SKIPPED | premium | — | — | пропущен |
 | LC306 | additive-number | Accepted | local-deepseek-v4.1-flash (pair enum + string add) | нет | (см. commit) | Run 2/2, Submit Accepted (2224067113) |
+| LC307 | range-sum-query-mutable | Accepted | local-deepseek-v4.1-flash (Fenwick BIT O(log n)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224068247) |
+| LC308 | ... | SKIPPED | premium | — | — | пропущен |
