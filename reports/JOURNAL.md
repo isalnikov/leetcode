@@ -310,3 +310,5 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC349 | intersection-of-two-arrays | Accepted | local-deepseek-v4.1-flash (HashSet O(n+m)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224157496) |
 | LC350 | intersection-of-two-arrays-ii | Accepted | local-deepseek-v4.1-flash (HashMap-счётчики O(n+m)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224158596) |
 | LC351 | ... | SKIPPED | premium | — | — | пропущен |
+| LC352 | data-stream-as-disjoint-intervals | Accepted | local-deepseek-v4.1-flash (TreeMap floor/higher O(log n)) | нет | (см. commit) | Run 1/1, Submit Accepted (2224159729) |
+| LC353 | ... | SKIPPED | premium | — | — | пропущен |
