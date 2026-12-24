@@ -246,3 +246,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC279 | perfect-squares | Accepted | local-deepseek-v4.1-flash (DP O(n*sqrt n)) | нет | (см. commit) | Submit Accepted (2224034816) |
 | LC280-281 | ... | SKIPPED | premium | — | — | пропущены |
 | LC282 | expression-add-operators | Accepted | local-deepseek-v4.1-flash (backtracking + last-term) | нет | (см. commit) | Run 3/3, Submit Accepted (2224035951) |
+| LC283 | move-zeroes | Accepted | local-deepseek-v4.1-flash (two pointers O(n)/O(1)) | нет | (см. commit) | Submit Accepted (2224036958) |
