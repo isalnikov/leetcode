@@ -301,3 +301,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC339 | ... | SKIPPED | premium | — | — | пропущен |
 | LC340 | ... | SKIPPED | premium | — | — | пропущен |
 | LC341 | flatten-nested-list-iterator | Accepted | local-deepseek-v4.1-flash (стек + ленивый DFS, amortized O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224151297) |
+| LC342 | power-of-four | Accepted | local-deepseek-v4.1-flash (битовая маска O(1)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224152280) |
