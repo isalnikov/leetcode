@@ -519,3 +519,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1489 | find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree | Accepted | local-deepseek-v4.1-flash (Kruskal + DSU, skip/force проверки) | нет | (см. commit) | Submit Accepted (2224797950) |
 | LC1494 | parallel-courses-ii | Accepted | local-deepseek-v4.1-flash (bitmask DP, подмаски размера k) | нет | (см. commit) | Submit Accepted (2224798507) |
 | LC1499 | max-value-of-equation | Accepted | local-deepseek-v4.1-flash (монотонная дека) | нет | (см. commit) | Submit Accepted (2224799226) |
+| LC1505 | minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits | Accepted | local-deepseek-v4.1-flash (жадность + очереди позиций + Fenwick) | нет | (см. commit) | Submit Accepted (2224799896) |
