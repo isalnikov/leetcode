@@ -351,3 +351,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC410 | split-array-largest-sum | Accepted | qwen4-multilingual (бинарный поиск по ответу + жадный чек; 19425 кейсов × 2 эталона) | нет | (см. commit) | Submit Accepted (2224356838) |
 | LC420 | strong-password-checker | Accepted | local-deepseek-v4.1-flash (кейс-анализ n<6/6..20/>20; BFS 5370 + DP 20008 — 0 расхождений) | нет | (см. commit) | Submit Accepted (2224441620) |
 | LC432 | all-oone-data-structure | Accepted | local-deepseek-v4.1-flash (двусвязный список бакетов + HashMap; 20000 рандом-операций против модели) | нет | (см. commit) | Submit Accepted (2224443057) |
+| LC440 | k-th-smallest-in-lexicographical-order | Accepted | qwen4-multilingual (дерево префиксов, pre-order пропуск поддеревьев; 5502 проверки) | нет | (см. commit) | Submit Accepted (2224446683) |
