@@ -349,3 +349,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC403 | frog-jump | Accepted | qwen4-multilingual (DP «камень+прыжок», long-защита; верифицировано 3006 кейсов) | нет | (см. commit) | Submit Accepted (2224353898) |
 | LC407 | trapping-rain-water-ii | Accepted | local-deepseek-v4.1-flash (min-heap границ, Dijkstra-аналог; 16 кейсов) | нет | (см. commit) | Submit Accepted (2224355541) |
 | LC410 | split-array-largest-sum | Accepted | qwen4-multilingual (бинарный поиск по ответу + жадный чек; 19425 кейсов × 2 эталона) | нет | (см. commit) | Submit Accepted (2224356838) |
+| LC420 | strong-password-checker | Accepted | local-deepseek-v4.1-flash (кейс-анализ n<6/6..20/>20; BFS 5370 + DP 20008 — 0 расхождений) | нет | (см. commit) | Submit Accepted (2224441620) |
