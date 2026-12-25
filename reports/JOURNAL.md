@@ -460,3 +460,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1163 | last-substring-in-lexicographical-order | Accepted | local-deepseek-v4.1-flash (two pointers O(n)) | нет | (см. commit) | Submit Accepted (2224730990) |
 | LC1172 | dinner-plate-stacks | Accepted | local-deepseek-v4.1-flash (List стеков + TreeSet неполных) | нет | (см. commit) | Submit Accepted (2224732887) |
 | LC1178 | number-of-valid-words-for-each-puzzle | Accepted | local-deepseek-v4.1-flash (битовые маски + 64 подмаски) | нет | (см. commit) | Submit Accepted (2224735041) |
+| LC1187 | make-array-strictly-increasing | Accepted | qwen4-multilingual (DP Map val→cost + upper_bound) | нет | (см. commit) | Submit Accepted (2224736732) |
