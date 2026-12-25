@@ -388,3 +388,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC719 | find-k-th-smallest-pair-distance | Accepted | local-deepseek-v4.1-flash (sort + binary search on distance + two pointers; 3000 random vs brute) | нет | (см. commit) | Submit Accepted (2224491552) |
 | LC726 | number-of-atoms | Accepted | local-deepseek-v4.1-flash (стек TreeMap-ов; примеры + доп. кейсы) | нет | (см. commit) | Submit Accepted (2224492630) |
 | LC730 | count-different-palindromic-subsequences | Accepted | qwen4-multilingual (интервальный DP; exhaustive brute n<=6 + 3000 random) | нет | (см. commit) | Submit Accepted (2224494007) |
+| LC732 | my-calendar-iii | Accepted | qwen4-multilingual (TreeMap дельт + префиксный максимум; 30k brute-force ops) | нет | (см. commit) | Submit Accepted (2224495198) |
