@@ -517,3 +517,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1478 | allocate-mailboxes | Accepted | local-deepseek-v4.1-flash (медианные группы + DP) | нет | (см. commit) | Submit Accepted (2224796595) |
 | LC1483 | kth-ancestor-of-a-tree-node | Accepted | local-deepseek-v4.1-flash (binary lifting) | нет | (см. commit) | Submit Accepted (2224797254) |
 | LC1489 | find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree | Accepted | local-deepseek-v4.1-flash (Kruskal + DSU, skip/force проверки) | нет | (см. commit) | Submit Accepted (2224797950) |
+| LC1494 | parallel-courses-ii | Accepted | local-deepseek-v4.1-flash (bitmask DP, подмаски размера k) | нет | (см. commit) | Submit Accepted (2224798507) |
