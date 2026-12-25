@@ -467,3 +467,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1210 | minimum-moves-to-reach-target-with-rotations | Accepted | local-deepseek-v4.1-flash (BFS по (r,c,dir)) | нет | (см. commit) | Submit Accepted (2224745193) |
 | LC1220 | count-vowels-permutation | Accepted | local-deepseek-v4.1-flash (DP 5 состояний) | нет | (см. commit) | Submit Accepted (2224746665) |
 | LC1223 | dice-roll-simulation | Accepted | local-deepseek-v4.1-flash (DP по грани и длине серии) | нет | (см. commit) | Submit Accepted (2224748223) |
+| LC1224 | maximum-equal-frequency | Accepted | local-deepseek-v4.1-flash (частотные счётчики + 3 условия) | нет | (см. commit) | Submit Accepted (2224749796) |
