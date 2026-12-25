@@ -544,3 +544,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1611 | minimum-one-bit-operations-to-make-integers-zero | Accepted | local-deepseek-v4.1-flash (XOR сдвигов / inverse Gray) | нет | (см. commit) | Submit Accepted (2224812709) |
 | LC1617 | count-subtrees-with-max-distance-between-cities | Accepted | local-deepseek-v4.1-flash (перебор 2^n масок + BFS-связность + диаметр) | нет | (см. commit) | Submit Accepted (2224813574) |
 | LC1622 | fancy-sequence | Accepted | local-deepseek-v4.1-flash (ленивое аффинное преобразование + zeroBefore для m=0) | нет | (см. commit) | Submit Accepted (2224814124) |
+| LC1627 | graph-connectivity-with-threshold | Accepted | local-deepseek-v4.1-flash (DSU по кратным z > threshold) | нет | (см. commit) | Submit Accepted (2224815233) |
