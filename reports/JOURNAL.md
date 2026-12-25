@@ -386,3 +386,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC710 | random-pick-with-blacklist | Accepted | local-deepseek-v4.1-flash (remap blacklist<m → free>=m O(1) pick) | нет | (см. commit) | Submit Accepted (2224489480) |
 | LC715 | range-module | Accepted | local-deepseek-v4.1-flash (TreeMap непересекающихся интервалов; 5000 random ops vs модель) | нет | (см. commit) | Submit Accepted (2224490566) |
 | LC719 | find-k-th-smallest-pair-distance | Accepted | local-deepseek-v4.1-flash (sort + binary search on distance + two pointers; 3000 random vs brute) | нет | (см. commit) | Submit Accepted (2224491552) |
+| LC726 | number-of-atoms | Accepted | local-deepseek-v4.1-flash (стек TreeMap-ов; примеры + доп. кейсы) | нет | (см. commit) | Submit Accepted (2224492630) |
