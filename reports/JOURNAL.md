@@ -538,3 +538,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1585 | check-if-string-is-transformable-with-substring-sort-operations | Accepted | local-deepseek-v4.1-flash (очереди позиций + инвариант инверсий) | нет | (см. commit) | Submit Accepted (2224809601) |
 | LC1591 | strange-printer-ii | Accepted | local-deepseek-v4.1-flash (bbox + граф зависимостей + Кан) | нет | (см. commit) | Submit Accepted (2224810116) |
 | LC1595 | minimum-cost-to-connect-two-groups-of-points | Accepted | local-deepseek-v4.1-flash (маска группы2 + minCol) | нет | (см. commit) | Submit Accepted (2224810665) |
+| LC1601 | maximum-number-of-achievable-transfer-requests | Accepted | local-deepseek-v4.1-flash (перебор 2^m подмножеств + баланс) | нет | (см. commit) | Submit Accepted (2224811115) |
