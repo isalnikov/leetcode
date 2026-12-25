@@ -514,3 +514,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1463 | cherry-pickup-ii | Accepted | local-deepseek-v4.1-flash (DP по строкам и столбцам двух роботов) | нет | (см. commit) | Submit Accepted (2224794594) |
 | LC1467 | probability-of-a-two-boxes-having-the-same-number-of-distinct-balls | Accepted | local-deepseek-v4.1-flash (DP по цветам + комбинации) | нет | (см. commit) | Submit Accepted (2224795323) |
 | LC1473 | paint-house-iii | Accepted | local-deepseek-v4.1-flash (DP по домам: цвет и число кварталов) | нет | (см. commit) | Submit Accepted (2224795974) |
+| LC1478 | allocate-mailboxes | Accepted | local-deepseek-v4.1-flash (медианные группы + DP) | нет | (см. commit) | Submit Accepted (2224796595) |
