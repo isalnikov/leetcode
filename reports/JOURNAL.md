@@ -454,3 +454,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1095 | find-in-mountain-array | Accepted | local-deepseek-v4.1-flash (пик + два бинарных поиска) | нет | (см. commit) | Submit Accepted (2224721014) |
 | LC1096 | brace-expansion-ii | Accepted | local-deepseek-v4.1-flash (рекурсивный спуск + Set) | нет | (см. commit) | Submit Accepted (2224722707) |
 | LC1106 | parsing-a-boolean-expression | Accepted | local-deepseek-v4.1-flash (стек: ')' + сбор значений) | нет | (см. commit) | Submit Accepted (2224724391) |
+| LC1125 | smallest-sufficient-team | Accepted | qwen4-multilingual (битовый DP по маскам навыков) | нет | (см. commit) | Submit Accepted (2224725986) |
