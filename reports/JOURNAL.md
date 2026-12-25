@@ -450,3 +450,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1036 | escape-a-large-maze | Accepted | local-deepseek-v4.1-flash (BFS с лимитом 20000 в обе стороны) | нет | (см. commit) | Submit Accepted (2224714314) |
 | LC1044 | longest-duplicate-substring | Accepted | local-deepseek-v4.1-flash (суффиксный автомат + occ) | нет | (см. commit) | Submit Accepted (2224716201) |
 | LC1074 | number-of-submatrices-that-sum-to-target | Accepted | local-deepseek-v4.1-flash (фиксация строк + 1D префиксы/HashMap) | нет | (см. commit) | Submit Accepted (2224717744) |
+| LC1092 | shortest-common-supersequence | Accepted | qwen4-multilingual (LCS DP + восстановление) | нет | (см. commit) | Submit Accepted (2224719300) |
