@@ -361,3 +361,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC480 | sliding-window-median | Accepted | local-deepseek-v4.1-flash (2 TreeSet {value,index}; 2500 тестов vs brute; 186 мс на 100k) | нет | (см. commit) | Submit Accepted (2224454828) |
 | LC483 | smallest-good-base | Accepted | local-deepseek-v4.1-flash (k от maxK вниз + бинарный поиск b, BigInteger) | нет | (см. commit) | Submit Accepted (2224456158) |
 | LC488 | zuma-game | Accepted | local-deepseek-v4.1-flash (DFS+мемо (board,hand), shrink стеком серий) | нет | (см. commit) | Submit Accepted (2224458284) |
+| LC493 | reverse-pairs | Accepted | local-deepseek-v4.1-flash (merge sort counting, 2L*a[j]; 3000 тестов vs brute) | нет | (см. commit) | Submit Accepted (2224459539) |
