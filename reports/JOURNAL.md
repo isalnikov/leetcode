@@ -478,3 +478,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1284 | minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix | Accepted | local-deepseek-v4.1-flash (BFS по 2^(mn) состояниям) | нет | (см. commit) | Submit Accepted (2224761890) |
 | LC1289 | minimum-falling-path-sum-ii | Accepted | qwen4-multilingual (DP + два минимума) | нет | (см. commit) | Submit Accepted (2224763101) |
 | LC1293 | shortest-path-in-a-grid-with-obstacles-elimination | Accepted | local-deepseek-v4.1-flash (BFS (r,c,used)) | нет | (см. commit) | Submit Accepted (2224764342) |
+| LC1298 | maximum-candies-you-can-get-from-boxes | Accepted | local-deepseek-v4.1-flash (BFS доступности + hasBox/hasKey/opened) | нет | (см. commit) | Submit Accepted (2224765448) |
