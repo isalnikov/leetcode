@@ -483,3 +483,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1307 | verbal-arithmetic-puzzle | Accepted | local-deepseek-v4.1-flash (столбиковый DFS + carry) | нет | (см. commit) | Submit Accepted (2224767994) |
 | LC1312 | minimum-insertion-steps-to-make-a-string-palindrome | Accepted | qwen4-multilingual (интервальное ДП) | нет | (см. commit) | Submit Accepted (2224769074) |
 | LC1316 | distinct-echo-substrings | Accepted | local-deepseek-v4.1-flash (двойной rolling hash + Set) | нет | (см. commit) | Submit Accepted (2224770068) |
+| LC1320 | minimum-distance-to-type-a-word-using-two-fingers | Accepted | local-deepseek-v4.1-flash (DP по позициям двух пальцев) | нет | (см. commit) | Submit Accepted (2224771134) |
