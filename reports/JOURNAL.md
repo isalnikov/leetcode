@@ -370,3 +370,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC564 | find-the-closest-palindrome | Accepted | local-deepseek-v4.1-flash (кандидаты half±1 + границы разрядности; brute 1..100000) | нет | (см. commit) | Submit Accepted (2224472952) |
 | LC587 | erect-the-fence | Accepted | local-deepseek-v4.1-flash (монотонная цепь Эндрю, cross<0 сохраняет коллинеарные; 2200 наборов vs brute) | нет | (см. commit) | Submit Accepted (2224474187) |
 | LC591 | tag-validator | Accepted | local-deepseek-v4.1-flash (стек + один проход; 38 тестов) | нет | (см. commit) | Submit Accepted (2224475407) |
+| LC600 | non-negative-integers-without-consecutive-ones | Accepted | local-deepseek-v4.1-flash (bit-DP Фибоначчи; brute n=0..10000; 10^9→2178309) | нет | (см. commit) | Submit Accepted (2224476566) |
