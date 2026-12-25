@@ -505,3 +505,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1416 | restore-the-array | Accepted | local-deepseek-v4.1-flash (DP справа налево) | нет | (см. commit) | Submit Accepted (2224787992) |
 | LC1420 | build-array-where-you-can-find-the-maximum-exactly-k-comparisons | Accepted | qwen4-multilingual (DP по длине/максимуму/стоимости) | нет | (см. commit) | Submit Accepted (2224788762) |
 | LC1425 | constrained-subsequence-sum | Accepted | local-deepseek-v4.1-flash (DP + монотонная дека) | нет | (см. commit) | Submit Accepted (2224789473) |
+| LC1434 | number-of-ways-to-wear-different-hats-to-each-other | Accepted | local-deepseek-v4.1-flash (DP по шляпам + битмаска людей) | нет | (см. commit) | Submit Accepted (2224790178) |
