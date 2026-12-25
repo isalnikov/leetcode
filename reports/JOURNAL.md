@@ -530,3 +530,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1542 | find-longest-awesome-substring | Accepted | local-deepseek-v4.1-flash (префиксные маски чётности) | нет | (см. commit) | Submit Accepted (2224805095) |
 | LC1547 | minimum-cost-to-cut-a-stick | Accepted | local-deepseek-v4.1-flash (интервальное DP) | нет | (см. commit) | Submit Accepted (2224805607) |
 | LC1553 | minimum-number-of-days-to-eat-n-oranges | Accepted | local-deepseek-v4.1-flash (мемоизированная рекурсия f(n)) | нет | (см. commit) | Submit Accepted (2224806147) |
+| LC1563 | stone-game-v | Accepted | local-deepseek-v4.1-flash (интервальное ДП с мемоизацией) | нет | (см. commit) | Submit Accepted (2224806763) |
