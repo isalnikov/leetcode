@@ -353,3 +353,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC432 | all-oone-data-structure | Accepted | local-deepseek-v4.1-flash (двусвязный список бакетов + HashMap; 20000 рандом-операций против модели) | нет | (см. commit) | Submit Accepted (2224443057) |
 | LC440 | k-th-smallest-in-lexicographical-order | Accepted | qwen4-multilingual (дерево префиксов, pre-order пропуск поддеревьев; 5502 проверки) | нет | (см. commit) | Submit Accepted (2224446683) |
 | LC446 | arithmetic-slices-ii-subsequence | Accepted | local-deepseek-v4.1-flash (DP diff→count O(n^2); brute-force 1200 массивов) | нет | (см. commit) | Submit Accepted (2224448247) |
+| LC458 | poor-pigs | Accepted | local-deepseek-v4.1-flash (states^pigs >= buckets O(log)) | нет | (см. commit) | Submit Accepted (2224449240) |
