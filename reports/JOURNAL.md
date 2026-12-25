@@ -536,3 +536,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1575 | count-all-possible-routes | Accepted | local-deepseek-v4.1-flash (мемоизированный DFS (город, топливо)) | нет | (см. commit) | Submit Accepted (2224808429) |
 | LC1579 | remove-max-number-of-edges-to-keep-graph-fully-traversable | Accepted | local-deepseek-v4.1-flash (две DSU, type3 первыми) | нет | (см. commit) | Submit Accepted (2224808981) |
 | LC1585 | check-if-string-is-transformable-with-substring-sort-operations | Accepted | local-deepseek-v4.1-flash (очереди позиций + инвариант инверсий) | нет | (см. commit) | Submit Accepted (2224809601) |
+| LC1591 | strange-printer-ii | Accepted | local-deepseek-v4.1-flash (bbox + граф зависимостей + Кан) | нет | (см. commit) | Submit Accepted (2224810116) |
