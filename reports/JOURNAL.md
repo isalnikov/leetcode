@@ -433,3 +433,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC899 | orderly-queue | Accepted | local-deepseek-v4.1-flash (k=1 ротации, k>=2 сортировка) | нет | (см. commit) | Submit Accepted (2224682219) |
 | LC902 | numbers-at-most-n-given-digit-set | Accepted | local-deepseek-v4.1-flash (комбинаторный поразрядный подсчёт) | нет | (см. commit) | Submit Accepted (2224683782) |
 | LC903 | valid-permutations-for-di-sequence | Accepted | local-deepseek-v4.1-flash (DP по рангу последнего + префикс/суффикс суммы) | нет | (см. commit) | Submit Accepted (2224685354) |
+| LC906 | super-palindromes | Accepted | qwen4-multilingual (перебор палиндромных корней p<=1e9) | нет | (см. commit) | Submit Accepted (2224686994) |
