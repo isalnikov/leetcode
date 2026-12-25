@@ -377,3 +377,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC639 | decode-ways-ii | Accepted | local-deepseek-v4.1-flash (O(n) DP с таблицей для '*' и пар; brute 2000+ строк) | нет | (см. commit) | Submit Accepted (2224480311) |
 | LC664 | strange-printer | Accepted | local-deepseek-v4.1-flash (интервальный DP O(n^3); BFS brute 13000 строк) | нет | (см. commit) | Submit Accepted (2224481274) |
 | LC668 | kth-smallest-number-in-multiplication-table | Accepted | local-deepseek-v4.1-flash (бинарный поиск по значению + countLE; 6084 OK) | нет | (см. commit) | Submit Accepted (2224482263) |
+| LC675 | cut-off-trees-for-golf-event | Accepted | local-deepseek-v4.1-flash (sort by height + BFS per tree; 50x50 — 75 мс) | нет | (см. commit) | Submit Accepted (2224483481) |
