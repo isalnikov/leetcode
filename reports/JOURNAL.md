@@ -496,3 +496,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1368 | minimum-cost-to-make-at-least-one-valid-path-in-a-grid | Accepted | qwen4-multilingual (0-1 BFS) | нет | (см. commit) | Submit Accepted (2224780616) |
 | LC1373 | maximum-sum-bst-in-binary-tree | Accepted | local-deepseek-v4.1-flash (post-order DFS: isBST/min/max/sum) | нет | (см. commit) | Submit Accepted (2224781575) |
 | LC1377 | frog-position-after-t-seconds | Accepted | local-deepseek-v4.1-flash (DFS по дереву с делением вероятности) | нет | (см. commit) | Submit Accepted (2224782493) |
+| LC1388 | pizza-with-3n-slices | Accepted | local-deepseek-v4.1-flash (два линейных DP по кругу) | нет | (см. commit) | Submit Accepted (2224783338) |
