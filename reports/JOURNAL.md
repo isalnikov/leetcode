@@ -393,3 +393,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC741 | cherry-pickup | Accepted | local-deepseek-v4.1-flash (two-walkers DP по диагонали O(n^3); exhaustive n<=3 + 5000 random) | нет | (см. commit) | Submit Accepted (2224497988) |
 | LC745 | prefix-and-suffix-search | Accepted | local-deepseek-v4.1-flash (HashMap "pref#suff" → max index; 6000 random queries vs brute) | нет | (см. commit) | Submit Accepted (2224498977) |
 | LC749 | contain-virus | Accepted | local-deepseek-v4.1-flash (жадная симуляция: BFS компонент + threatened-set + walls) | нет | (см. commit) | Submit Accepted (2224620991) |
+| LC753 | cracking-the-safe | Accepted | qwen4-multilingual (de Bruijn / Hierholzer) | нет | (см. commit) | Submit Accepted (2224622022) |
