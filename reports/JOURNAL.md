@@ -463,3 +463,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1187 | make-array-strictly-increasing | Accepted | qwen4-multilingual (DP Map val→cost + upper_bound) | нет | (см. commit) | Submit Accepted (2224736732) |
 | LC1192 | critical-connections-in-a-network | Accepted | local-deepseek-v4.1-flash (итеративный Тарджан, мосты) | нет | (см. commit) | Submit Accepted (2224739102) |
 | LC1203 | sort-items-by-groups-respecting-dependencies | Accepted | local-deepseek-v4.1-flash (2-уровневый топосорт Кан) | нет | (см. commit) | Submit Accepted (2224741124) |
+| LC1206 | design-skiplist | Accepted | local-deepseek-v4.1-flash (skiplist: случайные уровни + update[]) | нет | (см. commit) | Submit Accepted (2224742860) |
