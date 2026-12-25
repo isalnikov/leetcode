@@ -520,3 +520,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1494 | parallel-courses-ii | Accepted | local-deepseek-v4.1-flash (bitmask DP, подмаски размера k) | нет | (см. commit) | Submit Accepted (2224798507) |
 | LC1499 | max-value-of-equation | Accepted | local-deepseek-v4.1-flash (монотонная дека) | нет | (см. commit) | Submit Accepted (2224799226) |
 | LC1505 | minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits | Accepted | local-deepseek-v4.1-flash (жадность + очереди позиций + Fenwick) | нет | (см. commit) | Submit Accepted (2224799896) |
+| LC1510 | stone-game-iv | Accepted | local-deepseek-v4.1-flash (ДП выигрышных/проигрышных позиций) | нет | (см. commit) | Submit Accepted (2224800493) |
