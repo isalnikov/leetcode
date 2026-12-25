@@ -358,3 +358,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC466 | count-the-repetitions | Accepted | local-deepseek-v4.1-flash (цикл по состоянию j в s2; 5000 тестов brute-force) | нет | (см. commit) | Submit Accepted (2224451646) |
 | LC472 | concatenated-words | Accepted | local-deepseek-v4.1-flash (Word Break DP + запрет «целиком»; 2000 наборов vs brute) | нет | (см. commit) | Submit Accepted (2224452709) |
 | LC479 | largest-palindrome-product | Accepted | local-deepseek-v4.1-flash (half+reverse(half), делитель i от max вниз) | нет | (см. commit) | Submit Accepted (2224453728) |
+| LC480 | sliding-window-median | Accepted | local-deepseek-v4.1-flash (2 TreeSet {value,index}; 2500 тестов vs brute; 186 мс на 100k) | нет | (см. commit) | Submit Accepted (2224454828) |
