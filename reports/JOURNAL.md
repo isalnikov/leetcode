@@ -363,3 +363,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC488 | zuma-game | Accepted | local-deepseek-v4.1-flash (DFS+мемо (board,hand), shrink стеком серий) | нет | (см. commit) | Submit Accepted (2224458284) |
 | LC493 | reverse-pairs | Accepted | local-deepseek-v4.1-flash (merge sort counting, 2L*a[j]; 3000 тестов vs brute) | нет | (см. commit) | Submit Accepted (2224459539) |
 | LC502 | ipo | Accepted | local-deepseek-v4.1-flash (жадность: sort capital + max-heap profits; brute 1200) | нет | (см. commit) | Submit Accepted (2224460626) |
+| LC514 | freedom-trail | Accepted | local-deepseek-v4.1-flash (DP по позициям кольца; 2500 тестов vs brute) | нет | (см. commit) | Submit Accepted (2224461840) |
