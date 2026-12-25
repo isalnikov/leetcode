@@ -488,3 +488,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1330 | reverse-subarray-to-maximize-array-value | Accepted | local-deepseek-v4.1-flash (граничные рёбра + формула 2*(max min - min max)) | нет | (см. commit) | Submit Accepted (2224773210) |
 | LC1335 | minimum-difficulty-of-a-job-schedule | Accepted | local-deepseek-v4.1-flash (DP по дням и работам) | нет | (см. commit) | Submit Accepted (2224774079) |
 | LC1340 | jump-game-v | Accepted | local-deepseek-v4.1-flash (мемоизированный DFS по DAG) | нет | (см. commit) | Submit Accepted (2224775004) |
+| LC1345 | jump-game-iv | Accepted | local-deepseek-v4.1-flash (BFS + группы значений с удалением) | нет | (см. commit) | Submit Accepted (2224775933) |
