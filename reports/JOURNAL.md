@@ -508,3 +508,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1434 | number-of-ways-to-wear-different-hats-to-each-other | Accepted | local-deepseek-v4.1-flash (DP по шляпам + битмаска людей) | нет | (см. commit) | Submit Accepted (2224790178) |
 | LC1439 | find-the-kth-smallest-sum-of-a-matrix-with-sorted-rows | Accepted | local-deepseek-v4.1-flash (итеративная обрезка до k сумм) | нет | (см. commit) | Submit Accepted (2224790846) |
 | LC1444 | number-of-ways-of-cutting-a-pizza | Accepted | local-deepseek-v4.1-flash (DP по суффиксным прямоугольникам + префиксные суммы) | нет | (см. commit) | Submit Accepted (2224791550) |
+| LC1449 | form-largest-integer-with-digits-that-add-up-to-target | Accepted | local-deepseek-v4.1-flash (DP на длину + жадное восстановление) | нет | (см. commit) | Submit Accepted (2224792349) |
