@@ -438,3 +438,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC920 | number-of-music-playlists | Accepted | local-deepseek-v4.1-flash (DP по длине и числу песен) | нет | (см. commit) | Submit Accepted (2224691453) |
 | LC924 | minimize-malware-spread | Accepted | local-deepseek-v4.1-flash (BFS компонент + единственный initial) | нет | (см. commit) | Submit Accepted (2224693257) |
 | LC927 | three-equal-parts | Accepted | local-deepseek-v4.1-flash (3 хвоста от первых единиц; fix j-1→j) | нет | (см. commit) | Submit Accepted (2224696420), prior WA 2224694996 |
+| LC928 | minimize-malware-spread-ii | Accepted | local-deepseek-v4.1-flash (перебор v + BFS без удалённой вершины) | нет | (см. commit) | Submit Accepted (2224698109) |
