@@ -440,3 +440,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC927 | three-equal-parts | Accepted | local-deepseek-v4.1-flash (3 хвоста от первых единиц; fix j-1→j) | нет | (см. commit) | Submit Accepted (2224696420), prior WA 2224694996 |
 | LC928 | minimize-malware-spread-ii | Accepted | local-deepseek-v4.1-flash (перебор v + BFS без удалённой вершины) | нет | (см. commit) | Submit Accepted (2224698109) |
 | LC936 | stamping-the-sequence | Accepted | local-deepseek-v4.1-flash (обратное стирание, очередь + match/mismatch) | нет | (см. commit) | Submit Accepted (2224700021) |
+| LC940 | distinct-subsequences-ii | Accepted | qwen4-multilingual (DP: 2*dp - dp[last[c]-1]) | нет | (см. commit) | Submit Accepted (2224701741) |
