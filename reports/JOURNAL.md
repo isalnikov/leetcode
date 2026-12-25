@@ -391,3 +391,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC732 | my-calendar-iii | Accepted | qwen4-multilingual (TreeMap дельт + префиксный максимум; 30k brute-force ops) | нет | (см. commit) | Submit Accepted (2224495198) |
 | LC736 | parse-lisp-expression | Accepted | local-deepseek-v4.1-flash (рекурсивный парсер + стек скоупов; 14 тестов PASS) | нет | (см. commit) | Submit Accepted (2224496817) |
 | LC741 | cherry-pickup | Accepted | local-deepseek-v4.1-flash (two-walkers DP по диагонали O(n^3); exhaustive n<=3 + 5000 random) | нет | (см. commit) | Submit Accepted (2224497988) |
+| LC745 | prefix-and-suffix-search | Accepted | local-deepseek-v4.1-flash (HashMap "pref#suff" → max index; 6000 random queries vs brute) | нет | (см. commit) | Submit Accepted (2224498977) |
