@@ -524,3 +524,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1515 | best-position-for-a-service-centre | Accepted | local-deepseek-v4.1-flash (вложенный тернарный поиск) | нет | (см. commit) | Submit Accepted (2224801280) |
 | LC1520 | maximum-number-of-non-overlapping-substrings | Accepted | qwen4-multilingual (замкнутые интервалы + жадный выбор) | нет | (см. commit) | Submit Accepted (2224802067) |
 | LC1521 | find-a-value-of-a-mysterious-function-closest-to-target | Accepted | local-deepseek-v4.1-flash (различные AND подмассивов на правом конце) | нет | (см. commit) | Submit Accepted (2224802621) |
+| LC1526 | minimum-number-of-increments-on-subarrays-to-form-a-target-array | Accepted | local-deepseek-v4.1-flash (сумма положительных подъёмов) | нет | (см. commit) | Submit Accepted (2224803199) |
