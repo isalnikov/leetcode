@@ -356,3 +356,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC458 | poor-pigs | Accepted | local-deepseek-v4.1-flash (states^pigs >= buckets O(log)) | нет | (см. commit) | Submit Accepted (2224449240) |
 | LC460 | lfu-cache | Accepted | local-deepseek-v4.1-flash (keyMap + freqMap LinkedHashSet + minFreq O(1)) | нет | (см. commit) | Submit Accepted (2224450312) |
 | LC466 | count-the-repetitions | Accepted | local-deepseek-v4.1-flash (цикл по состоянию j в s2; 5000 тестов brute-force) | нет | (см. commit) | Submit Accepted (2224451646) |
+| LC472 | concatenated-words | Accepted | local-deepseek-v4.1-flash (Word Break DP + запрет «целиком»; 2000 наборов vs brute) | нет | (см. commit) | Submit Accepted (2224452709) |
