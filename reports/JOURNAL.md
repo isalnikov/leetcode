@@ -416,3 +416,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC829 | consecutive-numbers-sum | Accepted | local-deepseek-v4.1-flash (перебор k + делимость rest) | нет | (см. commit) | Submit Accepted (2224654721) |
 | LC834 | sum-of-distances-in-tree | Accepted | local-deepseek-v4.1-flash (rerooting DP) | нет | (см. commit) | Submit Accepted (2224656082) |
 | LC839 | similar-string-groups | Accepted | local-deepseek-v4.1-flash (DSU + проверка 2 отличий) | нет | (см. commit) | Submit Accepted (2224657549) |
+| LC843 | guess-the-word | Accepted | local-deepseek-v4.1-flash (минимакс pivot + фильтрация) | нет | (см. commit) | Submit Accepted (2224660166) |
