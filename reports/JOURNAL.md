@@ -541,3 +541,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1601 | maximum-number-of-achievable-transfer-requests | Accepted | local-deepseek-v4.1-flash (перебор 2^m подмножеств + баланс) | нет | (см. commit) | Submit Accepted (2224811115) |
 | LC1606 | find-servers-that-handled-most-number-of-requests | Accepted | local-deepseek-v4.1-flash (TreeSet свободных + min-heap занятых) | нет | (см. commit) | Submit Accepted (2224811628) |
 | LC1610 | maximum-number-of-visible-points | Accepted | local-deepseek-v4.1-flash (полярные углы + два указателя) | нет | (см. commit) | Submit Accepted (2224812160) |
+| LC1611 | minimum-one-bit-operations-to-make-integers-zero | Accepted | local-deepseek-v4.1-flash (XOR сдвигов / inverse Gray) | нет | (см. commit) | Submit Accepted (2224812709) |
