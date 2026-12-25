@@ -494,3 +494,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1359 | count-all-valid-pickup-and-delivery-options | Accepted | local-deepseek-v4.1-flash (вставка заказа C(2i,2)=i(2i-1)) | нет | (см. commit) | Submit Accepted (2224778687) |
 | LC1363 | largest-multiple-of-three | Accepted | local-deepseek-v4.1-flash (жадный подсчёт цифр + удаление минимальных) | нет | (см. commit) | Submit Accepted (2224779640) |
 | LC1368 | minimum-cost-to-make-at-least-one-valid-path-in-a-grid | Accepted | qwen4-multilingual (0-1 BFS) | нет | (см. commit) | Submit Accepted (2224780616) |
+| LC1373 | maximum-sum-bst-in-binary-tree | Accepted | local-deepseek-v4.1-flash (post-order DFS: isBST/min/max/sum) | нет | (см. commit) | Submit Accepted (2224781575) |
