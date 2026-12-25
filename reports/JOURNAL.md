@@ -465,3 +465,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1203 | sort-items-by-groups-respecting-dependencies | Accepted | local-deepseek-v4.1-flash (2-уровневый топосорт Кан) | нет | (см. commit) | Submit Accepted (2224741124) |
 | LC1206 | design-skiplist | Accepted | local-deepseek-v4.1-flash (skiplist: случайные уровни + update[]) | нет | (см. commit) | Submit Accepted (2224742860) |
 | LC1210 | minimum-moves-to-reach-target-with-rotations | Accepted | local-deepseek-v4.1-flash (BFS по (r,c,dir)) | нет | (см. commit) | Submit Accepted (2224745193) |
+| LC1220 | count-vowels-permutation | Accepted | local-deepseek-v4.1-flash (DP 5 состояний) | нет | (см. commit) | Submit Accepted (2224746665) |
