@@ -470,3 +470,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1224 | maximum-equal-frequency | Accepted | local-deepseek-v4.1-flash (частотные счётчики + 3 условия) | нет | (см. commit) | Submit Accepted (2224749796) |
 | LC1235 | maximum-profit-in-job-scheduling | Accepted | local-deepseek-v4.1-flash (WIS DP + upper_bound) | нет | (см. commit) | Submit Accepted (2224751215) |
 | LC1240 | tiling-a-rectangle-with-the-fewest-squares | Accepted | local-deepseek-v4.1-flash (skyline DFS + мемоизация) | нет | (см. commit) | Submit Accepted (2224753039) |
+| LC1250 | check-if-it-is-a-good-array | Accepted | local-deepseek-v4.1-flash (Безу: gcd == 1) | нет | (см. commit) | Submit Accepted (2224754560) |
