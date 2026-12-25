@@ -400,3 +400,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC768 | max-chunks-to-make-sorted-ii | Accepted | local-deepseek-v4.1-flash (монотонный стек максимумов кусков) | нет | (см. commit) | Submit Accepted (2224627852) |
 | LC770 | basic-calculator-iv | Accepted | local-deepseek-v4.1-flash (полиномы Map + рекурсивный спуск) | нет | (см. commit) | Submit Accepted (2224629790) |
 | LC773 | sliding-puzzle | Accepted | local-deepseek-v4.1-flash (BFS по состояниям 2x3) | нет | (см. commit) | Submit Accepted (2224631096) |
+| LC778 | swim-in-rising-water | Accepted | local-deepseek-v4.1-flash (minimax-Дейкстра) | нет | (см. commit) | Submit Accepted (2224632511) |
