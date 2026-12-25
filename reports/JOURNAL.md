@@ -344,3 +344,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC390 | elimination-game | Accepted | local-deepseek-v4.1-flash (математика head/step O(log n)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224193695) |
 | LC391 | perfect-rectangle | Accepted | local-deepseek-v4.1-flash (углы+площадь O(N)) | нет | (см. commit) | Run 3/3, Submit Accepted (2224194530) |
 | LC392 | is-subsequence | Accepted | local-deepseek-v4.1-flash (два указателя O(|t|)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224195256) |
+| LC393 | utf-8-validation | Accepted | local-deepseek-v4.1-flash (маски UTF-8 O(n)/O(1)) | нет | (см. commit) | Run 2/2, Submit Accepted (2224196088) |
