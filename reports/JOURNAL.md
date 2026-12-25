@@ -499,3 +499,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1388 | pizza-with-3n-slices | Accepted | local-deepseek-v4.1-flash (два линейных DP по кругу) | нет | (см. commit) | Submit Accepted (2224783338) |
 | LC1392 | longest-happy-prefix | Accepted | local-deepseek-v4.1-flash (KMP prefix function) | нет | (см. commit) | Submit Accepted (2224784159) |
 | LC1397 | find-all-good-strings | Accepted | local-deepseek-v4.1-flash (KMP-автомат + digit DP) | нет | (см. commit) | Submit Accepted (2224785012) |
+| LC1402 | reducing-dishes | Accepted | local-deepseek-v4.1-flash (сортировка + суффиксная сумма) | нет | (см. commit) | Submit Accepted (2224785820) |
