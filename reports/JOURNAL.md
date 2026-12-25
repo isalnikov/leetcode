@@ -511,3 +511,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1449 | form-largest-integer-with-digits-that-add-up-to-target | Accepted | local-deepseek-v4.1-flash (DP на длину + жадное восстановление) | нет | (см. commit) | Submit Accepted (2224792349) |
 | LC1453 | maximum-number-of-darts-inside-of-a-circular-dartboard | Accepted | local-deepseek-v4.1-flash (перебор пар + два центра круга) | нет | (см. commit) | Submit Accepted (2224793160) |
 | LC1458 | max-dot-product-of-two-subsequences | Accepted | local-deepseek-v4.1-flash (DP по префиксам) | нет | (см. commit) | Submit Accepted (2224793858) |
+| LC1463 | cherry-pickup-ii | Accepted | local-deepseek-v4.1-flash (DP по строкам и столбцам двух роботов) | нет | (см. commit) | Submit Accepted (2224794594) |
