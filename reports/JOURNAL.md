@@ -372,3 +372,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC591 | tag-validator | Accepted | local-deepseek-v4.1-flash (стек + один проход; 38 тестов) | нет | (см. commit) | Submit Accepted (2224475407) |
 | LC600 | non-negative-integers-without-consecutive-ones | Accepted | local-deepseek-v4.1-flash (bit-DP Фибоначчи; brute n=0..10000; 10^9→2178309) | нет | (см. commit) | Submit Accepted (2224476566) |
 | LC629 | k-inverse-pairs-array | Accepted | local-deepseek-v4.1-flash (DP скользящее окно O(nk)/O(k); brute n=1..7) | нет | (см. commit) | Submit Accepted (2224477389) |
+| LC630 | course-schedule-iii | Accepted | qwen4-multilingual (жадность sort по lastDay + max-heap; brute 2000) | нет | (см. commit) | Submit Accepted (2224478268) |
