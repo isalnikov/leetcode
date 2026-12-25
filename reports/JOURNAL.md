@@ -451,3 +451,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1044 | longest-duplicate-substring | Accepted | local-deepseek-v4.1-flash (суффиксный автомат + occ) | нет | (см. commit) | Submit Accepted (2224716201) |
 | LC1074 | number-of-submatrices-that-sum-to-target | Accepted | local-deepseek-v4.1-flash (фиксация строк + 1D префиксы/HashMap) | нет | (см. commit) | Submit Accepted (2224717744) |
 | LC1092 | shortest-common-supersequence | Accepted | qwen4-multilingual (LCS DP + восстановление) | нет | (см. commit) | Submit Accepted (2224719300) |
+| LC1095 | find-in-mountain-array | Accepted | local-deepseek-v4.1-flash (пик + два бинарных поиска) | нет | (см. commit) | Submit Accepted (2224721014) |
