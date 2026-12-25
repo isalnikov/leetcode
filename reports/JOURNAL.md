@@ -381,3 +381,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC679 | 24-game | Accepted | local-deepseek-v4.1-flash (backtracking 6 ops, double/eps; 1000 random — 58 мс) | нет | (см. commit) | Submit Accepted (2224484706) |
 | LC685 | redundant-connection-ii | Accepted | local-deepseek-v4.1-flash (DSU + 2 случая; 6000 random vs brute) | нет | (см. commit) | Submit Accepted (2224485743) |
 | LC689 | maximum-sum-of-3-non-overlapping-subarrays | Accepted | local-deepseek-v4.1-flash (sliding window + left/right best; 5000 random vs brute) | нет | (см. commit) | Submit Accepted (2224486675) |
+| LC691 | stickers-to-spell-word | Accepted | qwen4-multilingual (bitmask DP по позициям target; 20000 random vs BFS) | нет | (см. commit) | Submit Accepted (2224487689) |
