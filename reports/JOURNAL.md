@@ -365,3 +365,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC502 | ipo | Accepted | local-deepseek-v4.1-flash (жадность: sort capital + max-heap profits; brute 1200) | нет | (см. commit) | Submit Accepted (2224460626) |
 | LC514 | freedom-trail | Accepted | local-deepseek-v4.1-flash (DP по позициям кольца; 2500 тестов vs brute) | нет | (см. commit) | Submit Accepted (2224461840) |
 | LC517 | super-washing-machines | Accepted | local-deepseek-v4.1-flash (O(n) prefix balance, max(|pre|,cur); BFS 9330) | нет | (см. commit) | Submit Accepted (2224465066) |
+| LC546 | remove-boxes | Accepted | qwen4-multilingual (DP f(l,r,k); brute-force 1200 массивов — 0 расхождений) | нет | (см. commit) | Submit Accepted (2224466715) |
