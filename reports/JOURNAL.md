@@ -409,3 +409,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC803 | bricks-falling-when-hit | Accepted | local-deepseek-v4.1-flash (обратный проход + DSU с ROOF) | нет | (см. commit) | Submit Accepted (2224641688) |
 | LC805 | split-array-with-same-average | Accepted | local-deepseek-v4.1-flash (meet-in-the-middle) | нет | (см. commit) | Submit Accepted (2224643538) |
 | LC810 | chalkboard-xor-game | Accepted | local-deepseek-v4.1-flash (XOR==0 или чётная длина; индукция) | нет | (см. commit) | Submit Accepted (2224645032) |
+| LC815 | bus-routes | Accepted | local-deepseek-v4.1-flash (BFS stopToBuses + visitedBus) | нет | (см. commit) | Submit Accepted (2224646960) |
