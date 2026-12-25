@@ -475,3 +475,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1263 | minimum-moves-to-move-a-box-to-their-target-location | Accepted | local-deepseek-v4.1-flash (0-1 BFS по (box,player)) | нет | (см. commit) | Submit Accepted (2224757989) |
 | LC1269 | number-of-ways-to-stay-in-the-same-place-after-some-steps | Accepted | local-deepseek-v4.1-flash (DP шаг×позиция + обрезка) | нет | (см. commit) | Submit Accepted (2224759277) |
 | LC1278 | palindrome-partitioning-iii | Accepted | qwen4-multilingual (cost + DP p×i) | нет | (см. commit) | Submit Accepted (2224760535) |
+| LC1284 | minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix | Accepted | local-deepseek-v4.1-flash (BFS по 2^(mn) состояниям) | нет | (см. commit) | Submit Accepted (2224761890) |
