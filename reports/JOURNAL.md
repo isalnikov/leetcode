@@ -404,3 +404,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC780 | reaching-points | Accepted | local-deepseek-v4.1-flash (обратный ход + модуль, Евклид) | нет | (см. commit) | Submit Accepted (2224633826) |
 | LC782 | transform-to-chessboard | Accepted | local-deepseek-v4.1-flash (XOR-инвариант + типы строк/столбцов) | нет | (см. commit) | Submit Accepted (2224635571) |
 | LC793 | preimage-size-of-factorial-zeroes-function | Accepted | local-deepseek-v4.1-flash (бинарный поиск первого x с f(x)>=k) | нет | (см. commit) | Submit Accepted (2224636921) |
+| LC798 | smallest-rotation-with-highest-score | Accepted | local-deepseek-v4.1-flash (разностный массив интервалов k) | нет | (см. commit) | Submit Accepted (2224638438) |
