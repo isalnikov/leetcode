@@ -447,3 +447,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC960 | delete-columns-to-make-sorted-iii | Accepted | local-deepseek-v4.1-flash (LIS по столбцам) | нет | (см. commit) | Submit Accepted (2224708787) |
 | LC1028 | recover-a-tree-from-preorder-traversal | Accepted | local-deepseek-v4.1-flash (стек пути по глубине) | нет | (см. commit) | Submit Accepted (2224710564) |
 | LC1032 | stream-of-characters | Accepted | qwen4-multilingual (trie из перевёрнутых слов) | нет | (см. commit) | Submit Accepted (2224712291) |
+| LC1036 | escape-a-large-maze | Accepted | local-deepseek-v4.1-flash (BFS с лимитом 20000 в обе стороны) | нет | (см. commit) | Submit Accepted (2224714314) |
