@@ -402,3 +402,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC773 | sliding-puzzle | Accepted | local-deepseek-v4.1-flash (BFS по состояниям 2x3) | нет | (см. commit) | Submit Accepted (2224631096) |
 | LC778 | swim-in-rising-water | Accepted | local-deepseek-v4.1-flash (minimax-Дейкстра) | нет | (см. commit) | Submit Accepted (2224632511) |
 | LC780 | reaching-points | Accepted | local-deepseek-v4.1-flash (обратный ход + модуль, Евклид) | нет | (см. commit) | Submit Accepted (2224633826) |
+| LC782 | transform-to-chessboard | Accepted | local-deepseek-v4.1-flash (XOR-инвариант + типы строк/столбцов) | нет | (см. commit) | Submit Accepted (2224635571) |
