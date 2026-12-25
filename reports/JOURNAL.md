@@ -481,3 +481,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1298 | maximum-candies-you-can-get-from-boxes | Accepted | local-deepseek-v4.1-flash (BFS доступности + hasBox/hasKey/opened) | нет | (см. commit) | Submit Accepted (2224765448) |
 | LC1301 | number-of-paths-with-max-score | Accepted | local-deepseek-v4.1-flash (DP по клеткам + счётчики путей) | нет | (см. commit) | Submit Accepted (2224766592) |
 | LC1307 | verbal-arithmetic-puzzle | Accepted | local-deepseek-v4.1-flash (столбиковый DFS + carry) | нет | (см. commit) | Submit Accepted (2224767994) |
+| LC1312 | minimum-insertion-steps-to-make-a-string-palindrome | Accepted | qwen4-multilingual (интервальное ДП) | нет | (см. commit) | Submit Accepted (2224769074) |
