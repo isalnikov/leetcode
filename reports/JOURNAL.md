@@ -485,3 +485,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1316 | distinct-echo-substrings | Accepted | local-deepseek-v4.1-flash (двойной rolling hash + Set) | нет | (см. commit) | Submit Accepted (2224770068) |
 | LC1320 | minimum-distance-to-type-a-word-using-two-fingers | Accepted | local-deepseek-v4.1-flash (DP по позициям двух пальцев) | нет | (см. commit) | Submit Accepted (2224771134) |
 | LC1326 | minimum-number-of-taps-to-open-to-water-a-garden | Accepted | local-deepseek-v4.1-flash (жадное покрытие интервала) | нет | (см. commit) | Submit Accepted (2224772075) |
+| LC1330 | reverse-subarray-to-maximize-array-value | Accepted | local-deepseek-v4.1-flash (граничные рёбра + формула 2*(max min - min max)) | нет | (см. commit) | Submit Accepted (2224773210) |
