@@ -501,3 +501,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1397 | find-all-good-strings | Accepted | local-deepseek-v4.1-flash (KMP-автомат + digit DP) | нет | (см. commit) | Submit Accepted (2224785012) |
 | LC1402 | reducing-dishes | Accepted | local-deepseek-v4.1-flash (сортировка + суффиксная сумма) | нет | (см. commit) | Submit Accepted (2224785820) |
 | LC1406 | stone-game-iii | Accepted | local-deepseek-v4.1-flash (zero-sum DP по суффиксам) | нет | (см. commit) | Submit Accepted (2224786529) |
+| LC1411 | number-of-ways-to-paint-n-3-grid | Accepted | local-deepseek-v4.1-flash (ДП по типам строк ABA/ABC) | нет | (см. commit) | Submit Accepted (2224787250) |
