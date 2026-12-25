@@ -428,3 +428,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC879 | profitable-schemes | Accepted | local-deepseek-v4.1-flash (0/1 DP по m и обрезанной прибыли) | нет | (см. commit) | Submit Accepted (2224674342) |
 | LC882 | reachable-nodes-in-subdivided-graph | Accepted | qwen4-multilingual (Дейкстра + коридоры вставленных) | нет | (см. commit) | Submit Accepted (2224676170) |
 | LC887 | super-egg-drop | Accepted | local-deepseek-v4.1-flash (обратное DP f(e,m)) | нет | (см. commit) | Submit Accepted (2224677586) |
+| LC891 | sum-of-subsequence-widths | Accepted | local-deepseek-v4.1-flash (сортировка + вклады 2^i) | нет | (см. commit) | Submit Accepted (2224679191) |
