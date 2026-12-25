@@ -412,3 +412,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC815 | bus-routes | Accepted | local-deepseek-v4.1-flash (BFS stopToBuses + visitedBus) | нет | (см. commit) | Submit Accepted (2224646960) |
 | LC818 | race-car | Accepted | local-deepseek-v4.1-flash (DP по target, R сбрасывает скорость к ±1) | нет | (см. commit) | Submit Accepted (2224650487) |
 | LC827 | making-a-large-island | Accepted | local-deepseek-v4.1-flash (BFS-нумерация компонент + уникальные соседи) | нет | (см. commit) | Submit Accepted (2224651965) |
+| LC828 | count-unique-characters-of-all-substrings-of-a-given-string | Accepted | local-deepseek-v4.1-flash (вклад (i-prev)*(next-i)) | нет | (см. commit) | Submit Accepted (2224653396) |
