@@ -407,3 +407,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC798 | smallest-rotation-with-highest-score | Accepted | local-deepseek-v4.1-flash (разностный массив интервалов k) | нет | (см. commit) | Submit Accepted (2224638438) |
 | LC801 | minimum-swaps-to-make-sequences-increasing | Accepted | local-deepseek-v4.1-flash (DP keep/swap) | нет | (см. commit) | Submit Accepted (2224640062) |
 | LC803 | bricks-falling-when-hit | Accepted | local-deepseek-v4.1-flash (обратный проход + DSU с ROOF) | нет | (см. commit) | Submit Accepted (2224641688) |
+| LC805 | split-array-with-same-average | Accepted | local-deepseek-v4.1-flash (meet-in-the-middle) | нет | (см. commit) | Submit Accepted (2224643538) |
