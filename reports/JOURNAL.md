@@ -397,3 +397,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC757 | set-intersection-size-at-least-two | Accepted | local-deepseek-v4.1-flash (жадность: сортировка по end + две правые точки) | нет | (см. commit) | Submit Accepted (2224623408) |
 | LC761 | special-binary-string | Accepted | local-deepseek-v4.1-flash (рекурсия по примитивным блокам + сортировка) | нет | (см. commit) | Submit Accepted (2224625161) |
 | LC765 | couples-holding-hands | Accepted | local-deepseek-v4.1-flash (жадность: партнёр a^1 в i+1) | нет | (см. commit) | Submit Accepted (2224626485) |
+| LC768 | max-chunks-to-make-sorted-ii | Accepted | local-deepseek-v4.1-flash (монотонный стек максимумов кусков) | нет | (см. commit) | Submit Accepted (2224627852) |
