@@ -389,3 +389,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC726 | number-of-atoms | Accepted | local-deepseek-v4.1-flash (стек TreeMap-ов; примеры + доп. кейсы) | нет | (см. commit) | Submit Accepted (2224492630) |
 | LC730 | count-different-palindromic-subsequences | Accepted | qwen4-multilingual (интервальный DP; exhaustive brute n<=6 + 3000 random) | нет | (см. commit) | Submit Accepted (2224494007) |
 | LC732 | my-calendar-iii | Accepted | qwen4-multilingual (TreeMap дельт + префиксный максимум; 30k brute-force ops) | нет | (см. commit) | Submit Accepted (2224495198) |
+| LC736 | parse-lisp-expression | Accepted | local-deepseek-v4.1-flash (рекурсивный парсер + стек скоупов; 14 тестов PASS) | нет | (см. commit) | Submit Accepted (2224496817) |
