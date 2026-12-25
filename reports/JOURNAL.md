@@ -420,3 +420,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC847 | shortest-path-visiting-all-nodes | Accepted | local-deepseek-v4.1-flash (BFS по (mask, u)) | нет | (см. commit) | Submit Accepted (2224661957) |
 | LC850 | rectangle-area-ii | Accepted | local-deepseek-v4.1-flash (вертикальные полосы + слияние y) | нет | (см. commit) | Submit Accepted (2224663444) |
 | LC854 | k-similar-strings | Accepted | local-deepseek-v4.1-flash (BFS + первое несовпадение) | нет | (см. commit) | Submit Accepted (2224665035) |
+| LC857 | minimum-cost-to-hire-k-workers | Accepted | local-deepseek-v4.1-flash (сортировка wage/quality + max-heap) | нет | (см. commit) | Submit Accepted (2224666482) |
