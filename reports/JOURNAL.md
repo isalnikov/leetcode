@@ -490,3 +490,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1340 | jump-game-v | Accepted | local-deepseek-v4.1-flash (мемоизированный DFS по DAG) | нет | (см. commit) | Submit Accepted (2224775004) |
 | LC1345 | jump-game-iv | Accepted | local-deepseek-v4.1-flash (BFS + группы значений с удалением) | нет | (см. commit) | Submit Accepted (2224775933) |
 | LC1349 | maximum-students-taking-exam | Accepted | local-deepseek-v4.1-flash (битмаск-DP по строкам) | нет | (см. commit) | Submit Accepted (2224776851) |
+| LC1354 | construct-target-array-with-multiple-sums | Accepted | local-deepseek-v4.1-flash (обратная симуляция + max-heap/modulo) | нет | (см. commit) | Submit Accepted (2224777818) |
