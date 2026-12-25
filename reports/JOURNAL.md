@@ -423,3 +423,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC857 | minimum-cost-to-hire-k-workers | Accepted | local-deepseek-v4.1-flash (сортировка wage/quality + max-heap) | нет | (см. commit) | Submit Accepted (2224666482) |
 | LC862 | shortest-subarray-with-sum-at-least-k | Accepted | qwen4-multilingual (префиксы + монотонный deque) | нет | (см. commit) | Submit Accepted (2224668023) |
 | LC864 | shortest-path-to-get-all-keys | Accepted | local-deepseek-v4.1-flash (BFS по (r,c,mask)) | нет | (см. commit) | Submit Accepted (2224669848) |
+| LC871 | minimum-number-of-refueling-stops | Accepted | local-deepseek-v4.1-flash (DP по числу заправок) | нет | (см. commit) | Submit Accepted (2224671382) |
