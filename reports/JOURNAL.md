@@ -493,3 +493,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1354 | construct-target-array-with-multiple-sums | Accepted | local-deepseek-v4.1-flash (обратная симуляция + max-heap/modulo) | нет | (см. commit) | Submit Accepted (2224777818) |
 | LC1359 | count-all-valid-pickup-and-delivery-options | Accepted | local-deepseek-v4.1-flash (вставка заказа C(2i,2)=i(2i-1)) | нет | (см. commit) | Submit Accepted (2224778687) |
 | LC1363 | largest-multiple-of-three | Accepted | local-deepseek-v4.1-flash (жадный подсчёт цифр + удаление минимальных) | нет | (см. commit) | Submit Accepted (2224779640) |
+| LC1368 | minimum-cost-to-make-at-least-one-valid-path-in-a-grid | Accepted | qwen4-multilingual (0-1 BFS) | нет | (см. commit) | Submit Accepted (2224780616) |
