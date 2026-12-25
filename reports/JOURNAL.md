@@ -473,3 +473,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1250 | check-if-it-is-a-good-array | Accepted | local-deepseek-v4.1-flash (Безу: gcd == 1) | нет | (см. commit) | Submit Accepted (2224754560) |
 | LC1255 | maximum-score-words-formed-by-letters | Accepted | local-deepseek-v4.1-flash (DFS backtracking по словам) | нет | (см. commit) | Submit Accepted (2224756145) |
 | LC1263 | minimum-moves-to-move-a-box-to-their-target-location | Accepted | local-deepseek-v4.1-flash (0-1 BFS по (box,player)) | нет | (см. commit) | Submit Accepted (2224757989) |
+| LC1269 | number-of-ways-to-stay-in-the-same-place-after-some-steps | Accepted | local-deepseek-v4.1-flash (DP шаг×позиция + обрезка) | нет | (см. commit) | Submit Accepted (2224759277) |
