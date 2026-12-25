@@ -419,3 +419,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC843 | guess-the-word | Accepted | local-deepseek-v4.1-flash (минимакс pivot + фильтрация) | нет | (см. commit) | Submit Accepted (2224660166) |
 | LC847 | shortest-path-visiting-all-nodes | Accepted | local-deepseek-v4.1-flash (BFS по (mask, u)) | нет | (см. commit) | Submit Accepted (2224661957) |
 | LC850 | rectangle-area-ii | Accepted | local-deepseek-v4.1-flash (вертикальные полосы + слияние y) | нет | (см. commit) | Submit Accepted (2224663444) |
+| LC854 | k-similar-strings | Accepted | local-deepseek-v4.1-flash (BFS + первое несовпадение) | нет | (см. commit) | Submit Accepted (2224665035) |
