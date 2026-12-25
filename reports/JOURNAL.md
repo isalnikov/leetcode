@@ -443,3 +443,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC940 | distinct-subsequences-ii | Accepted | qwen4-multilingual (DP: 2*dp - dp[last[c]-1]) | нет | (см. commit) | Submit Accepted (2224701741) |
 | LC943 | find-the-shortest-superstring | Accepted | qwen4-multilingual (bitmask TSP по overlap + parent) | нет | (см. commit) | Submit Accepted (2224703859) |
 | LC952 | largest-component-size-by-common-factor | Accepted | local-deepseek-v4.1-flash (DSU + простые делители) | нет | (см. commit) | Submit Accepted (2224705491) |
+| LC956 | tallest-billboard | Accepted | local-deepseek-v4.1-flash (DP по разнице высот) | нет | (см. commit) | Submit Accepted (2224707226) |
