@@ -510,3 +510,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1444 | number-of-ways-of-cutting-a-pizza | Accepted | local-deepseek-v4.1-flash (DP по суффиксным прямоугольникам + префиксные суммы) | нет | (см. commit) | Submit Accepted (2224791550) |
 | LC1449 | form-largest-integer-with-digits-that-add-up-to-target | Accepted | local-deepseek-v4.1-flash (DP на длину + жадное восстановление) | нет | (см. commit) | Submit Accepted (2224792349) |
 | LC1453 | maximum-number-of-darts-inside-of-a-circular-dartboard | Accepted | local-deepseek-v4.1-flash (перебор пар + два центра круга) | нет | (см. commit) | Submit Accepted (2224793160) |
+| LC1458 | max-dot-product-of-two-subsequences | Accepted | local-deepseek-v4.1-flash (DP по префиксам) | нет | (см. commit) | Submit Accepted (2224793858) |
