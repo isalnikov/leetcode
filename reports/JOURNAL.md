@@ -504,3 +504,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1411 | number-of-ways-to-paint-n-3-grid | Accepted | local-deepseek-v4.1-flash (ДП по типам строк ABA/ABC) | нет | (см. commit) | Submit Accepted (2224787250) |
 | LC1416 | restore-the-array | Accepted | local-deepseek-v4.1-flash (DP справа налево) | нет | (см. commit) | Submit Accepted (2224787992) |
 | LC1420 | build-array-where-you-can-find-the-maximum-exactly-k-comparisons | Accepted | qwen4-multilingual (DP по длине/максимуму/стоимости) | нет | (см. commit) | Submit Accepted (2224788762) |
+| LC1425 | constrained-subsequence-sum | Accepted | local-deepseek-v4.1-flash (DP + монотонная дека) | нет | (см. commit) | Submit Accepted (2224789473) |
