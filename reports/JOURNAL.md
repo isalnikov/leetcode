@@ -533,3 +533,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1563 | stone-game-v | Accepted | local-deepseek-v4.1-flash (интервальное ДП с мемоизацией) | нет | (см. commit) | Submit Accepted (2224806763) |
 | LC1568 | minimum-number-of-days-to-disconnect-island | Accepted | local-deepseek-v4.1-flash (0/1/2 + BFS-острова) | нет | (см. commit) | Submit Accepted (2224807334) |
 | LC1569 | number-of-ways-to-reorder-array-to-get-same-bst | Accepted | local-deepseek-v4.1-flash (рекурсивная комбинаторика C(l+r,l)) | нет | (см. commit) | Submit Accepted (2224807919) |
+| LC1575 | count-all-possible-routes | Accepted | local-deepseek-v4.1-flash (мемоизированный DFS (город, топливо)) | нет | (см. commit) | Submit Accepted (2224808429) |
