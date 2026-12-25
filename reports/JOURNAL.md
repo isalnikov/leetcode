@@ -528,3 +528,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1531 | string-compression-ii | Accepted | local-deepseek-v4.1-flash (мемоизированный DFS по (i,k,prev,len)) | нет | (см. commit) | Submit Accepted (2224803941) |
 | LC1537 | maximum-score-from-performing-multiplication-operations | Accepted | local-deepseek-v4.1-flash (DP по числу взятых слева) | нет | (см. commit) | Submit Accepted (2224804529) |
 | LC1542 | find-longest-awesome-substring | Accepted | local-deepseek-v4.1-flash (префиксные маски чётности) | нет | (см. commit) | Submit Accepted (2224805095) |
+| LC1547 | minimum-cost-to-cut-a-stick | Accepted | local-deepseek-v4.1-flash (интервальное DP) | нет | (см. commit) | Submit Accepted (2224805607) |
