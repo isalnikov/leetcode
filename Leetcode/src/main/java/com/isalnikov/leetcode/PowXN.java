@@ -5,24 +5,23 @@
  */
 package com.isalnikov.leetcode;
 
-public class PowXN {
+public class PowxN {
 
     /**
      * Задача: вычислить x^n.
      *
-     * Инсайт: быстрое (двоичное) возведение в степень — раскладываем показатель
-     * по битам, основание возводим в квадрат, в результат домножаем нужные степени.
-     * n копируем в long: -Integer.MIN_VALUE не помещается в int.
+     * Инсайт (бинарное возведение в степень): по битам показателя; x *= x,
+     * при младшем бите 1 — result *= x. long N=n до отрицания (MIN_VALUE).
      *
      * Время O(log n), память O(1).
      */
     public double myPow(double x, int n) {
         long N = n;
         if (N < 0) { x = 1.0 / x; N = -N; }
-        double result = 1.0, base = x;
+        double result = 1.0;
         while (N > 0) {
-            if ((N & 1) == 1) result *= base;
-            base *= base;
+            if ((N & 1L) == 1L) result *= x;
+            x *= x;
             N >>= 1;
         }
         return result;

@@ -1,46 +1,29 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+/**
+ * LeetCode 69 — Sqrt(x) (Easy).
+ * https://leetcode.com/problems/sqrtx/
+ * Accepted (Java). Выбрано арбитром GhostLine (оба кандидата корректны).
  */
 package com.isalnikov.leetcode;
 
-/**
- *
- * @author Igor Salnikov <isalnikov1@gmail.com>
- */
-public class Sqrtx {
+public class SqrtX {
 
-    public static void main(String[] args) {
-        Solution solution = new Solution();
-        System.out.println(solution.mySqrt(2147483647));
-        
-        System.out.println(Math.sqrt(2147483647));
-        int i = 2147483647;
-         i  = 0x5f3759df - ( i >> 1 );
-        System.out.println(i);
-        
-        
-        for (int j = 0; j < 100; j++) {
-            System.out.println(j +" << "+ ( 2<<j)  + "  ==  " + (Integer.toBinaryString(2<<j)));
-            System.out.println(j +" ^ "+ ( j*j) + "  ==  " + (Integer.toBinaryString(j*j)));
-            
+    /**
+     * Задача: floor(sqrt(x)) без встроенных sqrt/pow.
+     *
+     * Инсайт: бинарный поиск по ответу — наибольшее k, при котором k*k <= x;
+     * mid и mid*mid берём в long, чтобы не переполнить int.
+     *
+     * Время O(log x), память O(1).
+     */
+    public int mySqrt(int x) {
+        long lo = 0, hi = x;
+        while (lo <= hi) {
+            long mid = lo + (hi - lo) / 2;
+            long sq = mid * mid;
+            if (sq == x) return (int) mid;
+            if (sq < x) lo = mid + 1;
+            else hi = mid - 1;
         }
-        
-    }
-
-    public static class Solution {
-
-        public int mySqrt(int x) {
-            for (long i = 1; i <= x; i++) {
-                if (i * i == x) {
-                    return (int)i;
-                }
-                if (i * i > x) {
-                    return (int)(i - 1);
-                }
-
-            }
-            return x;
-        }
+        return (int) hi;
     }
 }

@@ -1,0 +1,29 @@
+/**
+ * LeetCode 189 — Rotate Array (Medium).
+ * https://leetcode.com/problems/rotate-array/
+ * Accepted (Java). Выбрано арбитром GhostLine (оба кандидата корректны).
+ */
+package com.isalnikov.leetcode;
+
+public class RotateArray {
+
+    /**
+     * Задача: сдвинуть массив вправо на k позиций, на месте.
+     *
+     * Инсайт (тройной разворот): reverse весь → reverse [0,k) → reverse [k,n);
+     * k %= n.
+     *
+     * Время O(n), память O(1).
+     */
+    public void rotate(int[] nums, int k) {
+        int n = nums.length;
+        k %= n;
+        reverse(nums, 0, n - 1);
+        reverse(nums, 0, k - 1);
+        reverse(nums, k, n - 1);
+    }
+
+    private void reverse(int[] nums, int lo, int hi) {
+        while (lo < hi) { int t = nums[lo]; nums[lo++] = nums[hi]; nums[hi--] = t; }
+    }
+}
