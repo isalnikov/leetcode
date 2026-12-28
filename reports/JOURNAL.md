@@ -547,3 +547,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1627 | graph-connectivity-with-threshold | Accepted | local-deepseek-v4.1-flash (DSU по кратным z > threshold) | нет | (см. commit) | Submit Accepted (2224815233) |
 | LC1632 | rank-transform-of-a-matrix | Accepted | local-deepseek-v4.1-flash (значения по возрастанию + DSU групп + rowMax/colMax) | нет | (см. commit) | Submit Accepted (2226934177) |
 | LC1639 | number-of-ways-to-form-a-target-string-given-a-dictionary | Accepted | local-deepseek-v4.1-flash (cnt по столбцам + DP по префиксу target) | нет | (см. commit) | Submit Accepted (2226935059) |
+| LC1643 | kth-smallest-instructions | Accepted | local-deepseek-v4.1-flash (жадный выбор + биномы C(h-1+v,h-1)) | нет | (см. commit) | Submit Accepted (2226935816) |
