@@ -550,3 +550,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1643 | kth-smallest-instructions | Accepted | local-deepseek-v4.1-flash (жадный выбор + биномы C(h-1+v,h-1)) | нет | (см. commit) | Submit Accepted (2226935816) |
 | LC1649 | create-sorted-array-through-instructions | Accepted | local-deepseek-v4.1-flash (координатная компрессия + Фенвик) | нет | (см. commit) | Submit Accepted (2226936620) |
 | LC1655 | distribute-repeating-integers | Accepted | local-deepseek-v4.1-flash (частоты + битмаска заказов / подмаски) | нет | (см. commit) | Submit Accepted (2226937283) |
+| LC1659 | maximize-grid-happiness | Accepted | local-deepseek-v4.1-flash (профильная DP, троичные маски строк) | нет | (см. commit) | Submit Accepted (2226938230) |
