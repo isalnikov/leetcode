@@ -554,3 +554,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1665 | minimum-initial-energy-to-finish-tasks | Accepted | local-deepseek-v4.1-flash (сортировка по (minimum-actual) + обменный аргумент) | нет | (см. commit) | Submit Accepted (2226938941) |
 | LC1671 | minimum-number-of-removals-to-make-mountain-array | Accepted | local-deepseek-v4.1-flash (LIS/LDS inc/dec + внутренний пик) | нет | (см. commit) | Submit Accepted (2226939631) |
 | LC1675 | minimize-deviation-in-array | Accepted | local-deepseek-v4.1-flash (max-heap + жадное деление максимума) | нет | (см. commit) | Submit Accepted (2226940356) |
+| LC1681 | minimum-incompatibility | Accepted | local-deepseek-v4.1-flash (битмаск-DP + канонический наименьший непокрытый индекс) | нет | (см. commit) | Submit Accepted (2226941074) |
