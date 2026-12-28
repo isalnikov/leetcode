@@ -552,3 +552,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1655 | distribute-repeating-integers | Accepted | local-deepseek-v4.1-flash (частоты + битмаска заказов / подмаски) | нет | (см. commit) | Submit Accepted (2226937283) |
 | LC1659 | maximize-grid-happiness | Accepted | local-deepseek-v4.1-flash (профильная DP, троичные маски строк) | нет | (см. commit) | Submit Accepted (2226938230) |
 | LC1665 | minimum-initial-energy-to-finish-tasks | Accepted | local-deepseek-v4.1-flash (сортировка по (minimum-actual) + обменный аргумент) | нет | (см. commit) | Submit Accepted (2226938941) |
+| LC1671 | minimum-number-of-removals-to-make-mountain-array | Accepted | local-deepseek-v4.1-flash (LIS/LDS inc/dec + внутренний пик) | нет | (см. commit) | Submit Accepted (2226939631) |
