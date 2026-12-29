@@ -557,3 +557,4 @@ GraphQL-аудит (алгоритмы, LC 1–650): 272 нерешённых б
 | LC1681 | minimum-incompatibility | Accepted | local-deepseek-v4.1-flash (битмаск-DP + канонический наименьший непокрытый индекс) | нет | (см. commit) | Submit Accepted (2226941074) |
 | LC1687 | delivering-boxes-from-storage-to-ports | Accepted | local-deepseek-v4.1-flash (DP по префиксам + монотонная deque) | нет | (см. commit) | Submit Accepted (2226941796) |
 | LC1691 | maximum-height-by-stacking-cuboids | Accepted | qwen4-multilingual (нормализация троек + сортировка + DP) | нет | (см. commit) | Submit Accepted (2226942950) |
+| LC1697 | checking-existence-of-edge-length-limited-paths | Accepted | qwen4-multilingual (офлайн DSU: рёбра по весу, запросы по limit) | нет | (см. commit) | Submit Accepted (2226943560) |
